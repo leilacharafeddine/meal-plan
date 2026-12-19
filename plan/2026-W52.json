@@ -10,7 +10,6 @@
   },
   "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days. No chunks in the soup; toppings go on top.",
   "budget": "About €32 at Mercadona (about €29 if you already have onions and eggs) plus about €9 at the Syrian shop.",
-  "snack": "Budget: about €32 at Mercadona + ~€9 at the Syrian shop. Chia: 1 tbsp a day in oats, pancakes or on labneh. Before a 07:00 class: half a banana or 3 dates.",
   "days": [
     {
       "day": "Monday",
@@ -195,10 +194,13 @@
       "day": "Tuesday",
       "date": "2026-12-22",
       "training": {
-        "class": "GAP · Passeig de Sant Joan or Bruc",
+        "class": "GAP",
         "type": "strength",
-        "time": "Bruc 07:00",
-        "note": "Choose the night before. Half a banana before a 07:00 class."
+        "time": "Morning",
+        "options": [
+          "Bruc · 07:00",
+          "Sant Joan"
+        ]
       },
       "cycle": {
         "day": 23,
@@ -621,7 +623,7 @@
         "class": "V-Power · VivaGym Bruc",
         "type": "strength",
         "time": "07:00",
-        "note": "Christmas Day: check the gym app, classes may be cancelled."
+        "note": "Christmas Day: check the app"
       },
       "cycle": {
         "day": 26,
@@ -824,7 +826,7 @@
       "day": "Saturday",
       "date": "2026-12-26",
       "training": {
-        "class": "Rest or an easy walk",
+        "class": "Rest",
         "type": "rest",
         "time": ""
       },
@@ -951,9 +953,13 @@
       "day": "Sunday",
       "date": "2026-12-27",
       "training": {
-        "class": "Rest",
-        "type": "rest",
-        "time": ""
+        "class": "Run or cycling",
+        "type": "cardio",
+        "time": "Any time",
+        "options": [
+          "Run",
+          "Cycling"
+        ]
       },
       "cycle": {
         "day": 28,

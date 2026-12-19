@@ -172,9 +172,10 @@ D = {
 }
 
 # ---------------------------------------------------------------- week 1
-def T(cls, typ, time, note=None):
+def T(cls, typ, time, note=None, options=None):
     t = {"class": cls, "type": typ, "time": time}
     if note: t["note"] = note
+    if options: t["options"] = options
     return t
 
 
@@ -183,14 +184,14 @@ def build_w52():
     names = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
     plan = [
         (T("GAP · VivaGym Bruc", "strength", "08:00"), [B["labneh_plate"], L["pork"], D["feta_plate"]]),
-        (T("GAP · Passeig de Sant Joan or Bruc", "strength", "Bruc 07:00", "Choose the night before. Half a banana before a 07:00 class."),
+        (T("GAP", "strength", "Morning", options=["Bruc · 07:00", "Sant Joan"]),
          [B["oats"], leftover("Lunch", PORK), D["labneh_plate"]]),
         (T("GAP · VivaGym Bruc", "strength", "08:00"), [B["banana_pancakes"], L["lentil"], D["pepper_feta"]]),
         (T("Pilates · Passeig de Sant Joan", "pilates", "08:00"), [B["zaatar_bread"], leftover("Lunch", LENTIL, "Pumpkin seeds on top. Eat."), D["out"]]),
-        (T("V-Power · VivaGym Bruc", "strength", "07:00", "Christmas Day: check the gym app, classes may be cancelled."),
+        (T("V-Power · VivaGym Bruc", "strength", "07:00", "Christmas Day: check the app"),
          [B["fluffy_pancakes"], L["couscous"], D["labneh_plate"]]),
-        (T("Rest or an easy walk", "rest", ""), [B["mushroom_egg_toast"], leftover("Lunch", COUSCOUS, "Plate over a few leaves, feta on top."), D["pepper_feta"]]),
-        (T("Rest", "rest", ""), [B["labneh_honey_toast"], L["salmon"], D["labneh_piquillo"]]),
+        (T("Rest", "rest", ""), [B["mushroom_egg_toast"], leftover("Lunch", COUSCOUS, "Plate over a few leaves, feta on top."), D["pepper_feta"]]),
+        (T("Run or cycling", "cardio", "Any time", options=["Run", "Cycling"]), [B["labneh_honey_toast"], L["salmon"], D["labneh_piquillo"]]),
     ]
     days = []
     for i, (training, meals) in enumerate(plan):
@@ -237,7 +238,6 @@ def build_w52():
                   "summary": "Late luteal; period expected Mon 28 Dec – Fri 1 Jan, so next week is the iron week."},
         "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days. No chunks in the soup; toppings go on top.",
         "budget": "About €32 at Mercadona (about €29 if you already have onions and eggs) plus about €9 at the Syrian shop.",
-        "snack": "Budget: about €32 at Mercadona + ~€9 at the Syrian shop. Chia: 1 tbsp a day in oats, pancakes or on labneh. Before a 07:00 class: half a banana or 3 dates.",
         "days": days,
         "shopping": shopping,
     }
