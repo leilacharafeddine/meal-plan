@@ -123,6 +123,11 @@
     .content-area { padding: 32px 14px 120px !important; }
     .day-card { flex: 0 0 84% !important; }
     .shopping-grid { column-count: 1 !important; }
+    /* shopping items on phones: name on its own line, amount + price underneath */
+    .shop-item { flex-wrap: wrap !important; padding: 5px 0 !important; }
+    .shop-name { flex: 1 1 calc(100% - 25px) !important; }
+    .shop-dots { display: none !important; }
+    .shop-qty { flex: 0 0 100% !important; padding-left: 25px; margin-top: 1px; font-size: 11.5px; }
     .timing-grid { grid-template-columns: 1fr !important; }
   }
 </style>
@@ -487,16 +492,16 @@
           </sc-if>
           <div style="display: flex; flex-direction: column; gap: 2px; overflow: hidden; transition: max-height 0.4s ease, opacity 0.3s ease; max-height: {{ cat.pantryMax }}; opacity: {{ cat.pantryOpacity }};">
             <sc-for list="{{ cat.items }}" as="it" hint-placeholder-count="6">
-              <button onClick="{{ it.toggle }}" style="display: flex; align-items: center; width: 100%; background: none; border: none; padding: 3px 0; cursor: pointer; text-align: left; font-family: 'Roboto Mono', monospace; font-size: 12.5px; opacity: {{ it.dim }};">
+              <button class="shop-item" onClick="{{ it.toggle }}" style="display: flex; align-items: center; width: 100%; background: none; border: none; padding: 3px 0; cursor: pointer; text-align: left; font-family: 'Roboto Mono', monospace; font-size: 12.5px; opacity: {{ it.dim }};">
                 <sc-if value="{{ it.checked }}" hint-placeholder-val="{{ false }}">
                   <span style="flex: 0 0 auto; width: 15px; height: 15px; border-radius: 5px; background: {{ cat.color }}; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 11px; margin-right: 10px;">✓</span>
                 </sc-if>
                 <sc-if value="{{ it.notChecked }}" hint-placeholder-val="{{ true }}">
                   <span style="flex: 0 0 auto; width: 15px; height: 15px; border-radius: 5px; border: 1.5px solid rgba(18,54,66,0.35); margin-right: 10px;"></span>
                 </sc-if>
-                <span style="color: #16414c; text-decoration: {{ it.strike }};">{{ it.name }}</span>
-                <span style="flex: 1; border-bottom: 1px dotted rgba(18,54,66,0.25); margin: 0 7px; transform: translateY(-3px);"></span>
-                <span style="color: #5a8a97; white-space: nowrap;">{{ it.qty }}</span>
+                <span class="shop-name" style="color: #16414c; text-decoration: {{ it.strike }};">{{ it.name }}</span>
+                <span class="shop-dots" style="flex: 1; border-bottom: 1px dotted rgba(18,54,66,0.25); margin: 0 7px; transform: translateY(-3px);"></span>
+                <span class="shop-qty" style="color: #5a8a97; white-space: nowrap;">{{ it.qty }}</span>
               </button>
             </sc-for>
           </div>
