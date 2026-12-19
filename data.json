@@ -18,7 +18,7 @@
       "Canned tuna, edamame, tropical fruit, peanut butter",
       "Bread (thin Lebanese bread instead)"
     ],
-    "note": "Dishes about 20 minutes. Spinach and iron-rich food in period weeks. No bread: thin Lebanese bread instead. Labneh is homemade from kefir and salt. One soft cheese per week (labneh week, then halloumi week). Shopping at Mercadona."
+    "note": "Dishes about 20 minutes. Spinach and iron-rich food in period weeks. Bread: thin Lebanese bread only, never heated. No alioli for now. Shopping at Bonpreu (Ausiàs Marc 23), not Mercadona. Labneh is homemade from kefir and salt. One soft cheese per week (labneh week, then halloumi week). Shopping at Mercadona."
   },
   "timing": [
     {
@@ -9608,7 +9608,7 @@
         "summary": "Late luteal; period expected Mon 28 Dec – Fri 1 Jan, so next week is the iron week."
       },
       "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days. No chunks in the soup; toppings go on top.",
-      "budget": "About €34 at Mercadona plus about €4 at the Syrian shop.",
+      "budget": "About €35 at Bonpreu plus about €4 at the Syrian shop.",
       "days": [
         {
           "day": "Monday",
@@ -10695,43 +10695,43 @@
           "items": [
             [
               "Sliced mushrooms",
-              "2 trays · €4.22"
+              "2 trays · €3.42"
             ],
             [
               "Carrots",
-              "1 kg · €1.20"
+              "1 kg · €1.45"
             ],
             [
               "Onions (if none)",
-              "1 kg · €1.40"
+              "1 kg · €1.65"
             ],
             [
               "Courgette",
-              "1 · €0.76"
+              "1 · ~€0.80"
             ],
             [
               "Cucumber",
-              "2 · €0.70"
+              "2 · €1.10"
             ],
             [
               "Potatoes",
-              "2 small · ~€0.60"
+              "2 small · ~€0.64"
             ],
             [
               "Salad leaves",
-              "1 bag · €1.20"
+              "1 bag · ~€1.26"
             ],
             [
               "Bananas",
-              "3 · €1.32"
+              "3 · €0.69"
             ],
             [
               "Kiwis",
-              "4 · €1.60"
+              "4 · ~€1.68"
             ],
             [
               "Apple",
-              "1 · €0.42"
+              "1 · ~€0.44"
             ]
           ]
         },
@@ -10740,7 +10740,7 @@
           "items": [
             [
               "Pork tenderloin",
-              "1 pack · €4.84"
+              "1 pack · €5.12"
             ]
           ]
         },
@@ -10753,7 +10753,7 @@
             ],
             [
               "Light cooking cream",
-              "3 × 200 ml · €1.85"
+              "3 × 200 ml · ~€1.94"
             ],
             [
               "Milk",
@@ -10761,7 +10761,7 @@
             ],
             [
               "Eggs (if you're out)",
-              "6 · €1.80"
+              "6 · €2.05"
             ]
           ]
         },
@@ -10774,7 +10774,7 @@
             ],
             [
               "Roasted red peppers",
-              "3 jars · €1.35"
+              "1 jar · €1.99"
             ]
           ]
         },
@@ -10918,7 +10918,7 @@
         "summary": "Period expected Mon 28 Dec – Fri 1 Jan: iron-rich food (spinach, beef, lentils, chickpeas)."
       },
       "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days.",
-      "budget": "About €30 at Mercadona plus about €5 at the Syrian shop.",
+      "budget": "About €32 at Bonpreu plus about €5 at the Syrian shop.",
       "days": [
         {
           "day": "Monday",
@@ -11990,35 +11990,35 @@
           "items": [
             [
               "Sliced mushrooms",
-              "1 tray · €2.11"
+              "1 tray · €1.71"
             ],
             [
               "Onions (if none)",
-              "1 kg · €1.40"
+              "1 kg · €1.65"
             ],
             [
               "Cucumber",
-              "3 · €1.05"
+              "3 · €1.65"
             ],
             [
               "Baby spinach",
-              "2 bags · €2.30"
+              "2 bags · ~€2.42"
             ],
             [
               "Bananas",
-              "2 · €0.88"
+              "2 · €0.46"
             ],
             [
               "Kiwis",
-              "2 · €0.80"
+              "2 · ~€0.84"
             ],
             [
               "Apple",
-              "1 · €0.42"
+              "1 · ~€0.44"
             ],
             [
               "Red pepper",
-              "1 · €1.02"
+              "1 · ~€1.07"
             ]
           ]
         },
@@ -12027,7 +12027,7 @@
           "items": [
             [
               "Beef steaks (for frying)",
-              "1 pack, 550 g · €10.01"
+              "1 pack, 550 g · ~€10.51"
             ]
           ]
         },
@@ -12040,11 +12040,11 @@
             ],
             [
               "Eggs",
-              "6 · €1.80"
+              "6 · €2.05"
             ],
             [
               "Hummus",
-              "2 tubs · €2.10"
+              "2 tubs · ~€2.20"
             ]
           ]
         },
@@ -12053,19 +12053,19 @@
           "items": [
             [
               "Roasted red peppers (if none left)",
-              "3 jars · €1.35"
+              "1 jar · €1.99"
             ],
             [
               "Chickpeas (cooked, jar)",
-              "1 jar · €0.80"
+              "1 jar · ~€0.84"
             ],
             [
               "Lentils (cooked, jar)",
-              "1 jar · €0.90"
+              "1 jar · ~€0.95"
             ],
             [
               "Crispy fried onions",
-              "1 tub · €1.15"
+              "1 tub · ~€1.21"
             ]
           ]
         },
@@ -12074,7 +12074,7 @@
           "items": [
             [
               "Spinach portions",
-              "450 g · €0.95"
+              "450 g · ~€1.00"
             ]
           ]
         },
@@ -12193,7 +12193,7 @@
         "summary": "Follicular phase: fresh meals and lean protein, good strength days."
       },
       "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days.",
-      "budget": "About €33 at Mercadona plus about €2 at the Syrian shop.",
+      "budget": "About €33 at Bonpreu plus about €2 at the Syrian shop.",
       "days": [
         {
           "day": "Monday",
@@ -13294,35 +13294,35 @@
           "items": [
             [
               "Sliced mushrooms",
-              "3 trays · €6.33"
+              "3 trays · €5.13"
             ],
             [
               "Onions (if none)",
-              "1 kg · €1.40"
+              "1 kg · €1.65"
             ],
             [
               "Cucumber",
-              "3 · €1.05"
+              "3 · €1.65"
             ],
             [
               "Potatoes",
-              "3 small · ~€0.90"
+              "3 small · ~€0.96"
             ],
             [
               "Salad leaves",
-              "1 bag · €1.20"
+              "1 bag · ~€1.26"
             ],
             [
               "Bananas",
-              "3 · €1.32"
+              "3 · €0.69"
             ],
             [
               "Kiwis",
-              "4 · €1.60"
+              "4 · ~€1.68"
             ],
             [
               "Apple",
-              "1 · €0.42"
+              "1 · ~€0.44"
             ]
           ]
         },
@@ -13331,11 +13331,11 @@
           "items": [
             [
               "Boneless chicken thighs",
-              "1 pack, 550 g · €3.74"
+              "1 pack, 550 g · ~€3.93"
             ],
             [
               "Pork meatballs",
-              "1 pack (14) · €4.55"
+              "1 pack (14) · ~€4.78"
             ]
           ]
         },
@@ -13352,15 +13352,15 @@
             ],
             [
               "Eggs",
-              "6 · €1.80"
+              "6 · €2.05"
             ],
             [
               "Hummus",
-              "1 tub · €1.05"
+              "1 tub · ~€1.10"
             ],
             [
               "Burrata",
-              "1 · €2.20"
+              "1 · ~€2.31"
             ]
           ]
         },
@@ -13369,7 +13369,7 @@
           "items": [
             [
               "White beans (cooked, jar)",
-              "1 jar · €0.75"
+              "1 jar · ~€0.79"
             ]
           ]
         },
@@ -13378,7 +13378,7 @@
           "items": [
             [
               "Green beans",
-              "1 kg · €1.30"
+              "1 kg · ~€1.37"
             ]
           ]
         },
@@ -13509,7 +13509,7 @@
         "summary": "Follicular → ovulation window: colourful veg, lean protein, high energy."
       },
       "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days.",
-      "budget": "About €39 at Mercadona plus about €5 at the Syrian shop.",
+      "budget": "About €40 at Bonpreu plus about €5 at the Syrian shop.",
       "days": [
         {
           "day": "Monday",
@@ -14624,51 +14624,51 @@
           "items": [
             [
               "Sliced mushrooms",
-              "2 trays · €4.22"
+              "2 trays · €3.42"
             ],
             [
               "Carrots",
-              "1 kg · €1.20"
+              "1 kg · €1.45"
             ],
             [
               "Onions (if none)",
-              "1 kg · €1.40"
+              "1 kg · €1.65"
             ],
             [
               "Courgette",
-              "1 · €0.76"
+              "1 · ~€0.80"
             ],
             [
               "Cucumber",
-              "4 · €1.40"
+              "4 · €2.20"
             ],
             [
               "Potatoes",
-              "3 small · ~€0.90"
+              "3 small · ~€0.96"
             ],
             [
               "Salad leaves",
-              "1 bag · €1.20"
+              "1 bag · ~€1.26"
             ],
             [
               "Baby spinach",
-              "1 bag · €1.15"
+              "1 bag · ~€1.21"
             ],
             [
               "Bananas",
-              "3 · €1.32"
+              "3 · €0.69"
             ],
             [
               "Kiwis",
-              "3 · €1.20"
+              "3 · ~€1.26"
             ],
             [
               "Apple",
-              "1 · €0.42"
+              "1 · ~€0.44"
             ],
             [
               "Red pepper",
-              "1 · €1.02"
+              "1 · ~€1.07"
             ]
           ]
         },
@@ -14677,15 +14677,15 @@
           "items": [
             [
               "Pork tenderloin",
-              "1 pack · €4.84"
+              "1 pack · €5.12"
             ],
             [
               "Beef burgers",
-              "1 pack of 4 · €5.90"
+              "1 pack of 4 · ~€6.20"
             ],
             [
               "Diced ham",
-              "2 × 100 g · €2.65"
+              "2 × 100 g · ~€2.78"
             ]
           ]
         },
@@ -14698,15 +14698,15 @@
             ],
             [
               "Eggs",
-              "6 · €1.80"
+              "6 · €2.05"
             ],
             [
               "Hummus",
-              "2 tubs · €2.10"
+              "2 tubs · ~€2.20"
             ],
             [
               "Feta cubes",
-              "1 tub · €2.50"
+              "1 tub · ~€2.62"
             ]
           ]
         },
@@ -14715,7 +14715,7 @@
           "items": [
             [
               "Chickpeas (cooked, jar)",
-              "1 jar · €0.80"
+              "1 jar · ~€0.84"
             ]
           ]
         },
@@ -14847,7 +14847,7 @@
         "summary": "Luteal phase: steady, warm meals with complex carbs and magnesium."
       },
       "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days.",
-      "budget": "About €32 at Mercadona plus about €2 at the Syrian shop.",
+      "budget": "About €32 at Bonpreu plus about €2 at the Syrian shop.",
       "days": [
         {
           "day": "Monday",
@@ -15955,35 +15955,35 @@
           "items": [
             [
               "Sliced mushrooms",
-              "1 tray · €2.11"
+              "1 tray · €1.71"
             ],
             [
               "Onions (if none)",
-              "1 kg · €1.40"
+              "1 kg · €1.65"
             ],
             [
               "Cucumber",
-              "4 · €1.40"
+              "4 · €2.20"
             ],
             [
               "Salad leaves",
-              "1 bag · €1.20"
+              "1 bag · ~€1.26"
             ],
             [
               "Bananas",
-              "3 · €1.32"
+              "3 · €0.69"
             ],
             [
               "Kiwis",
-              "4 · €1.60"
+              "4 · ~€1.68"
             ],
             [
               "Apple",
-              "1 · €0.42"
+              "1 · ~€0.44"
             ],
             [
               "Pumpkin chunks",
-              "1 tray, 560 g · €2.24"
+              "1 tray, 560 g · ~€2.35"
             ]
           ]
         },
@@ -15992,7 +15992,7 @@
           "items": [
             [
               "Turkey breast fillets",
-              "1 pack · €5.16"
+              "1 pack · ~€5.42"
             ]
           ]
         },
@@ -16009,11 +16009,11 @@
             ],
             [
               "Eggs",
-              "6 · €1.80"
+              "6 · €2.05"
             ],
             [
               "Hummus",
-              "2 tubs · €2.10"
+              "2 tubs · ~€2.20"
             ]
           ]
         },
@@ -16022,7 +16022,7 @@
           "items": [
             [
               "White beans (cooked, jar)",
-              "1 jar · €0.75"
+              "1 jar · ~€0.79"
             ]
           ]
         },
@@ -16166,7 +16166,7 @@
         "summary": "Period expected Mon 25 – Fri 29 Jan: iron-rich food (lentils, beef, spinach, chickpeas)."
       },
       "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days.",
-      "budget": "About €19 at Mercadona plus about €7 at the Syrian shop.",
+      "budget": "About €21 at Bonpreu plus about €7 at the Syrian shop.",
       "days": [
         {
           "day": "Monday",
@@ -17281,39 +17281,39 @@
           "items": [
             [
               "Carrots",
-              "1 kg · €1.20"
+              "1 kg · €1.45"
             ],
             [
               "Onions (if none)",
-              "1 kg · €1.40"
+              "1 kg · €1.65"
             ],
             [
               "Cucumber",
-              "3 · €1.05"
+              "3 · €1.65"
             ],
             [
               "Potatoes",
-              "2 small · ~€0.60"
+              "2 small · ~€0.64"
             ],
             [
               "Baby spinach",
-              "2 bags · €2.30"
+              "2 bags · ~€2.42"
             ],
             [
               "Bananas",
-              "3 · €1.32"
+              "3 · €0.69"
             ],
             [
               "Kiwis",
-              "3 · €1.20"
+              "3 · ~€1.26"
             ],
             [
               "Apple",
-              "1 · €0.42"
+              "1 · ~€0.44"
             ],
             [
               "Red pepper",
-              "1 · €1.02"
+              "1 · ~€1.07"
             ]
           ]
         },
@@ -17326,15 +17326,15 @@
             ],
             [
               "Eggs",
-              "6 · €1.80"
+              "6 · €2.05"
             ],
             [
               "Hummus",
-              "2 tubs · €2.10"
+              "2 tubs · ~€2.20"
             ],
             [
               "Feta cubes",
-              "1 tub · €2.50"
+              "1 tub · ~€2.62"
             ]
           ]
         },
@@ -17343,7 +17343,7 @@
           "items": [
             [
               "Chickpeas (cooked, jar)",
-              "1 jar · €0.80"
+              "1 jar · ~€0.84"
             ]
           ]
         },
@@ -17352,7 +17352,7 @@
           "items": [
             [
               "Spinach portions",
-              "450 g · €0.95"
+              "450 g · ~€1.00"
             ]
           ]
         },

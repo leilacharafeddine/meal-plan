@@ -5,7 +5,8 @@ Same rules as week 1 (see build_winter.py), plus:
   Labneh is homemade from plain kefir + salt, so labneh weeks buy kefir, never labneh.
 - Period weeks (W53, W04): spinach and iron-rich food.
 - Max one chicken dish a week; eggs on 3 mornings at most.
-- Shopping list in English with Mercadona prices (online shop, Barcelona, 19 Dec 2026).
+- Shopping list in English with Bonpreu prices (Bonpreu, Carrer d'Ausiàs Marc 23; she no longer shops at Mercadona).
+  Bonpreu's online shop blocks automated reads, so prices not checked by hand are Mercadona's +5%, marked "~".
   "~" marks an estimate (loose produce, Syrian shop).
 """
 import datetime as dt
@@ -24,7 +25,7 @@ CAT = {
     "potato": ("Potatoes", "1 small", 0.30, True),
     "leaves": ("Salad leaves", "1 bag", 1.20, False),
     "spinach_baby": ("Baby spinach", "1 bag", 1.15, False),
-    "banana": ("Bananas", "1", 0.44, False),
+    "banana": ("Bananas", "1", 0.23, False),
     "kiwi": ("Kiwis", "1", 0.40, False),
     "apple": ("Apple", "1", 0.42, False),
     "red_pepper": ("Red pepper", "1", 1.02, False),
@@ -55,7 +56,6 @@ CAT = {
     "green_beans": ("Green beans", "1 kg", 1.30, False),
     "halloumi": ("Halloumi", "1 block", 3.50, True),
     "red_lentils": ("Red lentils (if none)", "500 g", 2.00, True),
-    # Mercadona has no 100% thin Lebanese bread online; price is its fibre & sesame crispbread (250 g).
     "crackers": ("Thin Lebanese bread", "1 pack", 1.50, True),
 }
 
@@ -68,6 +68,28 @@ SECTION = {
     "Frozen": ["salmon", "peas", "spinach_frozen", "green_beans"],
     "Syrian shop (you buy)": ["crackers", "halloumi", "red_lentils"],
 }
+
+
+# Bonpreu prices checked on 19 Dec 2026 (supermarket comparison). Everything else: Mercadona price +5%, shown with "~".
+BONPREU = {
+    "banana": 0.23,          # sold by the piece
+    "kefir": 2.20,           # 2 × 500 g at €1.10
+    "mushrooms": 1.71,       # €5.35/kg, ~320 g tray
+    "pork": 5.12,            # €8.25/kg
+    "salmon": 5.95, "milk": 0.83, "olives": 1.05, "peas": 1.05,
+    "carrots": 1.45, "onions": 1.65, "cucumber": 0.55, "eggs": 2.05,
+    "peppers_jar": 1.99,     # one bigger jar
+}
+STORE = "Bonpreu"
+
+
+def price_of(key):
+    name, unit, price, est = CAT[key]
+    if key in BONPREU:
+        return BONPREU[key], est
+    if key in SECTION["Syrian shop (you buy)"]:
+        return price, est
+    return round(price * 1.05, 2), True
 
 
 def euro(x):
@@ -193,7 +215,7 @@ def cracker_packs(meals):
 
 
 def budget_text(total, syrian):
-    return f"About €{total} at Mercadona" + (f" plus about €{syrian} at the Syrian shop." if syrian else ". Nothing needed from the Syrian shop.")
+    return f"About €{total} at {STORE}" + (f" plus about €{syrian} at the Syrian shop." if syrian else ". Nothing needed from the Syrian shop.")
 
 
 HOME = "At home: tick what you have"
@@ -222,7 +244,10 @@ def shopping(buy, meals, extra_home=()):
             note = ""
             if isinstance(n, tuple):
                 n, note = n
-            name, unit, price, est = CAT[k]
+            name, unit, _, _ = CAT[k]
+            price, est = price_of(k)
+            if k == "peppers_jar":
+                unit = "1 jar"
             cost = price * n
             if section.startswith("Syrian"):
                 syrian += cost

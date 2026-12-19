@@ -8,7 +8,7 @@ Winter rules (19 Dec 2026):
 - No oven: air fryer, electric hob, microwave, rice cooker, hand blender.
 - No lemon, no broccoli. Garlic: one small clove at most, optional.
 - Less chicken (max one chicken dish a week). Eggs max 3 mornings, mixed into something.
-- No bread (she's cutting it down): thin Lebanese bread instead. Labneh is homemade. One soft cheese per week (labneh week / halloumi week).
+- Thin Lebanese bread only (never heated), no bakery bread. No alioli for now. Labneh is homemade. One soft cheese per week (labneh week / halloumi week).
 - "See recipe" shows on lunches and dinners; on breakfasts only when showRecipe is set (e.g. pancakes).
 """
 import json, datetime as dt
@@ -257,7 +257,7 @@ STANDING = {
         "Canned tuna, edamame, tropical fruit, peanut butter",
         "Bread (thin Lebanese bread instead)",
     ],
-    "note": "Dishes about 20 minutes. Spinach and iron-rich food in period weeks. No bread: thin Lebanese bread instead. Labneh is homemade from kefir and salt. One soft cheese per week (labneh week, then halloumi week). Shopping at Mercadona.",
+    "note": "Dishes about 20 minutes. Spinach and iron-rich food in period weeks. Bread: thin Lebanese bread only, never heated. No alioli for now. Shopping at Bonpreu (Ausiàs Marc 23), not Mercadona. Labneh is homemade from kefir and salt. One soft cheese per week (labneh week, then halloumi week). Shopping at Mercadona.",
 }
 
 TIMING = [
