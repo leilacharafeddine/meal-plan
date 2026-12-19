@@ -268,7 +268,7 @@ TIMING = [
 
 
 def main():
-    from build_winter_weeks import build_weeks, shopping, budget_text
+    from build_winter_weeks import build_weeks, shopping, budget_text, STORE_LINE, PRICE_NOTE
     week = build_w52()
     # Week 1's list uses the same builder as the later weeks, so every ingredient is on it.
     w52_meals = [d["meals"] for d in week["days"]]
@@ -277,6 +277,7 @@ def main():
          "kiwi": 4, "apple": 1, "pork": 1, "kefir": 1, "cream": 1, "milk": 1, "eggs": (1, "if you're out"), "olives": 1,
          "peppers_jar": 1, "salmon": 1, "peas": 1, "red_lentils": 1}, w52_meals)
     week["budget"] = budget_text(total, syrian)
+    week["store"], week["priceNote"] = STORE_LINE, PRICE_NOTE
     (ROOT / "plan" / f"{week['id']}.json").write_text(json.dumps(week, ensure_ascii=False, indent=2) + "\n")
     data_path = ROOT / "data.json"
     data = json.loads(data_path.read_text())

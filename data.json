@@ -10905,7 +10905,9 @@
             ]
           ]
         }
-      ]
+      ],
+      "store": "Bonpreu · Carrer d'Ausiàs Marc 23",
+      "priceNote": "~ = estimate, not yet checked at Bonpreu."
     },
     {
       "id": "2026-W53",
@@ -10919,6 +10921,8 @@
       },
       "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days.",
       "budget": "About €32 at Bonpreu plus about €5 at the Syrian shop.",
+      "store": "Bonpreu · Carrer d'Ausiàs Marc 23",
+      "priceNote": "~ = estimate, not yet checked at Bonpreu.",
       "days": [
         {
           "day": "Monday",
@@ -12194,6 +12198,8 @@
       },
       "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days.",
       "budget": "About €33 at Bonpreu plus about €2 at the Syrian shop.",
+      "store": "Bonpreu · Carrer d'Ausiàs Marc 23",
+      "priceNote": "~ = estimate, not yet checked at Bonpreu.",
       "days": [
         {
           "day": "Monday",
@@ -13510,6 +13516,8 @@
       },
       "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days.",
       "budget": "About €40 at Bonpreu plus about €5 at the Syrian shop.",
+      "store": "Bonpreu · Carrer d'Ausiàs Marc 23",
+      "priceNote": "~ = estimate, not yet checked at Bonpreu.",
       "days": [
         {
           "day": "Monday",
@@ -14848,6 +14856,8 @@
       },
       "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days.",
       "budget": "About €32 at Bonpreu plus about €2 at the Syrian shop.",
+      "store": "Bonpreu · Carrer d'Ausiàs Marc 23",
+      "priceNote": "~ = estimate, not yet checked at Bonpreu.",
       "days": [
         {
           "day": "Monday",
@@ -16167,6 +16177,8 @@
       },
       "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days.",
       "budget": "About €21 at Bonpreu plus about €7 at the Syrian shop.",
+      "store": "Bonpreu · Carrer d'Ausiàs Marc 23",
+      "priceNote": "~ = estimate, not yet checked at Bonpreu.",
       "days": [
         {
           "day": "Monday",

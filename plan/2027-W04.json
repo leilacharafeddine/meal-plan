@@ -10,6 +10,8 @@
   },
   "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days.",
   "budget": "About €21 at Bonpreu plus about €7 at the Syrian shop.",
+  "store": "Bonpreu · Carrer d'Ausiàs Marc 23",
+  "priceNote": "~ = estimate, not yet checked at Bonpreu.",
   "days": [
     {
       "day": "Monday",
