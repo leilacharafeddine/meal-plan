@@ -236,8 +236,8 @@ def build_w52():
         "cycle": {"mode": "natural (practice — currently on the pill)", "anchor": "Day 1 = Mon 5 Oct 2026, 28-day cycle, bleed Mon–Fri",
                   "summary": "Late luteal; period expected Mon 28 Dec – Fri 1 Jan, so next week is the iron week."},
         "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days. No chunks in the soup; toppings go on top.",
-        "budget": "About €33 at Mercadona (about €29 if you already have onions and eggs) plus about €9 at the Syrian shop.",
-        "snack": "Budget: about €33 at Mercadona + ~€9 at the Syrian shop. Chia: 1 tbsp a day in oats, pancakes or on labneh. Before a 07:00 class: half a banana or 3 dates.",
+        "budget": "About €32 at Mercadona (about €29 if you already have onions and eggs) plus about €9 at the Syrian shop.",
+        "snack": "Budget: about €32 at Mercadona + ~€9 at the Syrian shop. Chia: 1 tbsp a day in oats, pancakes or on labneh. Before a 07:00 class: half a banana or 3 dates.",
         "days": days,
         "shopping": shopping,
     }
