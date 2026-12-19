@@ -1,0 +1,1327 @@
+{
+  "id": "2027-W02",
+  "label": "11 – 17 January 2027",
+  "index": "Week 2",
+  "tagline": "Winter week 4 · halloumi week. Pea & ham soup, pork in mushroom sauce, halloumi couscous, burger Sunday.",
+  "cycle": {
+    "mode": "natural (practice — currently on the pill)",
+    "anchor": "Day 1 = Mon 5 Oct 2026, 28-day cycle, bleed Mon–Fri",
+    "summary": "Follicular → ovulation window: colourful veg, lean protein, high energy."
+  },
+  "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days.",
+  "budget": "About €39 at Mercadona plus about €6 at the Syrian shop.",
+  "days": [
+    {
+      "day": "Monday",
+      "date": "2027-01-11",
+      "training": {
+        "class": "GAP · VivaGym Bruc",
+        "type": "strength",
+        "time": "08:00"
+      },
+      "cycle": {
+        "day": 15,
+        "phase": "Ovulation window",
+        "focus": "Colourful veg, lean protein. High energy."
+      },
+      "meals": [
+        {
+          "slot": "Breakfast",
+          "light": false,
+          "dish": "Air-fried halloumi with cucumber, olives & Lebanese bread",
+          "note": "Ten minutes.",
+          "equipment": [
+            "Air fryer"
+          ],
+          "ingredients": [
+            [
+              "Halloumi",
+              "3 slices (~60 g)"
+            ],
+            [
+              "Lebanese bread",
+              "1"
+            ],
+            [
+              "Cucumber",
+              "½"
+            ],
+            [
+              "Olives",
+              "5"
+            ],
+            [
+              "Za'atar",
+              "1 tsp"
+            ],
+            [
+              "Olive oil",
+              "drizzle"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–2 min",
+              "text": "Slice the halloumi 1 cm thick. Brush with a little oil."
+            },
+            {
+              "at": "2–10 min",
+              "text": "Air fryer, 200°C, 8 min, flip halfway. Bread in for the last 2 min."
+            },
+            {
+              "at": "10–11 min",
+              "text": "Plate with cucumber and olives. Za'atar and olive oil on top."
+            }
+          ],
+          "minutes": 11
+        },
+        {
+          "slot": "Lunch",
+          "light": false,
+          "dish": "Pea & potato soup with crispy ham",
+          "note": "This week's soup. Cook ×2.",
+          "equipment": [
+            "Pot",
+            "Hand blender",
+            "Frying pan"
+          ],
+          "ingredients": [
+            [
+              "Frozen peas",
+              "300 g"
+            ],
+            [
+              "Onion",
+              "1"
+            ],
+            [
+              "Potato",
+              "1 small"
+            ],
+            [
+              "Butter",
+              "15 g"
+            ],
+            [
+              "Chicken stock",
+              "600 ml"
+            ],
+            [
+              "Diced ham",
+              "100 g"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–5 min",
+              "text": "Chop the onion and potato small. Pot, medium, butter. Soften 5 min."
+            },
+            {
+              "at": "5–13 min",
+              "text": "Add the stock. Simmer 8 min until the potato is soft."
+            },
+            {
+              "at": "13–15 min",
+              "text": "Add the peas. Cook 2 min."
+            },
+            {
+              "at": "10–14 min",
+              "text": "Dry pan, medium-high. Crisp the ham, 3–4 min."
+            },
+            {
+              "at": "15–17 min",
+              "text": "Hand blender until completely smooth. Pepper."
+            },
+            {
+              "at": "17–18 min",
+              "text": "One bowl with half the crispy ham on top. Cool and fridge the rest."
+            }
+          ],
+          "minutes": 18
+        },
+        {
+          "slot": "Dinner",
+          "light": true,
+          "dish": "Feta, hummus & cucumber plate",
+          "note": "No cooking.",
+          "equipment": [
+            "Plate"
+          ],
+          "ingredients": [
+            [
+              "Feta",
+              "40 g"
+            ],
+            [
+              "Hummus",
+              "3 tbsp"
+            ],
+            [
+              "Cucumber",
+              "½"
+            ],
+            [
+              "Lebanese bread",
+              "1"
+            ],
+            [
+              "Olives",
+              "5"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–5 min",
+              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and bread on the side."
+            }
+          ],
+          "minutes": 5
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "date": "2027-01-12",
+      "training": {
+        "class": "GAP",
+        "type": "strength",
+        "time": "07:00 / 08:00",
+        "options": [
+          "Bruc · 07:00",
+          "Sant Joan · 08:00"
+        ]
+      },
+      "cycle": {
+        "day": 16,
+        "phase": "Ovulation window",
+        "focus": "Colourful veg, lean protein. High energy."
+      },
+      "meals": [
+        {
+          "slot": "Breakfast",
+          "light": false,
+          "dish": "Chia pudding with kiwi & almonds",
+          "note": "Made the night before.",
+          "equipment": [
+            "Jar (fridge overnight)",
+            "Microwave (optional)"
+          ],
+          "ingredients": [
+            [
+              "Chia seeds",
+              "2 tbsp"
+            ],
+            [
+              "Milk",
+              "150 ml"
+            ],
+            [
+              "Honey",
+              "1 tsp"
+            ],
+            [
+              "Cinnamon",
+              "pinch"
+            ],
+            [
+              "Kiwi",
+              "1"
+            ],
+            [
+              "Almonds",
+              "10"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "Night before",
+              "text": "Jar: chia, milk, honey, cinnamon. Stir, wait 2 min, stir again. Fridge."
+            },
+            {
+              "at": "0–2 min",
+              "text": "Stir. Microwave 1 min if you want it warm."
+            },
+            {
+              "at": "2–3 min",
+              "text": "Top with sliced kiwi and chopped almonds."
+            }
+          ],
+          "minutes": 3
+        },
+        {
+          "slot": "Lunch",
+          "light": false,
+          "dish": "Pea & potato soup with crispy ham (leftover)",
+          "note": "Second portion of yesterday's lunch.",
+          "equipment": [
+            "Microwave"
+          ],
+          "ingredients": [],
+          "steps": [
+            {
+              "at": "0–3 min",
+              "text": "Microwave 2½–3 min, covered. Stir halfway."
+            },
+            {
+              "at": "3–4 min",
+              "text": "Crispy ham on top."
+            }
+          ],
+          "minutes": 4,
+          "leftoverOf": "Pea & potato soup with crispy ham"
+        },
+        {
+          "slot": "Dinner",
+          "light": true,
+          "dish": "Hummus, roasted pepper, cucumber & Lebanese bread",
+          "note": "No cooking.",
+          "equipment": [
+            "Plate"
+          ],
+          "ingredients": [
+            [
+              "Hummus",
+              "4 tbsp"
+            ],
+            [
+              "Roasted red pepper (jar)",
+              "½"
+            ],
+            [
+              "Cucumber",
+              "½"
+            ],
+            [
+              "Lebanese bread",
+              "1"
+            ],
+            [
+              "Olives",
+              "5"
+            ],
+            [
+              "Almonds",
+              "10"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–5 min",
+              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and bread around it."
+            }
+          ],
+          "minutes": 5
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "date": "2027-01-13",
+      "training": {
+        "class": "GAP · VivaGym Bruc",
+        "type": "strength",
+        "time": "08:00"
+      },
+      "cycle": {
+        "day": 17,
+        "phase": "Luteal (early)",
+        "focus": "Complex carbs and steady meals."
+      },
+      "meals": [
+        {
+          "slot": "Breakfast",
+          "light": false,
+          "dish": "Banana-oat pancakes with honey & kiwi",
+          "note": "No flour. Ten minutes.",
+          "equipment": [
+            "Hand blender + tall jug",
+            "Non-stick frying pan"
+          ],
+          "ingredients": [
+            [
+              "Banana (ripe)",
+              "1"
+            ],
+            [
+              "Egg",
+              "1"
+            ],
+            [
+              "Oats",
+              "40 g"
+            ],
+            [
+              "Chia seeds",
+              "1 tsp"
+            ],
+            [
+              "Cinnamon",
+              "pinch"
+            ],
+            [
+              "Butter",
+              "for the pan"
+            ],
+            [
+              "Honey",
+              "1 tsp"
+            ],
+            [
+              "Kiwi",
+              "1"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–2 min",
+              "text": "Tall jug: banana, egg, oats, chia, cinnamon. Blitz smooth with the hand blender."
+            },
+            {
+              "at": "2–3 min",
+              "text": "Non-stick pan, medium heat, a little butter."
+            },
+            {
+              "at": "3–9 min",
+              "text": "2 tbsp batter per pancake. Flip when bubbles appear, about 2 min a side."
+            },
+            {
+              "at": "9–10 min",
+              "text": "Stack. Honey and sliced kiwi on top."
+            }
+          ],
+          "minutes": 10,
+          "showRecipe": true
+        },
+        {
+          "slot": "Lunch",
+          "light": false,
+          "dish": "Pork tenderloin in mushroom sauce with brown rice",
+          "note": "Cook ×2. Tomorrow's lunch is the second portion. Start the rice cooker first.",
+          "equipment": [
+            "Rice cooker",
+            "Frying pan"
+          ],
+          "ingredients": [
+            [
+              "Brown rice",
+              "150 g"
+            ],
+            [
+              "Pork tenderloin (solomillo de cerdo)",
+              "1 (~450 g)"
+            ],
+            [
+              "Mushrooms, sliced",
+              "250 g"
+            ],
+            [
+              "Garlic (optional)",
+              "1 small clove"
+            ],
+            [
+              "Nata para cocinar",
+              "100 ml"
+            ],
+            [
+              "Caldo de pollo",
+              "100 ml"
+            ],
+            [
+              "Mustard (optional)",
+              "1 tsp"
+            ],
+            [
+              "Frozen peas",
+              "2 handfuls"
+            ],
+            [
+              "Parsley",
+              "a little"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "Earlier",
+              "text": "Rice cooker: 150 g brown rice, water to the brown-rice line. Start it ~45 min before lunch; it runs on its own."
+            },
+            {
+              "at": "0–3 min",
+              "text": "Slice the pork into 2 cm rounds. Salt and pepper."
+            },
+            {
+              "at": "3–9 min",
+              "text": "Pan, high heat, a little oil. Sear the pork 3 min a side. Set aside."
+            },
+            {
+              "at": "9–14 min",
+              "text": "Same pan, medium. Mushrooms (and the garlic, if using), 5 min."
+            },
+            {
+              "at": "14–18 min",
+              "text": "Add nata, stock, mustard and peas. Pork back in. Simmer 4 min."
+            },
+            {
+              "at": "18–20 min",
+              "text": "Parsley on top. Plate half with rice. Box the other half for tomorrow."
+            }
+          ],
+          "minutes": 20
+        },
+        {
+          "slot": "Dinner",
+          "light": true,
+          "dish": "Feta, hummus & cucumber plate",
+          "note": "No cooking.",
+          "equipment": [
+            "Plate"
+          ],
+          "ingredients": [
+            [
+              "Feta",
+              "40 g"
+            ],
+            [
+              "Hummus",
+              "3 tbsp"
+            ],
+            [
+              "Cucumber",
+              "½"
+            ],
+            [
+              "Lebanese bread",
+              "1"
+            ],
+            [
+              "Olives",
+              "5"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–5 min",
+              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and bread on the side."
+            }
+          ],
+          "minutes": 5
+        }
+      ]
+    },
+    {
+      "day": "Thursday",
+      "date": "2027-01-14",
+      "training": {
+        "class": "Pilates · Sant Joan",
+        "type": "pilates",
+        "time": "08:00"
+      },
+      "cycle": {
+        "day": 18,
+        "phase": "Luteal (early)",
+        "focus": "Complex carbs and steady meals."
+      },
+      "meals": [
+        {
+          "slot": "Breakfast",
+          "light": false,
+          "dish": "Warm cinnamon oats with apple, chia & almonds",
+          "note": "Six minutes in the microwave.",
+          "equipment": [
+            "Microwave",
+            "Big bowl"
+          ],
+          "ingredients": [
+            [
+              "Oats",
+              "50 g"
+            ],
+            [
+              "Milk",
+              "250 ml"
+            ],
+            [
+              "Chia seeds",
+              "1 tbsp"
+            ],
+            [
+              "Apple",
+              "½"
+            ],
+            [
+              "Cinnamon",
+              "½ tsp"
+            ],
+            [
+              "Honey",
+              "1 tsp"
+            ],
+            [
+              "Almonds",
+              "10"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–1 min",
+              "text": "Big bowl: oats, milk, chia, cinnamon."
+            },
+            {
+              "at": "1–4 min",
+              "text": "Microwave 3 min. Stir halfway."
+            },
+            {
+              "at": "4–6 min",
+              "text": "Grate in the apple. Honey and chopped almonds on top."
+            }
+          ],
+          "minutes": 6
+        },
+        {
+          "slot": "Lunch",
+          "light": false,
+          "dish": "Pork tenderloin in mushroom sauce with brown rice (leftover)",
+          "note": "Second portion of yesterday's lunch.",
+          "equipment": [
+            "Microwave"
+          ],
+          "ingredients": [],
+          "steps": [
+            {
+              "at": "0–3 min",
+              "text": "Microwave 2½–3 min, covered. Stir halfway."
+            },
+            {
+              "at": "3–4 min",
+              "text": "Plate and eat."
+            }
+          ],
+          "minutes": 4,
+          "leftoverOf": "Pork tenderloin in mushroom sauce with brown rice"
+        },
+        {
+          "slot": "Dinner",
+          "light": true,
+          "dish": "Hummus, roasted pepper, cucumber & Lebanese bread",
+          "note": "No cooking.",
+          "equipment": [
+            "Plate"
+          ],
+          "ingredients": [
+            [
+              "Hummus",
+              "4 tbsp"
+            ],
+            [
+              "Roasted red pepper (jar)",
+              "½"
+            ],
+            [
+              "Cucumber",
+              "½"
+            ],
+            [
+              "Lebanese bread",
+              "1"
+            ],
+            [
+              "Olives",
+              "5"
+            ],
+            [
+              "Almonds",
+              "10"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–5 min",
+              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and bread around it."
+            }
+          ],
+          "minutes": 5
+        }
+      ]
+    },
+    {
+      "day": "Friday",
+      "date": "2027-01-15",
+      "training": {
+        "class": "V-Power · VivaGym Bruc",
+        "type": "strength",
+        "time": "07:00"
+      },
+      "cycle": {
+        "day": 19,
+        "phase": "Luteal (early)",
+        "focus": "Complex carbs and steady meals."
+      },
+      "meals": [
+        {
+          "slot": "Breakfast",
+          "light": false,
+          "dish": "Mushroom, spinach & egg on toasted Lebanese bread",
+          "note": "Eight minutes.",
+          "equipment": [
+            "Frying pan",
+            "Air fryer (toast)"
+          ],
+          "ingredients": [
+            [
+              "Mushrooms, sliced",
+              "80 g"
+            ],
+            [
+              "Baby spinach",
+              "1 handful"
+            ],
+            [
+              "Butter",
+              "10 g"
+            ],
+            [
+              "Egg",
+              "1"
+            ],
+            [
+              "Lebanese bread",
+              "1"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–4 min",
+              "text": "Pan, medium-high, butter. Fry the mushrooms until golden."
+            },
+            {
+              "at": "0–3 min",
+              "text": "Air fryer, 200°C, 3 min for the bread."
+            },
+            {
+              "at": "4–5 min",
+              "text": "Add the spinach. Wilt 1 min."
+            },
+            {
+              "at": "5–7 min",
+              "text": "Crack in the egg. Stir through until just set."
+            },
+            {
+              "at": "7–8 min",
+              "text": "Spoon onto the bread."
+            }
+          ],
+          "minutes": 8
+        },
+        {
+          "slot": "Lunch",
+          "light": false,
+          "dish": "Halloumi, chickpea & roasted veg couscous",
+          "note": "Cook ×2. Warm, over a few leaves.",
+          "equipment": [
+            "Air fryer",
+            "Pot or kettle"
+          ],
+          "ingredients": [
+            [
+              "Couscous",
+              "120 g"
+            ],
+            [
+              "Chickpeas (jar)",
+              "1 jar"
+            ],
+            [
+              "Halloumi",
+              "120 g"
+            ],
+            [
+              "Carrots",
+              "2"
+            ],
+            [
+              "Courgette",
+              "½ small"
+            ],
+            [
+              "Red pepper",
+              "1"
+            ],
+            [
+              "Vegetable stock",
+              "150 ml"
+            ],
+            [
+              "Za'atar",
+              "2 tbsp"
+            ],
+            [
+              "Salad leaves",
+              "1 handful"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–3 min",
+              "text": "Carrots into thin coins, courgette and pepper into chunks, halloumi into cubes. Drain the chickpeas."
+            },
+            {
+              "at": "3–15 min",
+              "text": "Air fryer, 200°C, 12 min: veg and chickpeas with oil and 1 tbsp za'atar. Halloumi in for the last 6 min."
+            },
+            {
+              "at": "5–10 min",
+              "text": "Heat the stock. Pour over the couscous, cover 5 min, fluff."
+            },
+            {
+              "at": "15–18 min",
+              "text": "Mix with the rest of the za'atar and a drizzle of oil. Plate half over leaves. Box the rest."
+            }
+          ],
+          "minutes": 18
+        },
+        {
+          "slot": "Dinner",
+          "light": true,
+          "dish": "Feta, hummus & cucumber plate",
+          "note": "No cooking.",
+          "equipment": [
+            "Plate"
+          ],
+          "ingredients": [
+            [
+              "Feta",
+              "40 g"
+            ],
+            [
+              "Hummus",
+              "3 tbsp"
+            ],
+            [
+              "Cucumber",
+              "½"
+            ],
+            [
+              "Lebanese bread",
+              "1"
+            ],
+            [
+              "Olives",
+              "5"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–5 min",
+              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and bread on the side."
+            }
+          ],
+          "minutes": 5
+        }
+      ]
+    },
+    {
+      "day": "Saturday",
+      "date": "2027-01-16",
+      "training": {
+        "class": "Rest",
+        "type": "rest",
+        "time": ""
+      },
+      "cycle": {
+        "day": 20,
+        "phase": "Luteal (early)",
+        "focus": "Complex carbs and steady meals."
+      },
+      "meals": [
+        {
+          "slot": "Breakfast",
+          "light": false,
+          "dish": "Chia pudding with kiwi & almonds",
+          "note": "Made the night before.",
+          "equipment": [
+            "Jar (fridge overnight)",
+            "Microwave (optional)"
+          ],
+          "ingredients": [
+            [
+              "Chia seeds",
+              "2 tbsp"
+            ],
+            [
+              "Milk",
+              "150 ml"
+            ],
+            [
+              "Honey",
+              "1 tsp"
+            ],
+            [
+              "Cinnamon",
+              "pinch"
+            ],
+            [
+              "Kiwi",
+              "1"
+            ],
+            [
+              "Almonds",
+              "10"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "Night before",
+              "text": "Jar: chia, milk, honey, cinnamon. Stir, wait 2 min, stir again. Fridge."
+            },
+            {
+              "at": "0–2 min",
+              "text": "Stir. Microwave 1 min if you want it warm."
+            },
+            {
+              "at": "2–3 min",
+              "text": "Top with sliced kiwi and chopped almonds."
+            }
+          ],
+          "minutes": 3
+        },
+        {
+          "slot": "Lunch",
+          "light": false,
+          "dish": "Halloumi, chickpea & roasted veg couscous (leftover)",
+          "note": "Second portion of yesterday's lunch.",
+          "equipment": [
+            "Microwave"
+          ],
+          "ingredients": [],
+          "steps": [
+            {
+              "at": "0–3 min",
+              "text": "Microwave 2½–3 min, covered. Stir halfway."
+            },
+            {
+              "at": "3–4 min",
+              "text": "Over a few leaves."
+            }
+          ],
+          "minutes": 4,
+          "leftoverOf": "Halloumi, chickpea & roasted veg couscous"
+        },
+        {
+          "slot": "Dinner",
+          "light": true,
+          "dish": "Hummus, roasted pepper, cucumber & Lebanese bread",
+          "note": "No cooking.",
+          "equipment": [
+            "Plate"
+          ],
+          "ingredients": [
+            [
+              "Hummus",
+              "4 tbsp"
+            ],
+            [
+              "Roasted red pepper (jar)",
+              "½"
+            ],
+            [
+              "Cucumber",
+              "½"
+            ],
+            [
+              "Lebanese bread",
+              "1"
+            ],
+            [
+              "Olives",
+              "5"
+            ],
+            [
+              "Almonds",
+              "10"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–5 min",
+              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and bread around it."
+            }
+          ],
+          "minutes": 5
+        }
+      ]
+    },
+    {
+      "day": "Sunday",
+      "date": "2027-01-17",
+      "training": {
+        "class": "Run or cycling",
+        "type": "cardio",
+        "time": "Any time",
+        "options": [
+          "Run",
+          "Cycling"
+        ]
+      },
+      "cycle": {
+        "day": 21,
+        "phase": "Luteal (early)",
+        "focus": "Complex carbs and steady meals."
+      },
+      "meals": [
+        {
+          "slot": "Breakfast",
+          "light": false,
+          "dish": "Fluffy pancakes with honey & banana",
+          "note": "Twelve minutes.",
+          "equipment": [
+            "Bowl + fork or whisk",
+            "Non-stick frying pan"
+          ],
+          "ingredients": [
+            [
+              "Flour",
+              "80 g"
+            ],
+            [
+              "Baking powder",
+              "1 tsp"
+            ],
+            [
+              "Sugar",
+              "1 tsp"
+            ],
+            [
+              "Salt",
+              "pinch"
+            ],
+            [
+              "Egg",
+              "1"
+            ],
+            [
+              "Milk",
+              "120 ml"
+            ],
+            [
+              "Butter",
+              "for the pan"
+            ],
+            [
+              "Honey",
+              "1 tsp"
+            ],
+            [
+              "Banana",
+              "½"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–3 min",
+              "text": "Bowl: flour, baking powder, sugar, salt. Whisk in the egg and milk until just smooth."
+            },
+            {
+              "at": "3–4 min",
+              "text": "Non-stick pan, medium-low, a little butter."
+            },
+            {
+              "at": "4–11 min",
+              "text": "A small ladle per pancake. Flip when the top bubbles, about 2 min a side."
+            },
+            {
+              "at": "11–12 min",
+              "text": "Stack. Honey and sliced banana on top."
+            }
+          ],
+          "minutes": 12,
+          "showRecipe": true
+        },
+        {
+          "slot": "Lunch",
+          "light": false,
+          "dish": "Burger with air-fryer potato wedges & warm salad",
+          "note": "Fresh today. Freeze the other 2 burgers for week 6.",
+          "equipment": [
+            "Air fryer",
+            "Frying pan"
+          ],
+          "ingredients": [
+            [
+              "Beef burgers",
+              "2"
+            ],
+            [
+              "Potatoes",
+              "2 small"
+            ],
+            [
+              "Salad leaves",
+              "1 handful"
+            ],
+            [
+              "Cucumber",
+              "½"
+            ],
+            [
+              "Alioli",
+              "1 tbsp"
+            ],
+            [
+              "Lebanese bread",
+              "1"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–2 min",
+              "text": "Cut potatoes into wedges. Oil, salt, paprika."
+            },
+            {
+              "at": "2–20 min",
+              "text": "Air fryer, 200°C, 18 min. Shake halfway."
+            },
+            {
+              "at": "12–20 min",
+              "text": "Pan, medium-high. Burgers 4 min a side."
+            },
+            {
+              "at": "20–22 min",
+              "text": "Leaves and cucumber on the plate. Burgers and wedges on top. Alioli. Bread on the side."
+            }
+          ],
+          "minutes": 22
+        },
+        {
+          "slot": "Dinner",
+          "light": true,
+          "dish": "Feta, hummus & cucumber plate",
+          "note": "No cooking.",
+          "equipment": [
+            "Plate"
+          ],
+          "ingredients": [
+            [
+              "Feta",
+              "40 g"
+            ],
+            [
+              "Hummus",
+              "3 tbsp"
+            ],
+            [
+              "Cucumber",
+              "½"
+            ],
+            [
+              "Lebanese bread",
+              "1"
+            ],
+            [
+              "Olives",
+              "5"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–5 min",
+              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and bread on the side."
+            }
+          ],
+          "minutes": 5
+        }
+      ]
+    }
+  ],
+  "shopping": [
+    {
+      "category": "Fruit & veg",
+      "items": [
+        [
+          "Sliced mushrooms",
+          "2 trays · €4.22"
+        ],
+        [
+          "Carrots",
+          "1 kg · €1.20"
+        ],
+        [
+          "Onions (if none)",
+          "1 kg · €1.40"
+        ],
+        [
+          "Courgette",
+          "1 · €0.76"
+        ],
+        [
+          "Cucumber",
+          "4 · €1.40"
+        ],
+        [
+          "Potatoes",
+          "3 small · ~€0.90"
+        ],
+        [
+          "Salad leaves",
+          "1 bag · €1.20"
+        ],
+        [
+          "Baby spinach",
+          "1 bag · €1.15"
+        ],
+        [
+          "Bananas",
+          "3 · €1.32"
+        ],
+        [
+          "Kiwis",
+          "3 · €1.20"
+        ],
+        [
+          "Apple",
+          "1 · €0.42"
+        ],
+        [
+          "Red pepper",
+          "1 · €1.02"
+        ]
+      ]
+    },
+    {
+      "category": "Meat & fish",
+      "items": [
+        [
+          "Pork tenderloin",
+          "1 pack · €4.84"
+        ],
+        [
+          "Beef burgers",
+          "1 pack of 4 · €5.90"
+        ],
+        [
+          "Diced ham",
+          "2 × 100 g · €2.65"
+        ]
+      ]
+    },
+    {
+      "category": "Eggs, dairy & chilled",
+      "items": [
+        [
+          "Milk",
+          "1 L · €0.83"
+        ],
+        [
+          "Eggs",
+          "6 · €1.80"
+        ],
+        [
+          "Hummus",
+          "2 tubs · €2.10"
+        ],
+        [
+          "Feta cubes",
+          "1 tub · €2.50"
+        ]
+      ]
+    },
+    {
+      "category": "Cupboard",
+      "items": [
+        [
+          "Chickpeas (cooked, jar)",
+          "1 jar · €0.80"
+        ]
+      ]
+    },
+    {
+      "category": "Frozen",
+      "items": [
+        [
+          "Peas",
+          "300 g · €1.05"
+        ]
+      ]
+    },
+    {
+      "category": "Syrian shop (you buy)",
+      "items": [
+        [
+          "Lebanese bread",
+          "2 packs · ~€3.00"
+        ],
+        [
+          "Halloumi",
+          "1 block · ~€3.50"
+        ]
+      ]
+    },
+    {
+      "category": "Check pantry",
+      "items": [
+        [
+          "Brown rice",
+          "150 g"
+        ],
+        [
+          "Couscous",
+          "120 g"
+        ],
+        [
+          "Chicken stock",
+          "700 ml"
+        ],
+        [
+          "Vegetable stock",
+          "150 ml"
+        ],
+        [
+          "Cooking cream",
+          "100 ml"
+        ],
+        [
+          "Frozen peas",
+          "2 handfuls (pork)"
+        ],
+        [
+          "Roasted red peppers",
+          "1 jar"
+        ],
+        [
+          "Chia seeds",
+          "5 tbsp"
+        ],
+        [
+          "Oats",
+          "90 g"
+        ],
+        [
+          "Flour + baking powder",
+          "80 g + 1 tsp"
+        ],
+        [
+          "Butter",
+          "~40 g"
+        ],
+        [
+          "Za'atar, paprika, honey, cinnamon",
+          ""
+        ],
+        [
+          "Alioli",
+          "1 tbsp"
+        ],
+        [
+          "Mustard (optional)",
+          ""
+        ],
+        [
+          "Almonds",
+          "~60 g"
+        ],
+        [
+          "Olives",
+          ""
+        ]
+      ]
+    }
+  ]
+}

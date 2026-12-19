@@ -879,6 +879,10 @@ class Component extends DCLogic {
     const weekEnd = new Date(weekStart.getFullYear(), weekStart.getMonth(), weekStart.getDate() + 6);
 
     const data = this.state.data;
+    // Highlight the week that is open below (the one picked in the week selector or by tapping a date).
+    const selWeek = data && data.weeks[this.state.week];
+    const selStart = selWeek ? mondayOfIsoWeek(selWeek.id) : null;
+    const selEnd = selWeek ? weekEndDate(selWeek) : null;
     const cells = [];
     for (let i = 0; i < lead; i++) {
       cells.push({ label: '', bg: 'transparent', opacity: '1', weight: 400, color: '#123842', bleedDot: '0', ovuLine: '0', cursor: 'default', select: () => {} });
@@ -886,11 +890,11 @@ class Component extends DCLogic {
     for (let dd = 1; dd <= daysIn; dd++) {
       const date = new Date(y, m, dd);
       const isToday = date.getTime() === today.getTime();
-      const inThisWeek = date >= weekStart && date <= weekEnd;
+      const inThisWeek = selStart ? (date >= selStart && date <= selEnd) : (date >= weekStart && date <= weekEnd);
       const hasPlan = !!data && data.weeks.some((wk) => weekContainsDate(wk, date));
       cells.push({
         label: String(dd),
-        bg: isToday ? '#123842' : (inThisWeek ? 'rgba(31,159,208,0.12)' : 'transparent'),
+        bg: isToday ? '#123842' : (inThisWeek ? 'rgba(31,159,208,0.28)' : 'transparent'),
         color: isToday ? '#ffffff' : '#123842',
         weight: isToday ? 700 : 400,
         opacity: date < today ? '0.55' : '1',

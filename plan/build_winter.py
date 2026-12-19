@@ -273,11 +273,16 @@ def main():
     (ROOT / "plan" / f"{week['id']}.json").write_text(json.dumps(week, ensure_ascii=False, indent=2) + "\n")
     data_path = ROOT / "data.json"
     data = json.loads(data_path.read_text())
-    data["weeks"] = [w for w in data["weeks"] if w["id"] != week["id"]] + [week]
+    from build_winter_weeks import build_weeks
+    new = [week] + build_weeks()
+    for w in new[1:]:
+        (ROOT / "plan" / f"{w['id']}.json").write_text(json.dumps(w, ensure_ascii=False, indent=2) + "\n")
+    ids = {w["id"] for w in new}
+    data["weeks"] = [w for w in data["weeks"] if w["id"] not in ids] + new
     data["standing"] = STANDING
     data["timing"] = TIMING
     data_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
-    print("wrote", week["id"], "with", sum(len(d["meals"]) for d in week["days"]), "meals")
+    print("wrote", ", ".join(w["id"] + " (" + w.get("budget", "") + ")" for w in new))
 
 
 if __name__ == "__main__":

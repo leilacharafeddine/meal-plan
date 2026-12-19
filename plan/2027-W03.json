@@ -1,0 +1,1292 @@
+{
+  "id": "2027-W03",
+  "label": "18 – 24 January 2027",
+  "index": "Week 3",
+  "tagline": "Winter week 5 · labneh week. Pumpkin & bean soup, meatballs from the freezer, paprika turkey with quinoa, salmon bowl Sunday.",
+  "cycle": {
+    "mode": "natural (practice — currently on the pill)",
+    "anchor": "Day 1 = Mon 5 Oct 2026, 28-day cycle, bleed Mon–Fri",
+    "summary": "Luteal phase: steady, warm meals with complex carbs and magnesium."
+  },
+  "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days.",
+  "budget": "About €32 at Mercadona plus about €3 at the Syrian shop.",
+  "days": [
+    {
+      "day": "Monday",
+      "date": "2027-01-18",
+      "training": {
+        "class": "GAP · VivaGym Bruc",
+        "type": "strength",
+        "time": "08:00"
+      },
+      "cycle": {
+        "day": 22,
+        "phase": "Luteal (late)",
+        "focus": "Warm, grounding meals: complex carbs, magnesium (almonds, oats, beans)."
+      },
+      "meals": [
+        {
+          "slot": "Breakfast",
+          "light": false,
+          "dish": "Labneh plate: za'atar, olives, cucumber & Lebanese bread",
+          "note": "Five minutes, no cooking.",
+          "equipment": [
+            "Plate"
+          ],
+          "ingredients": [
+            [
+              "Labneh",
+              "4 tbsp"
+            ],
+            [
+              "Za'atar",
+              "1 tsp"
+            ],
+            [
+              "Olive oil",
+              "1 tbsp"
+            ],
+            [
+              "Cucumber",
+              "½"
+            ],
+            [
+              "Olives",
+              "6"
+            ],
+            [
+              "Lebanese bread",
+              "1"
+            ],
+            [
+              "Almonds",
+              "10"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–5 min",
+              "text": "Labneh on a plate. Olive oil and za'atar on top. Cucumber, olives, almonds and bread on the side."
+            }
+          ],
+          "minutes": 5
+        },
+        {
+          "slot": "Lunch",
+          "light": false,
+          "dish": "Pumpkin & white bean soup",
+          "note": "This week's soup. Cook ×2.",
+          "equipment": [
+            "Pot",
+            "Hand blender"
+          ],
+          "ingredients": [
+            [
+              "Pumpkin chunks",
+              "1 tray (560 g)"
+            ],
+            [
+              "Onion",
+              "1"
+            ],
+            [
+              "Butter",
+              "15 g"
+            ],
+            [
+              "White beans (jar)",
+              "1 jar"
+            ],
+            [
+              "Vegetable stock",
+              "600 ml"
+            ],
+            [
+              "Labneh",
+              "2 tbsp"
+            ],
+            [
+              "Pumpkin seeds",
+              "1 tbsp"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–5 min",
+              "text": "Chop the onion. Pot, medium, butter. Soften 5 min."
+            },
+            {
+              "at": "5–17 min",
+              "text": "Add the pumpkin and stock. Simmer 12 min until soft."
+            },
+            {
+              "at": "13–17 min",
+              "text": "Add the drained beans for the last 4 min."
+            },
+            {
+              "at": "17–19 min",
+              "text": "Hand blender until completely smooth. Salt and pepper."
+            },
+            {
+              "at": "19–20 min",
+              "text": "One bowl with a swirl of labneh and pumpkin seeds. Cool and fridge the rest."
+            }
+          ],
+          "minutes": 20
+        },
+        {
+          "slot": "Dinner",
+          "light": true,
+          "dish": "Feta, hummus & cucumber plate",
+          "note": "No cooking.",
+          "equipment": [
+            "Plate"
+          ],
+          "ingredients": [
+            [
+              "Feta",
+              "40 g"
+            ],
+            [
+              "Hummus",
+              "3 tbsp"
+            ],
+            [
+              "Cucumber",
+              "½"
+            ],
+            [
+              "Lebanese bread",
+              "1"
+            ],
+            [
+              "Olives",
+              "5"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–5 min",
+              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and bread on the side."
+            }
+          ],
+          "minutes": 5
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "date": "2027-01-19",
+      "training": {
+        "class": "GAP",
+        "type": "strength",
+        "time": "07:00 / 08:00",
+        "options": [
+          "Bruc · 07:00",
+          "Sant Joan · 08:00"
+        ]
+      },
+      "cycle": {
+        "day": 23,
+        "phase": "Luteal (late)",
+        "focus": "Warm, grounding meals: complex carbs, magnesium (almonds, oats, beans)."
+      },
+      "meals": [
+        {
+          "slot": "Breakfast",
+          "light": false,
+          "dish": "Warm cinnamon oats with apple, chia & almonds",
+          "note": "Six minutes in the microwave.",
+          "equipment": [
+            "Microwave",
+            "Big bowl"
+          ],
+          "ingredients": [
+            [
+              "Oats",
+              "50 g"
+            ],
+            [
+              "Milk",
+              "250 ml"
+            ],
+            [
+              "Chia seeds",
+              "1 tbsp"
+            ],
+            [
+              "Apple",
+              "½"
+            ],
+            [
+              "Cinnamon",
+              "½ tsp"
+            ],
+            [
+              "Labneh",
+              "1 tbsp"
+            ],
+            [
+              "Almonds",
+              "10"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–1 min",
+              "text": "Big bowl: oats, milk, chia, cinnamon."
+            },
+            {
+              "at": "1–4 min",
+              "text": "Microwave 3 min. Stir halfway."
+            },
+            {
+              "at": "4–6 min",
+              "text": "Grate in the apple. Top with labneh and chopped almonds."
+            }
+          ],
+          "minutes": 6
+        },
+        {
+          "slot": "Lunch",
+          "light": false,
+          "dish": "Pumpkin & white bean soup (leftover)",
+          "note": "Second portion of yesterday's lunch.",
+          "equipment": [
+            "Microwave"
+          ],
+          "ingredients": [],
+          "steps": [
+            {
+              "at": "0–3 min",
+              "text": "Microwave 2½–3 min, covered. Stir halfway."
+            },
+            {
+              "at": "3–4 min",
+              "text": "Labneh and pumpkin seeds on top."
+            }
+          ],
+          "minutes": 4,
+          "leftoverOf": "Pumpkin & white bean soup"
+        },
+        {
+          "slot": "Dinner",
+          "light": true,
+          "dish": "Labneh with za'atar, cucumber & olives",
+          "note": "No cooking.",
+          "equipment": [
+            "Plate"
+          ],
+          "ingredients": [
+            [
+              "Labneh",
+              "4 tbsp"
+            ],
+            [
+              "Za'atar",
+              "1 tsp"
+            ],
+            [
+              "Olive oil",
+              "1 tbsp"
+            ],
+            [
+              "Cucumber",
+              "½"
+            ],
+            [
+              "Olives",
+              "6"
+            ],
+            [
+              "Lebanese bread",
+              "1"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–5 min",
+              "text": "Labneh on a plate, a well in the middle. Olive oil and za'atar. Cucumber, olives and bread on the side."
+            }
+          ],
+          "minutes": 5
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "date": "2027-01-20",
+      "training": {
+        "class": "GAP · VivaGym Bruc",
+        "type": "strength",
+        "time": "08:00"
+      },
+      "cycle": {
+        "day": 24,
+        "phase": "Luteal (late)",
+        "focus": "Warm, grounding meals: complex carbs, magnesium (almonds, oats, beans)."
+      },
+      "meals": [
+        {
+          "slot": "Breakfast",
+          "light": false,
+          "dish": "Za'atar Lebanese bread with labneh & cucumber",
+          "note": "Six minutes.",
+          "equipment": [
+            "Air fryer"
+          ],
+          "ingredients": [
+            [
+              "Lebanese bread",
+              "1"
+            ],
+            [
+              "Za'atar",
+              "1 tbsp"
+            ],
+            [
+              "Olive oil",
+              "1 tbsp"
+            ],
+            [
+              "Labneh",
+              "3 tbsp"
+            ],
+            [
+              "Cucumber",
+              "½"
+            ],
+            [
+              "Olives",
+              "4"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–2 min",
+              "text": "Mix za'atar and olive oil. Spread over the bread."
+            },
+            {
+              "at": "2–6 min",
+              "text": "Air fryer, 180°C, 4 min until crisp at the edges. Serve with labneh, cucumber and olives."
+            }
+          ],
+          "minutes": 6
+        },
+        {
+          "slot": "Lunch",
+          "light": false,
+          "dish": "Meatballs in mushroom gravy with couscous",
+          "note": "Cook ×2. The meatballs are in your freezer from week 3. Thaw them in the fridge the night before.",
+          "equipment": [
+            "Frying pan with lid",
+            "Pot or kettle"
+          ],
+          "ingredients": [
+            [
+              "Pork meatballs (from the freezer)",
+              "7"
+            ],
+            [
+              "Mushrooms, sliced",
+              "200 g"
+            ],
+            [
+              "Onion",
+              "1"
+            ],
+            [
+              "Chicken stock",
+              "250 ml"
+            ],
+            [
+              "Cooking cream",
+              "50 ml"
+            ],
+            [
+              "Sweet paprika",
+              "½ tsp"
+            ],
+            [
+              "Couscous",
+              "120 g"
+            ],
+            [
+              "Butter",
+              "1 knob"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "Night before",
+              "text": "Move the meatballs from the freezer to the fridge."
+            },
+            {
+              "at": "0–6 min",
+              "text": "Pan, medium-high, a little oil. Brown the meatballs all over, 6 min."
+            },
+            {
+              "at": "6–10 min",
+              "text": "Add the sliced onion and mushrooms. Cook 4 min."
+            },
+            {
+              "at": "10–18 min",
+              "text": "Add stock and paprika. Lid on, simmer 8 min."
+            },
+            {
+              "at": "12–17 min",
+              "text": "Heat 150 ml water or stock. Pour over the couscous, cover 5 min, fluff with butter."
+            },
+            {
+              "at": "18–20 min",
+              "text": "Stir the cream into the gravy. Plate half over couscous. Box the rest."
+            }
+          ],
+          "minutes": 20
+        },
+        {
+          "slot": "Dinner",
+          "light": true,
+          "dish": "Hummus, roasted pepper, cucumber & Lebanese bread",
+          "note": "No cooking.",
+          "equipment": [
+            "Plate"
+          ],
+          "ingredients": [
+            [
+              "Hummus",
+              "4 tbsp"
+            ],
+            [
+              "Roasted red pepper (jar)",
+              "½"
+            ],
+            [
+              "Cucumber",
+              "½"
+            ],
+            [
+              "Lebanese bread",
+              "1"
+            ],
+            [
+              "Olives",
+              "5"
+            ],
+            [
+              "Almonds",
+              "10"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–5 min",
+              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and bread around it."
+            }
+          ],
+          "minutes": 5
+        }
+      ]
+    },
+    {
+      "day": "Thursday",
+      "date": "2027-01-21",
+      "training": {
+        "class": "Pilates · Sant Joan",
+        "type": "pilates",
+        "time": "08:00"
+      },
+      "cycle": {
+        "day": 25,
+        "phase": "Luteal (late)",
+        "focus": "Warm, grounding meals: complex carbs, magnesium (almonds, oats, beans)."
+      },
+      "meals": [
+        {
+          "slot": "Breakfast",
+          "light": false,
+          "dish": "Banana-oat pancakes with labneh & honey",
+          "note": "No flour. Ten minutes.",
+          "equipment": [
+            "Hand blender + tall jug",
+            "Non-stick frying pan"
+          ],
+          "ingredients": [
+            [
+              "Banana (ripe)",
+              "1"
+            ],
+            [
+              "Egg",
+              "1"
+            ],
+            [
+              "Oats",
+              "40 g"
+            ],
+            [
+              "Chia seeds",
+              "1 tsp"
+            ],
+            [
+              "Cinnamon",
+              "pinch"
+            ],
+            [
+              "Butter",
+              "for the pan"
+            ],
+            [
+              "Labneh",
+              "2 tbsp"
+            ],
+            [
+              "Honey",
+              "1 tsp"
+            ],
+            [
+              "Kiwi",
+              "1"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–2 min",
+              "text": "Tall jug: banana, egg, oats, chia, cinnamon. Blitz smooth with the hand blender."
+            },
+            {
+              "at": "2–3 min",
+              "text": "Non-stick pan, medium heat, a little butter. Let the batter rest while it heats."
+            },
+            {
+              "at": "3–9 min",
+              "text": "2 tbsp batter per pancake. Flip when bubbles appear, about 2 min a side."
+            },
+            {
+              "at": "9–10 min",
+              "text": "Stack. Top with labneh, honey and sliced kiwi."
+            }
+          ],
+          "minutes": 10,
+          "showRecipe": true
+        },
+        {
+          "slot": "Lunch",
+          "light": false,
+          "dish": "Meatballs in mushroom gravy with couscous (leftover)",
+          "note": "Second portion of yesterday's lunch.",
+          "equipment": [
+            "Microwave"
+          ],
+          "ingredients": [],
+          "steps": [
+            {
+              "at": "0–3 min",
+              "text": "Microwave 2½–3 min, covered. Stir halfway."
+            },
+            {
+              "at": "3–4 min",
+              "text": "Plate and eat."
+            }
+          ],
+          "minutes": 4,
+          "leftoverOf": "Meatballs in mushroom gravy with couscous"
+        },
+        {
+          "slot": "Dinner",
+          "light": true,
+          "dish": "Labneh with za'atar, cucumber & olives",
+          "note": "No cooking.",
+          "equipment": [
+            "Plate"
+          ],
+          "ingredients": [
+            [
+              "Labneh",
+              "4 tbsp"
+            ],
+            [
+              "Za'atar",
+              "1 tsp"
+            ],
+            [
+              "Olive oil",
+              "1 tbsp"
+            ],
+            [
+              "Cucumber",
+              "½"
+            ],
+            [
+              "Olives",
+              "6"
+            ],
+            [
+              "Lebanese bread",
+              "1"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–5 min",
+              "text": "Labneh on a plate, a well in the middle. Olive oil and za'atar. Cucumber, olives and bread on the side."
+            }
+          ],
+          "minutes": 5
+        }
+      ]
+    },
+    {
+      "day": "Friday",
+      "date": "2027-01-22",
+      "training": {
+        "class": "V-Power · VivaGym Bruc",
+        "type": "strength",
+        "time": "07:00"
+      },
+      "cycle": {
+        "day": 26,
+        "phase": "Luteal (late)",
+        "focus": "Warm, grounding meals: complex carbs, magnesium (almonds, oats, beans)."
+      },
+      "meals": [
+        {
+          "slot": "Breakfast",
+          "light": false,
+          "dish": "Labneh toast with honey, almonds & kiwi",
+          "note": "Five minutes.",
+          "equipment": [
+            "Air fryer (toast)"
+          ],
+          "ingredients": [
+            [
+              "Lebanese bread",
+              "1"
+            ],
+            [
+              "Labneh",
+              "3 tbsp"
+            ],
+            [
+              "Honey",
+              "1 tsp"
+            ],
+            [
+              "Almonds",
+              "10"
+            ],
+            [
+              "Chia seeds",
+              "1 tsp"
+            ],
+            [
+              "Kiwi",
+              "1"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–3 min",
+              "text": "Air fryer, 200°C, 3 min for the bread."
+            },
+            {
+              "at": "3–5 min",
+              "text": "Spread labneh. Honey, chopped almonds, chia, sliced kiwi on top."
+            }
+          ],
+          "minutes": 5
+        },
+        {
+          "slot": "Lunch",
+          "light": false,
+          "dish": "Paprika turkey with quinoa & peas",
+          "note": "Cook ×2. Cook 200 g quinoa: the extra goes in Sunday's salmon bowl.",
+          "equipment": [
+            "Pot",
+            "Frying pan"
+          ],
+          "ingredients": [
+            [
+              "Quinoa",
+              "200 g"
+            ],
+            [
+              "Turkey breast fillets",
+              "3 (~300 g)"
+            ],
+            [
+              "Frozen peas",
+              "150 g"
+            ],
+            [
+              "Onion",
+              "1"
+            ],
+            [
+              "Chicken stock",
+              "100 ml"
+            ],
+            [
+              "Sweet paprika",
+              "1 tsp"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–15 min",
+              "text": "Rinse the quinoa. Pot with 400 ml water and salt, simmer 15 min. Drain."
+            },
+            {
+              "at": "2–4 min",
+              "text": "Cut the turkey into strips. Paprika, salt, a little oil."
+            },
+            {
+              "at": "4–10 min",
+              "text": "Pan, high heat. Turkey 5–6 min until cooked through. Set aside."
+            },
+            {
+              "at": "10–14 min",
+              "text": "Same pan. Sliced onion 3 min, then peas and stock, 2 min."
+            },
+            {
+              "at": "14–16 min",
+              "text": "Turkey back in. Toss."
+            },
+            {
+              "at": "16–18 min",
+              "text": "Plate half with quinoa. Box the other half and the spare quinoa."
+            }
+          ],
+          "minutes": 18
+        },
+        {
+          "slot": "Dinner",
+          "light": true,
+          "dish": "Feta, hummus & cucumber plate",
+          "note": "No cooking.",
+          "equipment": [
+            "Plate"
+          ],
+          "ingredients": [
+            [
+              "Feta",
+              "40 g"
+            ],
+            [
+              "Hummus",
+              "3 tbsp"
+            ],
+            [
+              "Cucumber",
+              "½"
+            ],
+            [
+              "Lebanese bread",
+              "1"
+            ],
+            [
+              "Olives",
+              "5"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–5 min",
+              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and bread on the side."
+            }
+          ],
+          "minutes": 5
+        }
+      ]
+    },
+    {
+      "day": "Saturday",
+      "date": "2027-01-23",
+      "training": {
+        "class": "Rest",
+        "type": "rest",
+        "time": ""
+      },
+      "cycle": {
+        "day": 27,
+        "phase": "Luteal (late)",
+        "focus": "Warm, grounding meals: complex carbs, magnesium (almonds, oats, beans)."
+      },
+      "meals": [
+        {
+          "slot": "Breakfast",
+          "light": false,
+          "dish": "Buttery mushrooms with egg on toasted Lebanese bread",
+          "note": "Eight minutes.",
+          "equipment": [
+            "Frying pan",
+            "Air fryer (toast)"
+          ],
+          "ingredients": [
+            [
+              "Mushrooms, sliced",
+              "100 g"
+            ],
+            [
+              "Butter",
+              "10 g"
+            ],
+            [
+              "Egg",
+              "1"
+            ],
+            [
+              "Lebanese bread",
+              "1"
+            ],
+            [
+              "Parsley",
+              "a little"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–5 min",
+              "text": "Pan, medium-high, butter. Fry mushrooms until golden. Salt and pepper."
+            },
+            {
+              "at": "0–3 min",
+              "text": "Air fryer, 200°C, 3 min for the bread."
+            },
+            {
+              "at": "5–7 min",
+              "text": "Crack the egg into the pan. Stir through the mushrooms until just set."
+            },
+            {
+              "at": "7–8 min",
+              "text": "Spoon onto the bread. Parsley on top."
+            }
+          ],
+          "minutes": 8
+        },
+        {
+          "slot": "Lunch",
+          "light": false,
+          "dish": "Paprika turkey with quinoa & peas (leftover)",
+          "note": "Second portion of yesterday's lunch.",
+          "equipment": [
+            "Microwave"
+          ],
+          "ingredients": [],
+          "steps": [
+            {
+              "at": "0–3 min",
+              "text": "Microwave 2½–3 min, covered. Stir halfway."
+            },
+            {
+              "at": "3–4 min",
+              "text": "Plate and eat."
+            }
+          ],
+          "minutes": 4,
+          "leftoverOf": "Paprika turkey with quinoa & peas"
+        },
+        {
+          "slot": "Dinner",
+          "light": true,
+          "dish": "Hummus, roasted pepper, cucumber & Lebanese bread",
+          "note": "No cooking.",
+          "equipment": [
+            "Plate"
+          ],
+          "ingredients": [
+            [
+              "Hummus",
+              "4 tbsp"
+            ],
+            [
+              "Roasted red pepper (jar)",
+              "½"
+            ],
+            [
+              "Cucumber",
+              "½"
+            ],
+            [
+              "Lebanese bread",
+              "1"
+            ],
+            [
+              "Olives",
+              "5"
+            ],
+            [
+              "Almonds",
+              "10"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–5 min",
+              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and bread around it."
+            }
+          ],
+          "minutes": 5
+        }
+      ]
+    },
+    {
+      "day": "Sunday",
+      "date": "2027-01-24",
+      "training": {
+        "class": "Run or cycling",
+        "type": "cardio",
+        "time": "Any time",
+        "options": [
+          "Run",
+          "Cycling"
+        ]
+      },
+      "cycle": {
+        "day": 28,
+        "phase": "Luteal (late)",
+        "focus": "Warm, grounding meals: complex carbs, magnesium (almonds, oats, beans)."
+      },
+      "meals": [
+        {
+          "slot": "Breakfast",
+          "light": false,
+          "dish": "Fluffy pancakes with labneh, honey & kiwi",
+          "note": "Christmas breakfast. Twelve minutes.",
+          "equipment": [
+            "Bowl + fork or whisk",
+            "Non-stick frying pan"
+          ],
+          "ingredients": [
+            [
+              "Flour",
+              "80 g"
+            ],
+            [
+              "Levadura química (baking powder)",
+              "1 tsp"
+            ],
+            [
+              "Sugar",
+              "1 tsp"
+            ],
+            [
+              "Salt",
+              "pinch"
+            ],
+            [
+              "Egg",
+              "1"
+            ],
+            [
+              "Milk",
+              "120 ml"
+            ],
+            [
+              "Butter",
+              "for the pan"
+            ],
+            [
+              "Labneh",
+              "2 tbsp"
+            ],
+            [
+              "Honey",
+              "1 tsp"
+            ],
+            [
+              "Kiwi",
+              "1"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–3 min",
+              "text": "Bowl: flour, levadura, sugar, salt. Whisk in the egg and milk until just smooth. A few lumps are fine."
+            },
+            {
+              "at": "3–4 min",
+              "text": "Non-stick pan, medium-low, a little butter."
+            },
+            {
+              "at": "4–11 min",
+              "text": "A small ladle per pancake. Flip when the top is full of bubbles, about 2 min a side. Lower the heat if they brown too fast."
+            },
+            {
+              "at": "11–12 min",
+              "text": "Stack. Top with labneh, honey and sliced kiwi."
+            }
+          ],
+          "minutes": 12,
+          "showRecipe": true
+        },
+        {
+          "slot": "Lunch",
+          "light": false,
+          "dish": "Salmon & quinoa bowl with cucumber & labneh",
+          "note": "Fresh today. Uses the spare quinoa from Friday.",
+          "equipment": [
+            "Air fryer",
+            "Microwave"
+          ],
+          "ingredients": [
+            [
+              "Salmon fillet (frozen, thawed)",
+              "1"
+            ],
+            [
+              "Quinoa (cooked, from Friday)",
+              "1 cup"
+            ],
+            [
+              "Cucumber",
+              "½"
+            ],
+            [
+              "Labneh",
+              "2 tbsp"
+            ],
+            [
+              "Za'atar",
+              "1 tsp"
+            ],
+            [
+              "Salad leaves",
+              "1 handful"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "Night before",
+              "text": "Move a salmon fillet from the freezer to the fridge."
+            },
+            {
+              "at": "0–10 min",
+              "text": "Air fryer, 200°C, 10 min: salmon, skin-down, a drop of oil and salt."
+            },
+            {
+              "at": "7–9 min",
+              "text": "Microwave the quinoa, covered, 2 min."
+            },
+            {
+              "at": "10–12 min",
+              "text": "Bowl: leaves, warm quinoa, salmon, cucumber. Labneh and za'atar on top."
+            }
+          ],
+          "minutes": 12
+        },
+        {
+          "slot": "Dinner",
+          "light": true,
+          "dish": "Labneh with za'atar, cucumber & olives",
+          "note": "No cooking.",
+          "equipment": [
+            "Plate"
+          ],
+          "ingredients": [
+            [
+              "Labneh",
+              "4 tbsp"
+            ],
+            [
+              "Za'atar",
+              "1 tsp"
+            ],
+            [
+              "Olive oil",
+              "1 tbsp"
+            ],
+            [
+              "Cucumber",
+              "½"
+            ],
+            [
+              "Olives",
+              "6"
+            ],
+            [
+              "Lebanese bread",
+              "1"
+            ]
+          ],
+          "steps": [
+            {
+              "at": "0–5 min",
+              "text": "Labneh on a plate, a well in the middle. Olive oil and za'atar. Cucumber, olives and bread on the side."
+            }
+          ],
+          "minutes": 5
+        }
+      ]
+    }
+  ],
+  "shopping": [
+    {
+      "category": "Fruit & veg",
+      "items": [
+        [
+          "Sliced mushrooms",
+          "1 tray · €2.11"
+        ],
+        [
+          "Onions (if none)",
+          "1 kg · €1.40"
+        ],
+        [
+          "Cucumber",
+          "4 · €1.40"
+        ],
+        [
+          "Salad leaves",
+          "1 bag · €1.20"
+        ],
+        [
+          "Bananas",
+          "3 · €1.32"
+        ],
+        [
+          "Kiwis",
+          "4 · €1.60"
+        ],
+        [
+          "Apple",
+          "1 · €0.42"
+        ],
+        [
+          "Pumpkin chunks",
+          "1 tray, 560 g · €2.24"
+        ]
+      ]
+    },
+    {
+      "category": "Meat & fish",
+      "items": [
+        [
+          "Turkey breast fillets",
+          "1 pack · €5.16"
+        ]
+      ]
+    },
+    {
+      "category": "Eggs, dairy & chilled",
+      "items": [
+        [
+          "Plain kefir, for labneh",
+          "2 × 500 g · €2.20"
+        ],
+        [
+          "Milk",
+          "1 L · €0.83"
+        ],
+        [
+          "Eggs",
+          "6 · €1.80"
+        ],
+        [
+          "Hummus",
+          "2 tubs · €2.10"
+        ]
+      ]
+    },
+    {
+      "category": "Cupboard",
+      "items": [
+        [
+          "White beans (cooked, jar)",
+          "1 jar · €0.75"
+        ]
+      ]
+    },
+    {
+      "category": "Frozen",
+      "items": [
+        [
+          "Salmon fillets",
+          "2 · €5.95"
+        ],
+        [
+          "Peas",
+          "300 g · €1.05"
+        ]
+      ]
+    },
+    {
+      "category": "Syrian shop (you buy)",
+      "items": [
+        [
+          "Lebanese bread",
+          "2 packs · ~€3.00"
+        ]
+      ]
+    },
+    {
+      "category": "Check pantry",
+      "items": [
+        [
+          "Salt (for the labneh)",
+          ""
+        ],
+        [
+          "Pork meatballs (freezer)",
+          "7"
+        ],
+        [
+          "Quinoa",
+          "200 g"
+        ],
+        [
+          "Couscous",
+          "120 g"
+        ],
+        [
+          "Vegetable stock",
+          "600 ml"
+        ],
+        [
+          "Chicken stock",
+          "350 ml"
+        ],
+        [
+          "Cooking cream",
+          "50 ml"
+        ],
+        [
+          "Feta",
+          "~120 g"
+        ],
+        [
+          "Pumpkin seeds",
+          "1 tbsp"
+        ],
+        [
+          "Oats",
+          "90 g"
+        ],
+        [
+          "Flour + baking powder",
+          "80 g + 1 tsp"
+        ],
+        [
+          "Chia seeds",
+          ""
+        ],
+        [
+          "Butter",
+          "~50 g"
+        ],
+        [
+          "Za'atar, paprika, honey, cinnamon",
+          ""
+        ],
+        [
+          "Almonds",
+          "~60 g"
+        ],
+        [
+          "Olives",
+          ""
+        ]
+      ]
+    }
+  ]
+}
