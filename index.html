@@ -469,7 +469,13 @@
   <!-- ================= SHOPPING ================= -->
   <section style="margin-top: 56px;">
     <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; margin-bottom: 22px; flex-wrap: wrap;">
-      <h2 style="font-family: 'Roboto Serif', serif; font-style: italic; font-weight: 700; font-size: 30px; line-height: 1; letter-spacing: -0.01em; margin: 0; color: #123842;">Shopping list</h2>
+      <div>
+        <h2 style="font-family: 'Roboto Serif', serif; font-style: italic; font-weight: 700; font-size: 30px; line-height: 1; letter-spacing: -0.01em; margin: 0; color: #123842;">Shopping list</h2>
+        <sc-if value="{{ hasShopStore }}" hint-placeholder-val="{{ true }}">
+          <div style="margin-top: 10px; font-family: 'Roboto Mono', monospace; font-size: 13px; font-weight: 600; color: #123842;">{{ shopStore }}</div>
+          <div style="margin-top: 3px; font-family: 'Roboto Mono', monospace; font-size: 11.5px; color: #5a8a97;">{{ shopBudget }}</div>
+        </sc-if>
+      </div>
       <span style="font-family: 'Roboto Mono', monospace; font-size: 11px; color: #5a8a97; letter-spacing: 0.1em; text-transform: uppercase;">tap to check off</span>
     </div>
     <div class="shopping-grid" style="column-count: 2; column-gap: 20px;">
@@ -1135,6 +1141,9 @@ class Component extends DCLogic {
       soupRuleText: w.soupRule || '',
       days,
       shopping,
+      hasShopStore: !!w.store,
+      shopStore: w.store || '',
+      shopBudget: (w.budget || '') + (w.priceNote ? ' ' + w.priceNote : ''),
       sheet,
       sheetY: this.state.sheetOpen ? '0%' : 'calc(100% + 100px)',
       sheetBackdrop: this.state.sheetOpen ? '1' : '0',

@@ -81,6 +81,8 @@ BONPREU = {
     "peppers_jar": 1.99,     # one bigger jar
 }
 STORE = "Bonpreu"
+STORE_LINE = "Bonpreu · Carrer d'Ausiàs Marc 23"
+PRICE_NOTE = "~ = estimate, not yet checked at Bonpreu."
 
 
 def price_of(key):
@@ -545,7 +547,7 @@ def build_week(week_id, monday, label, index, tagline, summary, meals, shop, tra
         "cycle": {"mode": "natural (practice — currently on the pill)", "anchor": "Day 1 = Mon 5 Oct 2026, 28-day cycle, bleed Mon–Fri",
                   "summary": summary},
         "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days.",
-        "budget": budget_text(total, syrian),
+        "budget": budget_text(total, syrian), "store": STORE_LINE, "priceNote": PRICE_NOTE,
         "days": days, "shopping": items,
     }
 
