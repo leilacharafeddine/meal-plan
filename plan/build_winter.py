@@ -8,7 +8,7 @@ Winter rules (19 Dec 2026):
 - No oven: air fryer, electric hob, microwave, rice cooker, hand blender.
 - No lemon, no broccoli. Garlic: one small clove at most, optional.
 - Less chicken (max one chicken dish a week). Eggs max 3 mornings, mixed into something.
-- No bread (she's cutting it down): rye crackers instead. Labneh is homemade. One soft cheese per week (labneh week / halloumi week).
+- No bread (she's cutting it down): thin Lebanese bread instead. Labneh is homemade. One soft cheese per week (labneh week / halloumi week).
 - "See recipe" shows on lunches and dinners; on breakfasts only when showRecipe is set (e.g. pancakes).
 """
 import json, datetime as dt
@@ -66,10 +66,10 @@ def leftover(slot, of, extra_step="Plate and eat."):
 
 # ---------------------------------------------------------------- breakfasts
 B = {
-    "labneh_plate": meal("Breakfast", "Labneh plate: za'atar, olives, cucumber & rye crackers", "Five minutes, no cooking.",
+    "labneh_plate": meal("Breakfast", "Labneh plate: za'atar, olives, cucumber & thin Lebanese bread", "Five minutes, no cooking.",
         ["Plate"],
-        [["Labneh", "4 tbsp"], ["Za'atar", "1 tsp"], ["Olive oil", "1 tbsp"], ["Cucumber", "½"], ["Olives", "6"], ["Rye crackers", "2"], ["Almonds", "10"]],
-        [S("0–5 min", "Labneh on a plate. Olive oil and za'atar on top. Cucumber, olives, almonds and crackers on the side.")]),
+        [["Labneh", "4 tbsp"], ["Za'atar", "1 tsp"], ["Olive oil", "1 tbsp"], ["Cucumber", "½"], ["Olives", "6"], ["Thin Lebanese bread", "½"], ["Almonds", "10"]],
+        [S("0–5 min", "Labneh on a plate. Olive oil and za'atar on top. Cucumber, olives, almonds and bread on the side.")]),
     "oats": meal("Breakfast", "Warm cinnamon oats with apple, chia & almonds", "Six minutes in the microwave.",
         ["Microwave", "Big bowl"],
         [["Oats", "50 g"], ["Milk", "250 ml"], ["Chia seeds", "1 tbsp"], ["Apple", "½"], ["Cinnamon", "½ tsp"], ["Labneh", "1 tbsp"], ["Almonds", "10"]],
@@ -83,10 +83,10 @@ B = {
          S("3–9 min", "2 tbsp batter per pancake. Flip when bubbles appear, about 2 min a side."),
          S("9–10 min", "Stack. Top with labneh, honey and sliced kiwi.")],
         showRecipe=True),
-    "zaatar_bread": meal("Breakfast", "Za'atar rye crackers with labneh & cucumber", "Five minutes, no cooking.",
+    "zaatar_bread": meal("Breakfast", "Za'atar Lebanese bread with labneh & cucumber", "Five minutes, no cooking.",
         ["Plate"],
-        [["Rye crackers", "2"], ["Za'atar", "1 tbsp"], ["Olive oil", "1 tbsp"], ["Labneh", "3 tbsp"], ["Cucumber", "½"], ["Olives", "4"]],
-        [S("0–2 min", "Mix za'atar and olive oil."), S("2–5 min", "Spread labneh on the crackers. Za'atar oil on top. Cucumber and olives on the side.")]),
+        [["Thin Lebanese bread", "½"], ["Za'atar", "1 tbsp"], ["Olive oil", "1 tbsp"], ["Labneh", "3 tbsp"], ["Cucumber", "½"], ["Olives", "4"]],
+        [S("0–2 min", "Mix za'atar and olive oil."), S("2–5 min", "Spread labneh on the bread. Za'atar oil on top. Cucumber and olives on the side.")]),
     "fluffy_pancakes": meal("Breakfast", "Fluffy pancakes with labneh, honey & kiwi", "Christmas breakfast. Twelve minutes.",
         ["Bowl + fork or whisk", "Non-stick frying pan"],
         [["Flour", "80 g"], ["Levadura química (baking powder)", "1 tsp"], ["Sugar", "1 tsp"], ["Salt", "pinch"], ["Egg", "1"], ["Milk", "120 ml"], ["Butter", "for the pan"], ["Labneh", "2 tbsp"], ["Honey", "1 tsp"], ["Kiwi", "1"]],
@@ -95,21 +95,21 @@ B = {
          S("4–11 min", "A small ladle per pancake. Flip when the top is full of bubbles, about 2 min a side. Lower the heat if they brown too fast."),
          S("11–12 min", "Stack. Top with labneh, honey and sliced kiwi.")],
         showRecipe=True),
-    "mushroom_egg_toast": meal("Breakfast", "Buttery mushrooms with egg & rye crackers", "Eight minutes.",
+    "mushroom_egg_toast": meal("Breakfast", "Buttery mushrooms with egg & thin Lebanese bread", "Eight minutes.",
         ["Frying pan"],
-        [["Mushrooms, sliced", "100 g"], ["Butter", "10 g"], ["Egg", "1"], ["Rye crackers", "2"], ["Parsley", "a little"]],
+        [["Mushrooms, sliced", "100 g"], ["Butter", "10 g"], ["Egg", "1"], ["Thin Lebanese bread", "½"], ["Parsley", "a little"]],
         [S("0–5 min", "Pan, medium-high, butter. Fry mushrooms until golden. Salt and pepper."),
          S("5–7 min", "Crack the egg into the pan. Stir through the mushrooms until just set."),
-         S("7–8 min", "Plate. Parsley on top. Crackers on the side.")]),
-    "labneh_honey_toast": meal("Breakfast", "Labneh on rye crackers with honey, almonds & kiwi", "Three minutes, no cooking.",
+         S("7–8 min", "Plate. Parsley on top. Bread on the side.")]),
+    "labneh_honey_toast": meal("Breakfast", "Labneh on thin Lebanese bread with honey, almonds & kiwi", "Three minutes, no cooking.",
         ["Plate"],
-        [["Rye crackers", "2"], ["Labneh", "3 tbsp"], ["Honey", "1 tsp"], ["Almonds", "10"], ["Chia seeds", "1 tsp"], ["Kiwi", "1"]],
-        [S("0–3 min", "Spread labneh on the crackers. Honey, chopped almonds, chia, sliced kiwi on top.")]),
+        [["Thin Lebanese bread", "½"], ["Labneh", "3 tbsp"], ["Honey", "1 tsp"], ["Almonds", "10"], ["Chia seeds", "1 tsp"], ["Kiwi", "1"]],
+        [S("0–3 min", "Spread labneh on the bread. Honey, chopped almonds, chia, sliced kiwi on top.")]),
 }
 
 # ---------------------------------------------------------------- lunches (cook x2)
 PORK = "Pork tenderloin in mushroom sauce with brown rice"
-LENTIL = "Red lentil & carrot soup with za'atar crackers"
+LENTIL = "Red lentil & carrot soup with za'atar Lebanese bread"
 COUSCOUS = "Za'atar couscous with warm chickpeas, roasted veg & feta"
 
 L = {
@@ -126,11 +126,11 @@ L = {
     "lentil": meal("Lunch", LENTIL, "This week's soup. Cook ×2: tomorrow's lunch is the second bowl.",
         ["Pot", "Hand blender"],
         [["Red lentils", "150 g"], ["Onion", "1"], ["Carrots", "2"], ["Butter", "20 g"], ["Caldo de verduras", "800 ml"],
-         ["Rye crackers", "2"], ["Za'atar", "1 tsp"], ["Olive oil", "1 tbsp"], ["Pumpkin seeds", "1 tbsp"]],
+         ["Thin Lebanese bread", "½"], ["Za'atar", "1 tsp"], ["Olive oil", "1 tbsp"], ["Pumpkin seeds", "1 tbsp"]],
         [S("0–5 min", "Chop onion and carrots. Pot, medium, butter. Soften 5 min."),
          S("5–7 min", "Rinse the lentils. Add with the stock. Bring to the boil."),
          S("7–18 min", "Simmer, lid half on, 11 min, until the lentils fall apart."),
-         S("18–20 min", "Hand blender until completely smooth. Salt and pepper. One bowl now with pumpkin seeds, and crackers with olive oil and za'atar on the side; cool and fridge the other.")]),
+         S("18–20 min", "Hand blender until completely smooth. Salt and pepper. One bowl now with pumpkin seeds, and bread with olive oil and za'atar on the side; cool and fridge the other.")]),
     "couscous": meal("Lunch", COUSCOUS, "Cook ×2. Warm salad, served over a few leaves.",
         ["Air fryer", "Pot or kettle"],
         [["Couscous", "120 g"], ["Chickpeas (jar)", "1 jar"], ["Carrots", "2"], ["Courgette", "½ small"], ["Onion", "1"], ["Caldo de verduras", "150 ml"],
@@ -139,34 +139,34 @@ L = {
          S("2–14 min", "Air fryer, 200°C, 12 min: veg and chickpeas with olive oil and 1 tbsp za'atar. Shake halfway."),
          S("4–9 min", "Heat the stock. Pour over the couscous, cover 5 min. Fluff with butter."),
          S("14–18 min", "Mix everything with the rest of the za'atar and a drizzle of oil. Plate half over leaves; feta and almonds on top. Box the rest.")]),
-    "salmon": meal("Lunch", "Air-fryer salmon with alioli, crispy potatoes & warm salad", "Fresh today, one portion. Move the frozen fillet to the fridge on Saturday night.",
+    "salmon": meal("Lunch", "Air-fryer salmon with crispy potatoes & warm salad", "Fresh today, one portion. Move the frozen fillet to the fridge on Saturday night.",
         ["Air fryer"],
-        [["Frozen salmon fillet (thaw in the fridge overnight)", "1 (~125 g)"], ["Potatoes", "2 small (~250 g)"], ["Olive oil", "1 tbsp"], ["Salad leaves", "1 handful"], ["Cucumber", "½"], ["Alioli", "1 tbsp"]],
+        [["Frozen salmon fillet (thaw in the fridge overnight)", "1 (~125 g)"], ["Potatoes", "2 small (~250 g)"], ["Olive oil", "1 tbsp"], ["Salad leaves", "1 handful"], ["Cucumber", "½"]],
         [S("0–2 min", "Cut potatoes into small chunks. Oil and salt."),
          S("2–12 min", "Air fryer, 200°C, 10 min: potatoes."),
          S("12–20 min", "Push potatoes to one side. Salmon skin-down next to them. 200°C, 8 min."),
-         S("20–22 min", "Leaves and cucumber on the plate. Hot salmon and potatoes on top so they warm the salad. Spoon of alioli.")]),
+         S("20–22 min", "Leaves and cucumber on the plate. Hot salmon and potatoes on top so they warm the salad. A spoon of labneh with za'atar.")]),
 }
 
 # ---------------------------------------------------------------- dinners (no cooking)
 D = {
-    "feta_plate": meal("Dinner", "Feta, olives, cucumber & rye crackers with almonds", "No cooking.",
+    "feta_plate": meal("Dinner", "Feta, olives, cucumber & thin Lebanese bread with almonds", "No cooking.",
         ["Plate"],
-        [["Feta", "50 g"], ["Olives", "6"], ["Cucumber", "½"], ["Rye crackers", "2"], ["Almonds", "10"], ["Olive oil", "drizzle"]],
-        [S("0–5 min", "Feta and cucumber on a plate. Olive oil and black pepper. Olives, almonds and crackers on the side.")], light=True),
+        [["Feta", "50 g"], ["Olives", "6"], ["Cucumber", "½"], ["Thin Lebanese bread", "½"], ["Almonds", "10"], ["Olive oil", "drizzle"]],
+        [S("0–5 min", "Feta and cucumber on a plate. Olive oil and black pepper. Olives, almonds and bread on the side.")], light=True),
     "labneh_plate": meal("Dinner", "Labneh with za'atar, cucumber & olives", "No cooking.",
         ["Plate"],
-        [["Labneh", "4 tbsp"], ["Za'atar", "1 tsp"], ["Olive oil", "1 tbsp"], ["Cucumber", "½"], ["Olives", "6"], ["Rye crackers", "2"]],
-        [S("0–5 min", "Labneh on a plate, a well in the middle. Olive oil and za'atar. Cucumber, olives and crackers on the side.")], light=True),
-    "pepper_feta": meal("Dinner", "Roasted pepper & feta on rye crackers, olives", "No cooking.",
+        [["Labneh", "4 tbsp"], ["Za'atar", "1 tsp"], ["Olive oil", "1 tbsp"], ["Cucumber", "½"], ["Olives", "6"], ["Thin Lebanese bread", "½"]],
+        [S("0–5 min", "Labneh on a plate, a well in the middle. Olive oil and za'atar. Cucumber, olives and bread on the side.")], light=True),
+    "pepper_feta": meal("Dinner", "Roasted pepper & feta on thin Lebanese bread, olives", "No cooking.",
         ["Plate"],
-        [["Roasted red pepper (jar)", "1"], ["Feta", "40 g"], ["Rye crackers", "2"], ["Olives", "6"], ["Almonds", "10"]],
-        [S("0–5 min", "Top the crackers with pepper strips and crumbled feta. Olive oil. Olives and almonds on the side.")], light=True),
+        [["Roasted red pepper (jar)", "1"], ["Feta", "40 g"], ["Thin Lebanese bread", "½"], ["Olives", "6"], ["Almonds", "10"]],
+        [S("0–5 min", "Tear the bread. Top with pepper strips and crumbled feta. Olive oil. Olives and almonds on the side.")], light=True),
     "out": meal("Dinner", "Christmas Eve: dinner out", "Not at home tonight.", [], [], [], light=True),
-    "labneh_piquillo": meal("Dinner", "Labneh with piquillo spread & rye crackers", "No cooking. Uses the piquillo bruschetta (sweet, not spicy).",
+    "labneh_piquillo": meal("Dinner", "Labneh with piquillo spread & thin Lebanese bread", "No cooking. Uses the piquillo bruschetta (sweet, not spicy).",
         ["Plate"],
-        [["Labneh", "4 tbsp"], ["Piquillo bruschetta", "2 tbsp"], ["Rye crackers", "2"], ["Cucumber", "½"], ["Almonds", "10"]],
-        [S("0–5 min", "Spread labneh on a plate. Piquillo spread on top. Crackers, cucumber and almonds on the side.")], light=True),
+        [["Labneh", "4 tbsp"], ["Piquillo bruschetta", "2 tbsp"], ["Thin Lebanese bread", "½"], ["Cucumber", "½"], ["Almonds", "10"]],
+        [S("0–5 min", "Spread labneh on a plate. Piquillo spread on top. Bread, cucumber and almonds on the side.")], light=True),
 }
 
 # ---------------------------------------------------------------- week 1
@@ -255,9 +255,9 @@ STANDING = {
         "Plain eggs every day: eggs max 3 mornings, mixed into something",
         "Lots of raw tomato, cilantro, spicy food, heavy Indian-style spice blends",
         "Canned tuna, edamame, tropical fruit, peanut butter",
-        "Bread (rye crackers instead)",
+        "Bread (thin Lebanese bread instead)",
     ],
-    "note": "Dishes about 20 minutes. Spinach and iron-rich food in period weeks. No bread: rye crackers instead. Labneh is homemade from kefir and salt. One soft cheese per week (labneh week, then halloumi week). Shopping at Mercadona.",
+    "note": "Dishes about 20 minutes. Spinach and iron-rich food in period weeks. No bread: thin Lebanese bread instead. Labneh is homemade from kefir and salt. One soft cheese per week (labneh week, then halloumi week). Shopping at Mercadona.",
 }
 
 TIMING = [

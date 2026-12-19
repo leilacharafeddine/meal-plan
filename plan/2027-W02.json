@@ -9,7 +9,7 @@
     "summary": "Follicular → ovulation window: colourful veg, lean protein, high energy."
   },
   "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days.",
-  "budget": "About €40 at Mercadona plus about €4 at the Syrian shop.",
+  "budget": "About €39 at Mercadona plus about €5 at the Syrian shop.",
   "days": [
     {
       "day": "Monday",
@@ -28,7 +28,7 @@
         {
           "slot": "Breakfast",
           "light": false,
-          "dish": "Air-fried halloumi with cucumber, olives & rye crackers",
+          "dish": "Air-fried halloumi with cucumber, olives & thin Lebanese bread",
           "note": "Ten minutes.",
           "equipment": [
             "Air fryer"
@@ -39,8 +39,8 @@
               "3 slices (~60 g)"
             ],
             [
-              "Rye crackers",
-              "2"
+              "Thin Lebanese bread",
+              "½"
             ],
             [
               "Cucumber",
@@ -70,7 +70,7 @@
             },
             {
               "at": "10–11 min",
-              "text": "Plate with cucumber, olives and crackers. Za'atar and olive oil on top."
+              "text": "Plate with cucumber, olives and bread. Za'atar and olive oil on top."
             }
           ],
           "minutes": 11
@@ -161,8 +161,8 @@
               "½"
             ],
             [
-              "Rye crackers",
-              "2"
+              "Thin Lebanese bread",
+              "½"
             ],
             [
               "Olives",
@@ -172,7 +172,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and crackers on the side."
+              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and bread on the side."
             }
           ],
           "minutes": 5
@@ -273,7 +273,7 @@
         {
           "slot": "Dinner",
           "light": true,
-          "dish": "Hummus, roasted pepper, cucumber & rye crackers",
+          "dish": "Hummus, roasted pepper, cucumber & thin Lebanese bread",
           "note": "No cooking.",
           "equipment": [
             "Plate"
@@ -292,8 +292,8 @@
               "½"
             ],
             [
-              "Rye crackers",
-              "2"
+              "Thin Lebanese bread",
+              "½"
             ],
             [
               "Olives",
@@ -307,7 +307,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and crackers around it."
+              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and bread around it."
             }
           ],
           "minutes": 5
@@ -489,8 +489,8 @@
               "½"
             ],
             [
-              "Rye crackers",
-              "2"
+              "Thin Lebanese bread",
+              "½"
             ],
             [
               "Olives",
@@ -500,7 +500,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and crackers on the side."
+              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and bread on the side."
             }
           ],
           "minutes": 5
@@ -601,7 +601,7 @@
         {
           "slot": "Dinner",
           "light": true,
-          "dish": "Hummus, roasted pepper, cucumber & rye crackers",
+          "dish": "Hummus, roasted pepper, cucumber & thin Lebanese bread",
           "note": "No cooking.",
           "equipment": [
             "Plate"
@@ -620,8 +620,8 @@
               "½"
             ],
             [
-              "Rye crackers",
-              "2"
+              "Thin Lebanese bread",
+              "½"
             ],
             [
               "Olives",
@@ -635,7 +635,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and crackers around it."
+              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and bread around it."
             }
           ],
           "minutes": 5
@@ -659,7 +659,7 @@
         {
           "slot": "Breakfast",
           "light": false,
-          "dish": "Mushroom, spinach & egg with rye crackers",
+          "dish": "Mushroom, spinach & egg with thin Lebanese bread",
           "note": "Eight minutes.",
           "equipment": [
             "Frying pan"
@@ -682,8 +682,8 @@
               "1"
             ],
             [
-              "Rye crackers",
-              "2"
+              "Thin Lebanese bread",
+              "½"
             ]
           ],
           "steps": [
@@ -701,7 +701,7 @@
             },
             {
               "at": "7–8 min",
-              "text": "Plate. Crackers on the side."
+              "text": "Plate. Bread on the side."
             }
           ],
           "minutes": 8
@@ -795,8 +795,8 @@
               "½"
             ],
             [
-              "Rye crackers",
-              "2"
+              "Thin Lebanese bread",
+              "½"
             ],
             [
               "Olives",
@@ -806,7 +806,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and crackers on the side."
+              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and bread on the side."
             }
           ],
           "minutes": 5
@@ -903,7 +903,7 @@
         {
           "slot": "Dinner",
           "light": true,
-          "dish": "Hummus, roasted pepper, cucumber & rye crackers",
+          "dish": "Hummus, roasted pepper, cucumber & thin Lebanese bread",
           "note": "No cooking.",
           "equipment": [
             "Plate"
@@ -922,8 +922,8 @@
               "½"
             ],
             [
-              "Rye crackers",
-              "2"
+              "Thin Lebanese bread",
+              "½"
             ],
             [
               "Olives",
@@ -937,7 +937,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and crackers around it."
+              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and bread around it."
             }
           ],
           "minutes": 5
@@ -1055,10 +1055,6 @@
             [
               "Cucumber",
               "½"
-            ],
-            [
-              "Alioli",
-              "1 tbsp"
             ]
           ],
           "steps": [
@@ -1076,7 +1072,7 @@
             },
             {
               "at": "20–22 min",
-              "text": "Leaves and cucumber on the plate. Burgers and wedges on top. Alioli."
+              "text": "Leaves and cucumber on the plate. Burgers and wedges on top. Mustard if you like."
             }
           ],
           "minutes": 22
@@ -1103,8 +1099,8 @@
               "½"
             ],
             [
-              "Rye crackers",
-              "2"
+              "Thin Lebanese bread",
+              "½"
             ],
             [
               "Olives",
@@ -1114,7 +1110,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and crackers on the side."
+              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and bread on the side."
             }
           ],
           "minutes": 5
@@ -1218,10 +1214,6 @@
       "category": "Cupboard",
       "items": [
         [
-          "Rye crackers / crispbread",
-          "1 pack · €1.15"
-        ],
-        [
           "Chickpeas (cooked, jar)",
           "1 jar · €0.80"
         ]
@@ -1240,6 +1232,10 @@
       "category": "Syrian shop (you buy)",
       "items": [
         [
+          "Thin Lebanese bread",
+          "1 pack · ~€1.50"
+        ],
+        [
           "Halloumi",
           "1 block · ~€3.50"
         ]
@@ -1248,10 +1244,6 @@
     {
       "category": "At home: tick what you have",
       "items": [
-        [
-          "Alioli",
-          "1 tbsp"
-        ],
         [
           "Almonds",
           "60"
