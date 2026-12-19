@@ -9,6 +9,7 @@ Same rules as week 1 (see build_winter.py), plus:
   "~" marks an estimate (loose produce, Syrian shop).
 """
 import datetime as dt
+import re
 
 from build_winter import (S, meal, leftover, B, L, D, T, PORK, LENTIL, cycle_day, phase, FOCUS)
 
@@ -52,9 +53,10 @@ CAT = {
     "peas": ("Peas", "300 g", 1.05, False),
     "spinach_frozen": ("Spinach portions", "450 g", 0.95, False),
     "green_beans": ("Green beans", "1 kg", 1.30, False),
-    "bread": ("Lebanese bread", "1 pack", 1.50, True),
     "halloumi": ("Halloumi", "1 block", 3.50, True),
     "red_lentils": ("Red lentils (if none)", "500 g", 2.00, True),
+    # Mercadona has no 100% rye crackers online; price is its fibre & sesame crispbread (250 g).
+    "crackers": ("Rye crackers / crispbread", "1 pack", 1.15, False),
 }
 
 SECTION = {
@@ -62,9 +64,9 @@ SECTION = {
                     "banana", "kiwi", "apple", "red_pepper", "pumpkin"],
     "Meat & fish": ["pork", "beef", "chicken", "turkey", "meatballs", "burgers", "ham"],
     "Eggs, dairy & chilled": ["kefir", "cream", "milk", "eggs", "hummus", "feta", "burrata"],
-    "Cupboard": ["olives", "peppers_jar", "white_beans", "chickpeas", "lentils_jar", "crispy_onion"],
+    "Cupboard": ["crackers", "olives", "peppers_jar", "white_beans", "chickpeas", "lentils_jar", "crispy_onion"],
     "Frozen": ["salmon", "peas", "spinach_frozen", "green_beans"],
-    "Syrian shop (you buy)": ["bread", "halloumi", "red_lentils"],
+    "Syrian shop (you buy)": ["halloumi", "red_lentils"],
 }
 
 
@@ -72,8 +74,144 @@ def euro(x):
     return "€" + f"{x:.2f}"
 
 
-def shopping(buy, pantry):
-    """buy: {key: count or (count, note)}; pantry: list of [name, amount]."""
+# Which bought item covers which recipe ingredient (first match wins; checked in this order).
+MATCH = [
+    ("_oil", r"olive oil"),
+    ("crispy_onion", r"crispy (fried )?onion"),
+    ("onions", r"\bonions?\b"),
+    ("mushrooms", r"mushroom"),
+    ("carrots", r"carrot"),
+    ("courgette", r"courgette"),
+    ("cucumber", r"cucumber"),
+    ("potato", r"potato"),
+    ("leaves", r"salad leaves"),
+    ("spinach_frozen", r"frozen spinach|spinach portion"),
+    ("spinach_baby", r"spinach"),
+    ("banana", r"banana"),
+    ("kiwi", r"kiwi"),
+    ("apple", r"\bapple"),
+    ("peppers_jar", r"roasted red pepper"),
+    ("red_pepper", r"red pepper"),
+    ("pumpkin", r"pumpkin(?! seed)"),
+    ("pork", r"pork tenderloin"),
+    ("meatballs", r"meatball"),
+    ("burgers", r"burger"),
+    ("beef", r"\bbeef"),
+    ("chicken", r"chicken thigh"),
+    ("turkey", r"turkey"),
+    ("ham", r"\bham\b"),
+    ("kefir", r"kefir|labneh"),
+    ("cream", r"cooking cream|nata"),
+    ("milk", r"\bmilk\b"),
+    ("eggs", r"\beggs?\b"),
+    ("hummus", r"hummus"),
+    ("feta", r"\bfeta\b"),
+    ("burrata", r"burrata"),
+    ("olives", r"\bolives?\b"),
+    ("white_beans", r"white beans?"),
+    ("chickpeas", r"chickpea"),
+    ("red_lentils", r"red lentil"),
+    ("lentils_jar", r"lentil"),
+    ("salmon", r"salmon"),
+    ("peas", r"\bpeas\b"),
+    ("green_beans", r"green beans?"),
+    ("crackers", r"rye cracker"),
+    ("halloumi", r"halloumi"),
+]
+
+# Spanish or long recipe names -> the plain English name on the list.
+RENAME = {
+    "caldo de verduras": "Vegetable stock", "caldo de pollo": "Chicken stock", "nata para cocinar": "Cooking cream",
+    "levadura química": "Baking powder", "sweet paprika": "Paprika", "garlic": "Garlic (1 small clove, optional)",
+    "egg": "Eggs", "parsley": "Parsley (dried is fine)", "salt": "Salt & pepper",
+}
+
+QTY = re.compile(r"^(\d+(?:\.\d+)?|½)\s*(g|ml|tbsp|tsp)?$")
+
+
+def _clean(name):
+    base = re.sub(r"\s*\(.*?\)", "", name).strip()
+    base = RENAME.get(base.lower(), base[:1].upper() + base[1:])
+    if re.search(r"freezer|frozen, thawed", name.lower()):
+        base += " (freezer)"
+    return base
+
+
+def _covered(name, buy):
+    low = name.lower()
+    for key, rx in MATCH:
+        if re.search(rx, low):
+            return key in buy and not key.startswith("_")
+    return False
+
+
+def _sum_qty(qtys):
+    """Add up what can be added (g, ml, spoons, plain counts); otherwise show the first wording."""
+    qtys = [q for q in qtys if q]
+    if not qtys:
+        return ""
+    sums = {}
+    for q in qtys:
+        m = QTY.match(q)
+        if not m:
+            continue
+        n = 0.5 if m.group(1) == "½" else float(m.group(1))
+        unit = m.group(2) or ""
+        if unit == "tbsp":
+            unit, n = "tsp", n * 3
+        sums[unit] = sums.get(unit, 0) + n
+    if not sums:
+        return qtys[0]
+    parts = []
+    for unit, n in sums.items():
+        if unit == "tsp" and n >= 3:
+            parts.append(f"{round(n / 3 * 2) / 2:g} tbsp")
+        else:
+            parts.append(f"{n:g} {unit}".strip())
+    return " + ".join(parts)
+
+
+def at_home(meals, buy, extra=()):
+    """Every ingredient the week's recipes use that isn't bought this week, so she can tick what she has."""
+    found = {}
+    for day in meals:
+        for m in day:
+            for name, qty in m.get("ingredients", []):
+                if _covered(name, buy):
+                    continue
+                found.setdefault(_clean(name), []).append(qty)
+    for name, qty in extra:
+        found.setdefault(name, []).append(qty)
+    found.setdefault("Olive oil", [])
+    found.setdefault("Salt & pepper", [])
+    return [[n, _sum_qty(q)] for n, q in sorted(found.items(), key=lambda kv: kv[0].lower())]
+
+
+def cracker_packs(meals):
+    uses = sum(1 for day in meals for m in day for n, _ in m.get("ingredients", []) if n == "Rye crackers")
+    return max(1, -(-uses * 2 // 24)) if uses else 0
+
+
+def budget_text(total, syrian):
+    return f"About €{total} at Mercadona" + (f" plus about €{syrian} at the Syrian shop." if syrian else ". Nothing needed from the Syrian shop.")
+
+
+HOME = "At home: tick what you have"
+
+
+def shopping(buy, meals, extra_home=()):
+    """buy: {key: count or (count, note)}. Crackers are counted from the meals.
+    Everything else the recipes need goes under HOME so nothing is missing from the list."""
+    buy = dict(buy)
+    packs = cracker_packs(meals)
+    if packs:
+        buy["crackers"] = packs
+    if any(re.search("labneh", n.lower()) for day in meals for m in day for n, _ in m.get("ingredients", [])):
+        extra_home = list(extra_home) + [("Salt (for the labneh)", "")]
+    used = {k for day in meals for m in day for n, _ in m.get("ingredients", []) for k, rx in MATCH[:1] + MATCH if re.search(rx, n.lower())}
+    unused = set(buy) - used
+    if unused:
+        print("  bought but not in any recipe:", sorted(unused))
     out, total, syrian = [], 0.0, 0.0
     for section, keys in SECTION.items():
         items = []
@@ -104,18 +242,18 @@ def shopping(buy, pantry):
             items.append([label, f"{amount} · {'~' if est else ''}{euro(cost)}"])
         if items:
             out.append({"category": section, "items": items})
-    out.append({"category": "Check pantry", "items": pantry})
+    out.append({"category": HOME, "items": at_home(meals, buy, extra_home)})
     return out, round(total), round(syrian)
 
 
 # ---------------------------------------------------------------- extra breakfasts (halloumi weeks)
 B2 = {
-    "halloumi_bread": meal("Breakfast", "Air-fried halloumi with cucumber, olives & Lebanese bread", "Ten minutes.",
+    "halloumi_bread": meal("Breakfast", "Air-fried halloumi with cucumber, olives & rye crackers", "Ten minutes.",
         ["Air fryer"],
-        [["Halloumi", "3 slices (~60 g)"], ["Lebanese bread", "1"], ["Cucumber", "½"], ["Olives", "5"], ["Za'atar", "1 tsp"], ["Olive oil", "drizzle"]],
+        [["Halloumi", "3 slices (~60 g)"], ["Rye crackers", "2"], ["Cucumber", "½"], ["Olives", "5"], ["Za'atar", "1 tsp"], ["Olive oil", "drizzle"]],
         [S("0–2 min", "Slice the halloumi 1 cm thick. Brush with a little oil."),
-         S("2–10 min", "Air fryer, 200°C, 8 min, flip halfway. Bread in for the last 2 min."),
-         S("10–11 min", "Plate with cucumber and olives. Za'atar and olive oil on top.")]),
+         S("2–10 min", "Air fryer, 200°C, 8 min, flip halfway."),
+         S("10–11 min", "Plate with cucumber, olives and crackers. Za'atar and olive oil on top.")]),
     "chia_pudding": meal("Breakfast", "Chia pudding with kiwi & almonds", "Made the night before.",
         ["Jar (fridge overnight)", "Microwave (optional)"],
         [["Chia seeds", "2 tbsp"], ["Milk", "150 ml"], ["Honey", "1 tsp"], ["Cinnamon", "pinch"], ["Kiwi", "1"], ["Almonds", "10"]],
@@ -143,39 +281,37 @@ B2 = {
          S("4–11 min", "A small ladle per pancake. Flip when the top bubbles, about 2 min a side."),
          S("11–12 min", "Stack. Honey and sliced banana on top.")],
         showRecipe=True),
-    "bulgari_toast": meal("Breakfast", "Bulgari cheese & za'atar on toasted Lebanese bread", "Five minutes.",
-        ["Air fryer (toast)"],
-        [["Bulgari cheese", "50 g"], ["Lebanese bread", "1"], ["Za'atar", "1 tsp"], ["Olive oil", "1 tbsp"], ["Cucumber", "½"]],
-        [S("0–3 min", "Bread brushed with oil and za'atar. Air fryer, 200°C, 3 min."),
-         S("3–5 min", "Crumble the Bulgari on top. Cucumber on the side.")]),
-    "spinach_egg_toast": meal("Breakfast", "Mushroom, spinach & egg on toasted Lebanese bread", "Eight minutes.",
-        ["Frying pan", "Air fryer (toast)"],
-        [["Mushrooms, sliced", "80 g"], ["Baby spinach", "1 handful"], ["Butter", "10 g"], ["Egg", "1"], ["Lebanese bread", "1"]],
+    "bulgari_toast": meal("Breakfast", "Bulgari cheese & za'atar on rye crackers", "Four minutes, no cooking.",
+        ["Plate"],
+        [["Bulgari cheese", "50 g"], ["Rye crackers", "2"], ["Za'atar", "1 tsp"], ["Olive oil", "1 tbsp"], ["Cucumber", "½"]],
+        [S("0–4 min", "Crumble the Bulgari onto the crackers. Olive oil and za'atar on top. Cucumber on the side.")]),
+    "spinach_egg_toast": meal("Breakfast", "Mushroom, spinach & egg with rye crackers", "Eight minutes.",
+        ["Frying pan"],
+        [["Mushrooms, sliced", "80 g"], ["Baby spinach", "1 handful"], ["Butter", "10 g"], ["Egg", "1"], ["Rye crackers", "2"]],
         [S("0–4 min", "Pan, medium-high, butter. Fry the mushrooms until golden."),
-         S("0–3 min", "Air fryer, 200°C, 3 min for the bread."),
          S("4–5 min", "Add the spinach. Wilt 1 min."),
          S("5–7 min", "Crack in the egg. Stir through until just set."),
-         S("7–8 min", "Spoon onto the bread.")]),
+         S("7–8 min", "Plate. Crackers on the side.")]),
 }
 
 # ---------------------------------------------------------------- extra dinners (no cooking)
 D2 = {
-    "hummus_plate": meal("Dinner", "Hummus, roasted pepper, cucumber & Lebanese bread", "No cooking.",
+    "hummus_plate": meal("Dinner", "Hummus, roasted pepper, cucumber & rye crackers", "No cooking.",
         ["Plate"],
-        [["Hummus", "4 tbsp"], ["Roasted red pepper (jar)", "½"], ["Cucumber", "½"], ["Lebanese bread", "1"], ["Olives", "5"], ["Almonds", "10"]],
-        [S("0–5 min", "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and bread around it.")], light=True),
+        [["Hummus", "4 tbsp"], ["Roasted red pepper (jar)", "½"], ["Cucumber", "½"], ["Rye crackers", "2"], ["Olives", "5"], ["Almonds", "10"]],
+        [S("0–5 min", "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and crackers around it.")], light=True),
     "bulgari_plate": meal("Dinner", "Bulgari cheese, cucumber, olives & almonds", "No cooking.",
         ["Plate"],
-        [["Bulgari cheese", "50 g"], ["Cucumber", "½"], ["Olives", "6"], ["Almonds", "10"], ["Lebanese bread", "1"]],
-        [S("0–5 min", "Slice the Bulgari. Plate with cucumber, olives, almonds and bread. Olive oil on the cheese.")], light=True),
-    "pepper_bulgari": meal("Dinner", "Roasted pepper & Bulgari on Lebanese bread", "No cooking.",
+        [["Bulgari cheese", "50 g"], ["Cucumber", "½"], ["Olives", "6"], ["Almonds", "10"], ["Rye crackers", "2"]],
+        [S("0–5 min", "Slice the Bulgari. Plate with cucumber, olives, almonds and crackers. Olive oil on the cheese.")], light=True),
+    "pepper_bulgari": meal("Dinner", "Roasted pepper & Bulgari on rye crackers", "No cooking.",
         ["Plate"],
-        [["Roasted red pepper (jar)", "1"], ["Bulgari cheese", "40 g"], ["Lebanese bread", "1"], ["Olives", "5"]],
-        [S("0–5 min", "Tear the bread. Top with pepper strips and crumbled Bulgari. Olive oil. Olives on the side.")], light=True),
+        [["Roasted red pepper (jar)", "1"], ["Bulgari cheese", "40 g"], ["Rye crackers", "2"], ["Olives", "5"]],
+        [S("0–5 min", "Top the crackers with pepper strips and crumbled Bulgari. Olive oil. Olives on the side.")], light=True),
     "feta_hummus": meal("Dinner", "Feta, hummus & cucumber plate", "No cooking.",
         ["Plate"],
-        [["Feta", "40 g"], ["Hummus", "3 tbsp"], ["Cucumber", "½"], ["Lebanese bread", "1"], ["Olives", "5"]],
-        [S("0–5 min", "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and bread on the side.")], light=True),
+        [["Feta", "40 g"], ["Hummus", "3 tbsp"], ["Cucumber", "½"], ["Rye crackers", "2"], ["Olives", "5"]],
+        [S("0–5 min", "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and crackers on the side.")], light=True),
     "nye": meal("Dinner", "New Year's Eve: free", "Out, or your own plan tonight.", [], [], [], light=True),
 }
 
@@ -190,7 +326,7 @@ PEA_SOUP = "Pea & potato soup with crispy ham"
 HALLOUMI_CC = "Halloumi, chickpea & roasted veg couscous"
 PUMPKIN_SOUP = "Pumpkin & white bean soup"
 TURKEY = "Paprika turkey with quinoa & peas"
-ESPINACAS = "Spinach & chickpeas with a soft egg"
+ESPINACAS = "Spinach & chickpeas with a soft egg over couscous"
 BEEF2 = "Beef, pepper & spinach stir-fry with rice"
 
 L2 = {
@@ -302,47 +438,47 @@ L2 = {
          S("0–10 min", "Air fryer, 200°C, 10 min: salmon, skin-down, a drop of oil and salt."),
          S("7–9 min", "Microwave the quinoa, covered, 2 min."),
          S("10–12 min", "Bowl: leaves, warm quinoa, salmon, cucumber. Labneh and za'atar on top.")]),
-    "salmon_spinach": meal("Lunch", "Air-fryer salmon with potatoes & buttery spinach", "Fresh today. The spare salmon fillet in your freezer.",
-        ["Air fryer", "Frying pan"],
-        [["Salmon fillet (frozen, thawed)", "1"], ["Potatoes", "2 small"], ["Baby spinach", "1 handful"], ["Butter", "10 g"], ["Alioli", "1 tbsp"]],
+    "salmon_spinach": meal("Lunch", "Air-fryer salmon with buttery spinach couscous", "Fresh today. The spare salmon fillet in your freezer.",
+        ["Air fryer", "Frying pan", "Kettle"],
+        [["Salmon fillet (frozen, thawed)", "1"], ["Couscous", "60 g"], ["Baby spinach", "1 handful"], ["Butter", "10 g"], ["Alioli", "1 tbsp"]],
         [S("Night before", "Move the salmon fillet from the freezer to the fridge."),
-         S("0–2 min", "Cut potatoes into small chunks. Oil and salt."),
-         S("2–12 min", "Air fryer, 200°C, 10 min: potatoes."),
-         S("12–20 min", "Push potatoes aside. Salmon in, skin-down. 200°C, 8 min."),
-         S("17–19 min", "Pan, butter, spinach. Wilt 1–2 min. Salt."),
-         S("20–22 min", "Plate everything. Spoon of alioli.")]),
-    "burrata": meal("Lunch", "Warm mushroom & burrata salad with crispy bread", "Fresh today. A Sunday treat.",
+         S("0–10 min", "Air fryer, 200°C, 10 min: salmon, skin-down, a drop of oil and salt."),
+         S("1–6 min", "Bowl: couscous, pinch of salt, 60 ml boiling water. Lid on 5 min."),
+         S("6–8 min", "Pan, butter, spinach. Wilt 1–2 min. Fluff the couscous and stir the spinach in."),
+         S("10–12 min", "Salmon on the couscous. Spoon of alioli.")]),
+    "burrata": meal("Lunch", "Warm mushroom & burrata salad with crispy chickpeas", "Fresh today. A Sunday treat.",
         ["Frying pan", "Air fryer"],
         [["Burrata", "1"], ["Mushrooms, sliced", "150 g"], ["Butter", "10 g"], ["Roasted red pepper (jar)", "1"], ["Salad leaves", "1 handful"],
-         ["Lebanese bread", "1"], ["Za'atar", "1 tsp"], ["Chickpeas (jar)", "½ jar"]],
-        [S("0–4 min", "Bread torn into pieces, oil and za'atar. Air fryer, 200°C, 4 min with the drained chickpeas."),
+         ["Za'atar", "1 tsp"], ["Chickpeas (jar)", "½ jar"]],
+        [S("0–6 min", "Drained chickpeas with a little oil and za'atar. Air fryer, 200°C, 6 min until crispy."),
          S("0–6 min", "Pan, medium-high, butter. Fry the mushrooms until golden. Salt."),
-         S("6–8 min", "Leaves and pepper strips on a plate. Hot mushrooms, chickpeas and bread on top."),
+         S("6–8 min", "Leaves and pepper strips on a plate. Hot mushrooms and crispy chickpeas on top."),
          S("8–9 min", "Burrata in the middle. Olive oil and black pepper.")]),
     "burger": meal("Lunch", "Burger with air-fryer potato wedges & warm salad", "Fresh today. Freeze the other 2 burgers for week 6.",
         ["Air fryer", "Frying pan"],
-        [["Beef burgers", "2"], ["Potatoes", "2 small"], ["Salad leaves", "1 handful"], ["Cucumber", "½"], ["Alioli", "1 tbsp"], ["Lebanese bread", "1"]],
+        [["Beef burgers", "2"], ["Potatoes", "2 small"], ["Salad leaves", "1 handful"], ["Cucumber", "½"], ["Alioli", "1 tbsp"]],
         [S("0–2 min", "Cut potatoes into wedges. Oil, salt, paprika."),
          S("2–20 min", "Air fryer, 200°C, 18 min. Shake halfway."),
          S("12–20 min", "Pan, medium-high. Burgers 4 min a side."),
-         S("20–22 min", "Leaves and cucumber on the plate. Burgers and wedges on top. Alioli. Bread on the side.")]),
+         S("20–22 min", "Leaves and cucumber on the plate. Burgers and wedges on top. Alioli.")]),
     "burger_frozen": meal("Lunch", "Burger with air-fryer potato wedges & warm spinach", "Fresh today. The 2 burgers in your freezer. Iron for your period week.",
         ["Air fryer", "Frying pan"],
-        [["Beef burgers (from the freezer)", "2"], ["Potatoes", "2 small"], ["Baby spinach", "1 handful"], ["Alioli", "1 tbsp"], ["Lebanese bread", "1"]],
+        [["Beef burgers (from the freezer)", "2"], ["Potatoes", "2 small"], ["Baby spinach", "1 handful"], ["Alioli", "1 tbsp"]],
         [S("Night before", "Move the burgers from the freezer to the fridge."),
          S("0–2 min", "Cut potatoes into wedges. Oil, salt, paprika."),
          S("2–20 min", "Air fryer, 200°C, 18 min. Shake halfway."),
          S("12–20 min", "Pan, medium-high. Burgers 4 min a side. Spinach into the pan for the last minute."),
-         S("20–22 min", "Plate burgers, wedges and spinach. Alioli. Bread on the side.")]),
+         S("20–22 min", "Plate burgers, wedges and spinach. Alioli.")]),
     "espinacas": meal("Lunch", ESPINACAS, "Cook ×2. Spanish espinacas con garbanzos, mild version. Iron for your period week.",
-        ["Pot", "Frying pan"],
-        [["Chickpeas (jar)", "1 jar"], ["Frozen spinach", "6 portions (~250 g)"], ["Onion", "1"], ["Sweet paprika", "1 tsp"], ["Vegetable stock", "100 ml"],
-         ["Eggs", "2 (one each day)"], ["Lebanese bread", "1"]],
+        ["Pot", "Frying pan", "Kettle"],
+        [["Couscous", "120 g"], ["Chickpeas (jar)", "1 jar"], ["Frozen spinach", "6 portions (~250 g)"], ["Onion", "1"], ["Sweet paprika", "1 tsp"], ["Vegetable stock", "100 ml"],
+         ["Eggs", "2 (one each day)"]],
         [S("0–7 min", "Pot of water, boil. Eggs in for 7 min (soft). Cool one for tomorrow."),
          S("0–5 min", "Pan, medium, olive oil. Chopped onion, 5 min."),
          S("5–12 min", "Add the frozen spinach and stock. Cook 7 min, stirring, until thawed."),
+         S("8–13 min", "Bowl: couscous, a pinch of salt, a knob of butter, 120 ml boiling water. Lid on 5 min, then fluff with a fork."),
          S("12–15 min", "Add the drained chickpeas and paprika. Warm 3 min. Salt."),
-         S("15–16 min", "Plate half with a peeled egg on top and bread on the side. Box the rest.")]),
+         S("15–16 min", "Half the couscous on a plate, half the spinach on top, a peeled egg on that. Box the rest.")]),
 }
 L2["beef_frozen"] = dict(L2["beef"], note="Cook ×2. The 250 g of beef in your freezer from week 2: thaw it in the fridge the night before.",
                          ingredients=[["Beef steaks (from the freezer)", "250 g"]] + L2["beef"]["ingredients"][0:1] + L2["beef"]["ingredients"][2:],
@@ -384,7 +520,7 @@ def build_week(week_id, monday, label, index, tagline, summary, meals, shop, tra
         "cycle": {"mode": "natural (practice — currently on the pill)", "anchor": "Day 1 = Mon 5 Oct 2026, 28-day cycle, bleed Mon–Fri",
                   "summary": summary},
         "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days.",
-        "budget": f"About €{total} at Mercadona plus about €{syrian} at the Syrian shop.",
+        "budget": budget_text(total, syrian),
         "days": days, "shopping": items,
     }
 
@@ -407,12 +543,10 @@ def build_weeks():
         [B2["bulgari_toast"], L2["salmon_spinach"], D2["hummus_plate"]],
     ]
     shop = shopping(
-        {"onions": 1, "cucumber": 3, "potato": 2, "spinach_baby": 2, "banana": 2, "kiwi": 2, "apple": 1, "red_pepper": 1,
+        {"onions": 1, "cucumber": 3, "spinach_baby": 2, "banana": 2, "kiwi": 2, "apple": 1, "red_pepper": 1,
          "mushrooms": 1, "beef": 1, "milk": 1, "eggs": 1, "hummus": 2, "peppers_jar": (1, "if none left"), "chickpeas": 1,
-         "lentils_jar": 1, "crispy_onion": 1, "spinach_frozen": 1, "bread": 2, "halloumi": 1},
-        [["Salmon fillet (spare, freezer)", "1"], ["Bulgari cheese (open it now)", "1"], ["White rice", "150 g"], ["Brown rice", "150 g"],
-         ["Vegetable stock", "600 ml"], ["Chia seeds", "3 tbsp"], ["Oats", "90 g"], ["Flour + baking powder", "80 g + 1 tsp"],
-         ["Butter", "~50 g"], ["Za'atar, paprika, cinnamon, honey", ""], ["Alioli", "1 tbsp"], ["Olives", "1 jar"], ["Almonds", "~80 g"]])
+         "lentils_jar": 1, "crispy_onion": 1, "spinach_frozen": 1, "halloumi": 1},
+        meals)
     weeks.append(build_week("2026-W53", dt.date(2026, 12, 28), "28 December 2026 – 3 January 2027", "Week 53",
         "Winter week 2 · period week · halloumi week. Chickpea & spinach soup, beef stir-fry, mujaddara, salmon Sunday.",
         "Period expected Mon 28 Dec – Fri 1 Jan: iron-rich food (spinach, beef, lentils, chickpeas).",
@@ -431,11 +565,8 @@ def build_weeks():
     shop = shopping(
         {"mushrooms": 3, "onions": 1, "cucumber": 3, "potato": 3, "leaves": 1, "banana": 3, "kiwi": 4, "apple": 1,
          "chicken": 1, "meatballs": 1, "kefir": 1, "milk": 1, "eggs": 1, "hummus": 1, "burrata": 1, "white_beans": 1,
-         "green_beans": 1, "bread": 2},
-        [["Salt (for the labneh)", ""], ["Couscous", "120 g"], ["Chicken stock", "850 ml"], ["Cooking cream", "100 ml"],
-         ["Chickpeas", "½ jar"], ["Roasted red peppers", "2 jars"], ["Bulgari cheese", "~100 g"], ["Piquillo bruschetta", "2 tbsp"],
-         ["Oats", "90 g"], ["Flour + baking powder", "80 g + 1 tsp"], ["Chia seeds", ""], ["Butter", "~60 g"],
-         ["Za'atar, paprika, oregano, thyme, honey", ""], ["Almonds", "~80 g"], ["Olives", ""]])
+         "green_beans": 1},
+        meals)
     weeks.append(build_week("2027-W01", dt.date(2027, 1, 4), "4 – 10 January 2027", "Week 1",
         "Winter week 3 · labneh week. Mushroom & bean soup, paprika chicken traybake, meatballs, burrata Sunday.",
         "Follicular phase: fresh meals and lean protein, good strength days.",
@@ -454,11 +585,8 @@ def build_weeks():
     shop = shopping(
         {"mushrooms": 2, "onions": 1, "carrots": 1, "courgette": 1, "red_pepper": 1, "cucumber": 4, "potato": 3,
          "leaves": 1, "spinach_baby": 1, "banana": 3, "kiwi": 3, "apple": 1, "pork": 1, "burgers": 1, "ham": 1, "milk": 1, "eggs": 1,
-         "hummus": 2, "feta": 1, "chickpeas": 1, "peas": 1, "bread": 2, "halloumi": 1},
-        [["Brown rice", "150 g"], ["Couscous", "120 g"], ["Chicken stock", "700 ml"], ["Vegetable stock", "150 ml"], ["Cooking cream", "100 ml"],
-         ["Frozen peas", "2 handfuls (pork)"], ["Roasted red peppers", "1 jar"], ["Chia seeds", "5 tbsp"], ["Oats", "90 g"],
-         ["Flour + baking powder", "80 g + 1 tsp"], ["Butter", "~40 g"], ["Za'atar, paprika, honey, cinnamon", ""], ["Alioli", "1 tbsp"],
-         ["Mustard (optional)", ""], ["Almonds", "~60 g"], ["Olives", ""]])
+         "hummus": 2, "feta": 1, "chickpeas": 1, "peas": 1, "halloumi": 1},
+        meals)
     weeks.append(build_week("2027-W02", dt.date(2027, 1, 11), "11 – 17 January 2027", "Week 2",
         "Winter week 4 · halloumi week. Pea & ham soup, pork in mushroom sauce, halloumi couscous, burger Sunday.",
         "Follicular → ovulation window: colourful veg, lean protein, high energy.",
@@ -476,11 +604,8 @@ def build_weeks():
     ]
     shop = shopping(
         {"pumpkin": 1, "mushrooms": 1, "onions": 1, "cucumber": 4, "leaves": 1, "banana": 3, "kiwi": 4, "apple": 1,
-         "turkey": 1, "kefir": 1, "milk": 1, "eggs": 1, "hummus": 2, "white_beans": 1, "salmon": 1, "peas": 1, "bread": 2},
-        [["Salt (for the labneh)", ""], ["Pork meatballs (freezer)", "7"], ["Quinoa", "200 g"], ["Couscous", "120 g"],
-         ["Vegetable stock", "600 ml"], ["Chicken stock", "350 ml"], ["Cooking cream", "50 ml"], ["Feta", "~120 g"],
-         ["Pumpkin seeds", "1 tbsp"], ["Oats", "90 g"], ["Flour + baking powder", "80 g + 1 tsp"], ["Chia seeds", ""],
-         ["Butter", "~50 g"], ["Za'atar, paprika, honey, cinnamon", ""], ["Almonds", "~60 g"], ["Olives", ""]])
+         "turkey": 1, "kefir": 1, "milk": 1, "eggs": 1, "hummus": 2, "white_beans": 1, "salmon": 1, "peas": 1},
+        meals)
     weeks.append(build_week("2027-W03", dt.date(2027, 1, 18), "18 – 24 January 2027", "Week 3",
         "Winter week 5 · labneh week. Pumpkin & bean soup, meatballs from the freezer, paprika turkey with quinoa, salmon bowl Sunday.",
         "Luteal phase: steady, warm meals with complex carbs and magnesium.",
@@ -499,11 +624,8 @@ def build_weeks():
     shop = shopping(
         {"onions": 1, "carrots": 1, "red_pepper": 1, "cucumber": 3, "potato": 2, "spinach_baby": 2,
          "banana": 3, "kiwi": 3, "apple": 1, "milk": 1, "eggs": 1, "hummus": 2, "feta": 1, "chickpeas": 1,
-         "spinach_frozen": 1, "bread": 2, "halloumi": 1, "red_lentils": 1},
-        [["Beef (freezer, from week 2)", "250 g"], ["Beef burgers (freezer)", "2"], ["Salmon fillet (spare, freezer)", "1, for later"],
-         ["White rice", "150 g"], ["Vegetable stock", "900 ml"], ["Pumpkin seeds", "2 tbsp"], ["Chia seeds", "5 tbsp"], ["Oats", "90 g"],
-         ["Flour + baking powder", "80 g + 1 tsp"], ["Butter", "~40 g"], ["Za'atar, paprika, honey, cinnamon", ""], ["Alioli", "1 tbsp"],
-         ["Almonds", "~60 g"], ["Olives", ""]])
+         "spinach_frozen": 1, "halloumi": 1, "red_lentils": 1},
+        meals)
     weeks.append(build_week("2027-W04", dt.date(2027, 1, 25), "25 – 31 January 2027", "Week 4",
         "Winter week 6 · period week · halloumi week. Red lentil soup, beef stir-fry, spinach & chickpeas, burger Sunday.",
         "Period expected Mon 25 – Fri 29 Jan: iron-rich food (lentils, beef, spinach, chickpeas).",

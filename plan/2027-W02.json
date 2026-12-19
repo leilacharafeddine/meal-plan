@@ -9,7 +9,7 @@
     "summary": "Follicular → ovulation window: colourful veg, lean protein, high energy."
   },
   "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days.",
-  "budget": "About €39 at Mercadona plus about €6 at the Syrian shop.",
+  "budget": "About €40 at Mercadona plus about €4 at the Syrian shop.",
   "days": [
     {
       "day": "Monday",
@@ -28,7 +28,7 @@
         {
           "slot": "Breakfast",
           "light": false,
-          "dish": "Air-fried halloumi with cucumber, olives & Lebanese bread",
+          "dish": "Air-fried halloumi with cucumber, olives & rye crackers",
           "note": "Ten minutes.",
           "equipment": [
             "Air fryer"
@@ -39,8 +39,8 @@
               "3 slices (~60 g)"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Cucumber",
@@ -66,11 +66,11 @@
             },
             {
               "at": "2–10 min",
-              "text": "Air fryer, 200°C, 8 min, flip halfway. Bread in for the last 2 min."
+              "text": "Air fryer, 200°C, 8 min, flip halfway."
             },
             {
               "at": "10–11 min",
-              "text": "Plate with cucumber and olives. Za'atar and olive oil on top."
+              "text": "Plate with cucumber, olives and crackers. Za'atar and olive oil on top."
             }
           ],
           "minutes": 11
@@ -161,8 +161,8 @@
               "½"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Olives",
@@ -172,7 +172,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and bread on the side."
+              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and crackers on the side."
             }
           ],
           "minutes": 5
@@ -273,7 +273,7 @@
         {
           "slot": "Dinner",
           "light": true,
-          "dish": "Hummus, roasted pepper, cucumber & Lebanese bread",
+          "dish": "Hummus, roasted pepper, cucumber & rye crackers",
           "note": "No cooking.",
           "equipment": [
             "Plate"
@@ -292,8 +292,8 @@
               "½"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Olives",
@@ -307,7 +307,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and bread around it."
+              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and crackers around it."
             }
           ],
           "minutes": 5
@@ -489,8 +489,8 @@
               "½"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Olives",
@@ -500,7 +500,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and bread on the side."
+              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and crackers on the side."
             }
           ],
           "minutes": 5
@@ -601,7 +601,7 @@
         {
           "slot": "Dinner",
           "light": true,
-          "dish": "Hummus, roasted pepper, cucumber & Lebanese bread",
+          "dish": "Hummus, roasted pepper, cucumber & rye crackers",
           "note": "No cooking.",
           "equipment": [
             "Plate"
@@ -620,8 +620,8 @@
               "½"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Olives",
@@ -635,7 +635,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and bread around it."
+              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and crackers around it."
             }
           ],
           "minutes": 5
@@ -659,11 +659,10 @@
         {
           "slot": "Breakfast",
           "light": false,
-          "dish": "Mushroom, spinach & egg on toasted Lebanese bread",
+          "dish": "Mushroom, spinach & egg with rye crackers",
           "note": "Eight minutes.",
           "equipment": [
-            "Frying pan",
-            "Air fryer (toast)"
+            "Frying pan"
           ],
           "ingredients": [
             [
@@ -683,18 +682,14 @@
               "1"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ]
           ],
           "steps": [
             {
               "at": "0–4 min",
               "text": "Pan, medium-high, butter. Fry the mushrooms until golden."
-            },
-            {
-              "at": "0–3 min",
-              "text": "Air fryer, 200°C, 3 min for the bread."
             },
             {
               "at": "4–5 min",
@@ -706,7 +701,7 @@
             },
             {
               "at": "7–8 min",
-              "text": "Spoon onto the bread."
+              "text": "Plate. Crackers on the side."
             }
           ],
           "minutes": 8
@@ -800,8 +795,8 @@
               "½"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Olives",
@@ -811,7 +806,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and bread on the side."
+              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and crackers on the side."
             }
           ],
           "minutes": 5
@@ -908,7 +903,7 @@
         {
           "slot": "Dinner",
           "light": true,
-          "dish": "Hummus, roasted pepper, cucumber & Lebanese bread",
+          "dish": "Hummus, roasted pepper, cucumber & rye crackers",
           "note": "No cooking.",
           "equipment": [
             "Plate"
@@ -927,8 +922,8 @@
               "½"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Olives",
@@ -942,7 +937,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and bread around it."
+              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and crackers around it."
             }
           ],
           "minutes": 5
@@ -1064,10 +1059,6 @@
             [
               "Alioli",
               "1 tbsp"
-            ],
-            [
-              "Lebanese bread",
-              "1"
             ]
           ],
           "steps": [
@@ -1085,7 +1076,7 @@
             },
             {
               "at": "20–22 min",
-              "text": "Leaves and cucumber on the plate. Burgers and wedges on top. Alioli. Bread on the side."
+              "text": "Leaves and cucumber on the plate. Burgers and wedges on top. Alioli."
             }
           ],
           "minutes": 22
@@ -1112,8 +1103,8 @@
               "½"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Olives",
@@ -1123,7 +1114,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and bread on the side."
+              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and crackers on the side."
             }
           ],
           "minutes": 5
@@ -1227,6 +1218,10 @@
       "category": "Cupboard",
       "items": [
         [
+          "Rye crackers / crispbread",
+          "1 pack · €1.15"
+        ],
+        [
           "Chickpeas (cooked, jar)",
           "1 jar · €0.80"
         ]
@@ -1245,81 +1240,105 @@
       "category": "Syrian shop (you buy)",
       "items": [
         [
-          "Lebanese bread",
-          "2 packs · ~€3.00"
-        ],
-        [
           "Halloumi",
           "1 block · ~€3.50"
         ]
       ]
     },
     {
-      "category": "Check pantry",
+      "category": "At home: tick what you have",
       "items": [
+        [
+          "Alioli",
+          "1 tbsp"
+        ],
+        [
+          "Almonds",
+          "60"
+        ],
+        [
+          "Baking powder",
+          "1 tsp"
+        ],
         [
           "Brown rice",
           "150 g"
         ],
         [
-          "Couscous",
-          "120 g"
+          "Butter",
+          "25 g"
+        ],
+        [
+          "Chia seeds",
+          "5.5 tbsp"
         ],
         [
           "Chicken stock",
           "700 ml"
         ],
         [
-          "Vegetable stock",
-          "150 ml"
+          "Cinnamon",
+          "0.5 tsp"
         ],
         [
           "Cooking cream",
           "100 ml"
         ],
         [
-          "Frozen peas",
-          "2 handfuls (pork)"
+          "Couscous",
+          "120 g"
         ],
         [
-          "Roasted red peppers",
-          "1 jar"
+          "Flour",
+          "80 g"
         ],
         [
-          "Chia seeds",
-          "5 tbsp"
+          "Garlic (1 small clove, optional)",
+          "1 small clove"
+        ],
+        [
+          "Honey",
+          "1.5 tbsp"
+        ],
+        [
+          "Mustard",
+          "1 tsp"
         ],
         [
           "Oats",
           "90 g"
         ],
         [
-          "Flour + baking powder",
-          "80 g + 1 tsp"
-        ],
-        [
-          "Butter",
-          "~40 g"
-        ],
-        [
-          "Za'atar, paprika, honey, cinnamon",
-          ""
-        ],
-        [
-          "Alioli",
-          "1 tbsp"
-        ],
-        [
-          "Mustard (optional)",
-          ""
-        ],
-        [
-          "Almonds",
-          "~60 g"
+          "Olive oil",
+          "drizzle"
         ],
         [
           "Olives",
-          ""
+          "40"
+        ],
+        [
+          "Parsley (dried is fine)",
+          "a little"
+        ],
+        [
+          "Roasted red pepper",
+          "1.5"
+        ],
+        [
+          "Salt & pepper",
+          "pinch"
+        ],
+        [
+          "Sugar",
+          "1 tsp"
+        ],
+        [
+          "Vegetable stock",
+          "150 ml"
+        ],
+        [
+          "Za'atar",
+          "2.5 tbsp"
         ]
       ]
     }
