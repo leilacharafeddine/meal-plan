@@ -203,29 +203,26 @@ def build_w52():
                      "meals": [json.loads(json.dumps(m)) for m in meals]})
 
     # Prices: Mercadona online shop (Barcelona), checked 19 Dec 2026. "est." = not online, estimated.
+    # Names in English first, Mercadona label in brackets. Labneh is homemade from kefir + salt.
     shopping = [
-        {"category": "Fruta y verdura", "items": [
-            ["Champiñones laminados limpios", "2 trays (320 g each) · €4.22"], ["Zanahorias", "1 kg bag · €1.20"],
-            ["Cebollas (if you have none)", "1 kg bag · €1.40"], ["Calabacín verde", "1 · ~€0.76"], ["Pepino", "2 · €0.70"],
-            ["Patatas", "2 small, loose · ~€0.60 est."], ["Ensalada brotes tiernos", "1 bag · €1.20"],
-            ["Plátano de Canarias", "3 · ~€1.32"], ["Kiwi verde", "4 · ~€1.60"], ["Manzana Golden", "1 · ~€0.42"]]},
-        {"category": "Carne y pescado", "items": [["Solomillo de cerdo", "1 pack (~620 g) · ~€4.84"]]},
-        {"category": "Huevos, lácteos y refrigerados", "items": [
-            ["Nata ligera para cocinar Hacendado", "pack of 3 × 200 ml · €1.85"], ["Leche semidesnatada", "1 L · €0.83"],
-            ["Huevos grandes L (if you're out)", "6 · €1.80"]]},
-        {"category": "Despensa", "items": [["Aceitunas negras sin hueso", "1 jar · €1.05"], ["Pimientos rojos asados en tiras", "pack of 3 · €1.35"]]},
-        {"category": "Congelados", "items": [
-            ["Lomos de salmón sin piel Hacendado", "250 g (2 fillets: this Sunday + one spare) · €5.95"],
-            ["Guisante muy tierno", "300 g · €1.05"]]},
-        {"category": "Tienda siria (you buy)", "items": [
-            ["Labneh", "1 large tub · ~€4 est."], ["Lebanese bread", "2 packs (freeze one) · ~€3 est."],
-            ["Red lentils (not sold at Mercadona)", "500 g · ~€2 est. (skip if you have some)"]]},
+        {"category": "Fruit & veg", "items": [
+            ["Sliced mushrooms", "2 trays · €4.22"], ["Carrots", "1 kg · €1.20"], ["Onions (if none)", "1 kg · €1.40"],
+            ["Courgette", "1 · €0.76"], ["Cucumbers", "2 · €0.70"], ["Potatoes", "2 small · ~€0.60"],
+            ["Salad leaves", "1 bag · €1.20"], ["Bananas", "3 · €1.32"], ["Kiwis", "4 · €1.60"], ["Apple", "1 · €0.42"]]},
+        {"category": "Meat & fish", "items": [["Pork tenderloin", "1 pack · €4.84"]]},
+        {"category": "Eggs, dairy & chilled", "items": [
+            ["Plain kefir, for labneh", "2 × 500 g · €2.20"], ["Light cooking cream", "3 × 200 ml · €1.85"],
+            ["Milk", "1 L · €0.83"], ["Eggs (if you're out)", "6 · €1.80"]]},
+        {"category": "Cupboard", "items": [["Black olives, pitted", "1 jar · €1.05"], ["Roasted red peppers", "3 jars · €1.35"]]},
+        {"category": "Frozen", "items": [["Salmon fillets", "2 · €5.95"], ["Peas", "300 g · €1.05"]]},
+        {"category": "Syrian shop (you buy)", "items": [
+            ["Lebanese bread", "2 packs · ~€3"], ["Red lentils (if none)", "500 g · ~€2"]]},
         {"category": "Check pantry", "items": [
-            ["Brown rice", "150 g"], ["Couscous", "120 g"], ["Chickpeas", "1 jar"],
-            ["Caldo de verduras", "~1 L"], ["Caldo de pollo", "100 ml"], ["Feta (in your fridge)", "~200 g"],
+            ["Salt (for the labneh)", ""], ["Brown rice", "150 g"], ["Couscous", "120 g"], ["Chickpeas", "1 jar"],
+            ["Vegetable stock", "~1 L"], ["Chicken stock", "100 ml"], ["Feta (in your fridge)", "~200 g"],
             ["Za'atar", "plenty"], ["Almonds", "~100 g"], ["Pumpkin seeds", "1 tbsp"], ["Chia seeds", "a few tbsp"],
-            ["Oats", "90 g"], ["Flour + levadura química", "80 g + 1 tsp"], ["Butter", "~50 g"], ["Honey, cinnamon", ""],
-            ["Alioli", "1 tbsp"], ["Piquillo bruschetta", "2 tbsp"], ["Garlic (optional)", "1 small clove"],
+            ["Oats", "90 g"], ["Flour + baking powder", "80 g + 1 tsp"], ["Butter", "~50 g"], ["Honey, cinnamon", ""],
+            ["Alioli", "1 tbsp"], ["Piquillo bruschetta", "2 tbsp"], ["Garlic (optional)", "1 clove"],
             ["Parsley (dried is fine)", "a pinch"], ["Olive oil", ""]]},
     ]
 
@@ -237,7 +234,7 @@ def build_w52():
         "cycle": {"mode": "natural (practice — currently on the pill)", "anchor": "Day 1 = Mon 5 Oct 2026, 28-day cycle, bleed Mon–Fri",
                   "summary": "Late luteal; period expected Mon 28 Dec – Fri 1 Jan, so next week is the iron week."},
         "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days. No chunks in the soup; toppings go on top.",
-        "budget": "About €32 at Mercadona (about €29 if you already have onions and eggs) plus about €9 at the Syrian shop.",
+        "budget": "About €34 at Mercadona (about €31 if you already have onions and eggs) plus about €5 at the Syrian shop.",
         "days": days,
         "shopping": shopping,
     }
@@ -261,7 +258,7 @@ STANDING = {
         "Lots of raw tomato, cilantro, spicy food, heavy Indian-style spice blends",
         "Canned tuna, edamame, tropical fruit, peanut butter",
     ],
-    "note": "Dishes about 20 minutes. Spinach and iron-rich food in period weeks. Lebanese bread and labneh from the Syrian shop. One soft cheese per week (labneh week, then halloumi week). Shopping at Mercadona.",
+    "note": "Dishes about 20 minutes. Spinach and iron-rich food in period weeks. Lebanese bread from the Syrian shop. Labneh is homemade from kefir and salt. One soft cheese per week (labneh week, then halloumi week). Shopping at Mercadona.",
 }
 
 TIMING = [

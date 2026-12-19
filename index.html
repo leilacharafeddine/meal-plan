@@ -274,7 +274,7 @@
                 <span style="font-family: 'Roboto Mono', monospace; font-size: 11px; color: #7fa6b0; margin-left: 7px;">{{ day.dateLabel }}</span>
               </sc-if>
             </span>
-            <span style="font-family: 'Roboto Mono', monospace; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; color: #7fa6b0;">{{ day.mealCount }} meals</span>
+            
           </div>
 
           <!-- training strip (mornings, before breakfast) — click to mark the workout done -->
@@ -325,8 +325,8 @@
             <div onClick="{{ day.workoutToggle }}" style="margin: 0 0 10px; padding: 11px 15px; background: #37b98c; border-radius: 14px; cursor: pointer; opacity: {{ day.workoutDim }};">
               <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px;">
                 <div style="min-width: 0;">
-                  <div style="font-family: 'Roboto', sans-serif; font-weight: 700; font-size: 24px; line-height: 1.05; letter-spacing: -0.01em; color: #ffffff;">{{ day.trainTime }}</div>
-                  <div style="font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 14px; color: rgba(255,255,255,0.92); margin-top: 3px;">{{ day.trainClass }}</div>
+                  <div style="font-family: 'Roboto', sans-serif; font-weight: 700; font-size: 15px; line-height: 1.2; color: #ffffff;">{{ day.trainTime }}</div>
+                  <div style="font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 15px; color: rgba(255,255,255,0.92); margin-top: 1px;">{{ day.trainClass }}</div>
                   <sc-if value="{{ day.hasTrainNote }}" hint-placeholder-val="{{ false }}">
                     <div style="font-family: 'Roboto Mono', monospace; font-size: 10px; color: rgba(255,255,255,0.75); margin-top: 3px;">{{ day.trainNote }}</div>
                   </sc-if>
@@ -360,8 +360,8 @@
             <div onClick="{{ day.workoutToggle }}" style="margin: 0 0 10px; padding: 11px 15px; background: rgba(55,185,140,0.16); border: 1px solid rgba(55,185,140,0.4); border-radius: 14px; cursor: pointer; opacity: {{ day.workoutDim }};">
               <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px;">
                 <div style="min-width: 0;">
-                  <div style="font-family: 'Roboto', sans-serif; font-weight: 700; font-size: 24px; line-height: 1.05; letter-spacing: -0.01em; color: #1c5c47;">{{ day.trainTime }}</div>
-                  <div style="font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 14px; color: #1c5c47; margin-top: 3px;">{{ day.trainClass }}</div>
+                  <div style="font-family: 'Roboto', sans-serif; font-weight: 700; font-size: 15px; line-height: 1.2; color: #1c5c47;">{{ day.trainTime }}</div>
+                  <div style="font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 15px; color: #1c5c47; margin-top: 1px;">{{ day.trainClass }}</div>
                   <sc-if value="{{ day.hasTrainNote }}" hint-placeholder-val="{{ false }}">
                     <div style="font-family: 'Roboto Mono', monospace; font-size: 10px; color: #2f6b56; margin-top: 3px;">{{ day.trainNote }}</div>
                   </sc-if>
@@ -1064,6 +1064,13 @@ class Component extends DCLogic {
       "Tienda libanesa (you buy)": '#c98a2f',
       "Tienda siria (you buy)": '#c98a2f',
       'Check pantry': '#8aa6ae',
+      // English section names (winter weeks onward)
+      'Fruit & veg': '#37b98c',
+      'Meat & fish': '#9c3f47',
+      'Eggs, dairy & chilled': '#2f9fc9',
+      'Cupboard': '#6a8f9a',
+      'Frozen': '#1f8fb8',
+      'Syrian shop (you buy)': '#c98a2f',
     };
     const shopping = w.shopping.map((c) => {
       const isPantryCat = c.category === 'Check pantry';
