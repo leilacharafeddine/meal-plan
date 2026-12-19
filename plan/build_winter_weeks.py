@@ -22,7 +22,7 @@ CAT = {
     "onions": ("Onions (if none)", "1 kg", 1.40, False),
     "courgette": ("Courgette", "1", 0.76, False),
     "cucumber": ("Cucumber", "1", 0.35, False),
-    "potato": ("Potatoes", "1 small", 0.30, True),
+    "potato": ("Potatoes", "1", 0.30, False),
     "leaves": ("Salad leaves", "1 bag", 1.20, False),
     "spinach_baby": ("Baby spinach", "1 bag", 1.15, False),
     "banana": ("Bananas", "1", 0.23, False),
@@ -79,6 +79,9 @@ BONPREU = {
     "salmon": 5.95, "milk": 0.83, "olives": 1.05, "peas": 1.05,
     "carrots": 1.45, "onions": 1.65, "cucumber": 0.55, "eggs": 2.05,
     "peppers_jar": 1.99,     # one bigger jar
+    # checked by Leila on Bonpreu's online shop, 19 Dec 2026
+    "courgette": 0.79, "potato": 0.49, "leaves": 1.15, "kiwi": 0.39, "apple": 0.59,
+    "cream": 1.75,           # Bonpreu nata para cocinar, 3 × 200 ml
 }
 STORE = "Bonpreu"
 STORE_LINE = "Bonpreu · Carrer d'Ausiàs Marc 23"
