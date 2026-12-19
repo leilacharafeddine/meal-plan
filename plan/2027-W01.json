@@ -9,7 +9,7 @@
     "summary": "Follicular phase: fresh meals and lean protein, good strength days."
   },
   "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days.",
-  "budget": "About €33 at Mercadona plus about €3 at the Syrian shop.",
+  "budget": "About €34 at Mercadona. Nothing needed from the Syrian shop.",
   "days": [
     {
       "day": "Monday",
@@ -28,7 +28,7 @@
         {
           "slot": "Breakfast",
           "light": false,
-          "dish": "Labneh plate: za'atar, olives, cucumber & Lebanese bread",
+          "dish": "Labneh plate: za'atar, olives, cucumber & rye crackers",
           "note": "Five minutes, no cooking.",
           "equipment": [
             "Plate"
@@ -55,8 +55,8 @@
               "6"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Almonds",
@@ -66,7 +66,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Labneh on a plate. Olive oil and za'atar on top. Cucumber, olives, almonds and bread on the side."
+              "text": "Labneh on a plate. Olive oil and za'atar on top. Cucumber, olives, almonds and crackers on the side."
             }
           ],
           "minutes": 5
@@ -168,14 +168,14 @@
               "10"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ]
           ],
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Slice the Bulgari. Plate with cucumber, olives, almonds and bread. Olive oil on the cheese."
+              "text": "Slice the Bulgari. Plate with cucumber, olives, almonds and crackers. Olive oil on the cheese."
             }
           ],
           "minutes": 5
@@ -308,14 +308,14 @@
               "6"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ]
           ],
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Labneh on a plate, a well in the middle. Olive oil and za'atar. Cucumber, olives and bread on the side."
+              "text": "Labneh on a plate, a well in the middle. Olive oil and za'atar. Cucumber, olives and crackers on the side."
             }
           ],
           "minutes": 5
@@ -339,15 +339,15 @@
         {
           "slot": "Breakfast",
           "light": false,
-          "dish": "Za'atar Lebanese bread with labneh & cucumber",
-          "note": "Six minutes.",
+          "dish": "Za'atar rye crackers with labneh & cucumber",
+          "note": "Five minutes, no cooking.",
           "equipment": [
-            "Air fryer"
+            "Plate"
           ],
           "ingredients": [
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Za'atar",
@@ -373,14 +373,14 @@
           "steps": [
             {
               "at": "0–2 min",
-              "text": "Mix za'atar and olive oil. Spread over the bread."
+              "text": "Mix za'atar and olive oil."
             },
             {
-              "at": "2–6 min",
-              "text": "Air fryer, 180°C, 4 min until crisp at the edges. Serve with labneh, cucumber and olives."
+              "at": "2–5 min",
+              "text": "Spread labneh on the crackers. Za'atar oil on top. Cucumber and olives on the side."
             }
           ],
-          "minutes": 6
+          "minutes": 5
         },
         {
           "slot": "Lunch",
@@ -440,7 +440,7 @@
         {
           "slot": "Dinner",
           "light": true,
-          "dish": "Hummus, roasted pepper, cucumber & Lebanese bread",
+          "dish": "Hummus, roasted pepper, cucumber & rye crackers",
           "note": "No cooking.",
           "equipment": [
             "Plate"
@@ -459,8 +459,8 @@
               "½"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Olives",
@@ -474,7 +474,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and bread around it."
+              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and crackers around it."
             }
           ],
           "minutes": 5
@@ -588,7 +588,7 @@
         {
           "slot": "Dinner",
           "light": true,
-          "dish": "Roasted pepper & Bulgari on Lebanese bread",
+          "dish": "Roasted pepper & Bulgari on rye crackers",
           "note": "No cooking.",
           "equipment": [
             "Plate"
@@ -603,8 +603,8 @@
               "40 g"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Olives",
@@ -614,7 +614,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Tear the bread. Top with pepper strips and crumbled Bulgari. Olive oil. Olives on the side."
+              "text": "Top the crackers with pepper strips and crumbled Bulgari. Olive oil. Olives on the side."
             }
           ],
           "minutes": 5
@@ -638,15 +638,15 @@
         {
           "slot": "Breakfast",
           "light": false,
-          "dish": "Labneh toast with honey, almonds & kiwi",
-          "note": "Five minutes.",
+          "dish": "Labneh on rye crackers with honey, almonds & kiwi",
+          "note": "Three minutes, no cooking.",
           "equipment": [
-            "Air fryer (toast)"
+            "Plate"
           ],
           "ingredients": [
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Labneh",
@@ -672,14 +672,10 @@
           "steps": [
             {
               "at": "0–3 min",
-              "text": "Air fryer, 200°C, 3 min for the bread."
-            },
-            {
-              "at": "3–5 min",
-              "text": "Spread labneh. Honey, chopped almonds, chia, sliced kiwi on top."
+              "text": "Spread labneh on the crackers. Honey, chopped almonds, chia, sliced kiwi on top."
             }
           ],
-          "minutes": 5
+          "minutes": 3
         },
         {
           "slot": "Lunch",
@@ -778,14 +774,14 @@
               "6"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ]
           ],
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Labneh on a plate, a well in the middle. Olive oil and za'atar. Cucumber, olives and bread on the side."
+              "text": "Labneh on a plate, a well in the middle. Olive oil and za'atar. Cucumber, olives and crackers on the side."
             }
           ],
           "minutes": 5
@@ -809,11 +805,10 @@
         {
           "slot": "Breakfast",
           "light": false,
-          "dish": "Buttery mushrooms with egg on toasted Lebanese bread",
+          "dish": "Buttery mushrooms with egg & rye crackers",
           "note": "Eight minutes.",
           "equipment": [
-            "Frying pan",
-            "Air fryer (toast)"
+            "Frying pan"
           ],
           "ingredients": [
             [
@@ -829,8 +824,8 @@
               "1"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Parsley",
@@ -843,16 +838,12 @@
               "text": "Pan, medium-high, butter. Fry mushrooms until golden. Salt and pepper."
             },
             {
-              "at": "0–3 min",
-              "text": "Air fryer, 200°C, 3 min for the bread."
-            },
-            {
               "at": "5–7 min",
               "text": "Crack the egg into the pan. Stir through the mushrooms until just set."
             },
             {
               "at": "7–8 min",
-              "text": "Spoon onto the bread. Parsley on top."
+              "text": "Plate. Parsley on top. Crackers on the side."
             }
           ],
           "minutes": 8
@@ -882,7 +873,7 @@
         {
           "slot": "Dinner",
           "light": true,
-          "dish": "Hummus, roasted pepper, cucumber & Lebanese bread",
+          "dish": "Hummus, roasted pepper, cucumber & rye crackers",
           "note": "No cooking.",
           "equipment": [
             "Plate"
@@ -901,8 +892,8 @@
               "½"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Olives",
@@ -916,7 +907,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and bread around it."
+              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and crackers around it."
             }
           ],
           "minutes": 5
@@ -1016,7 +1007,7 @@
         {
           "slot": "Lunch",
           "light": false,
-          "dish": "Warm mushroom & burrata salad with crispy bread",
+          "dish": "Warm mushroom & burrata salad with crispy chickpeas",
           "note": "Fresh today. A Sunday treat.",
           "equipment": [
             "Frying pan",
@@ -1044,10 +1035,6 @@
               "1 handful"
             ],
             [
-              "Lebanese bread",
-              "1"
-            ],
-            [
               "Za'atar",
               "1 tsp"
             ],
@@ -1058,8 +1045,8 @@
           ],
           "steps": [
             {
-              "at": "0–4 min",
-              "text": "Bread torn into pieces, oil and za'atar. Air fryer, 200°C, 4 min with the drained chickpeas."
+              "at": "0–6 min",
+              "text": "Drained chickpeas with a little oil and za'atar. Air fryer, 200°C, 6 min until crispy."
             },
             {
               "at": "0–6 min",
@@ -1067,7 +1054,7 @@
             },
             {
               "at": "6–8 min",
-              "text": "Leaves and pepper strips on a plate. Hot mushrooms, chickpeas and bread on top."
+              "text": "Leaves and pepper strips on a plate. Hot mushrooms and crispy chickpeas on top."
             },
             {
               "at": "8–9 min",
@@ -1079,7 +1066,7 @@
         {
           "slot": "Dinner",
           "light": true,
-          "dish": "Labneh with piquillo spread & Lebanese bread",
+          "dish": "Labneh with piquillo spread & rye crackers",
           "note": "No cooking. Uses the piquillo bruschetta (sweet, not spicy).",
           "equipment": [
             "Plate"
@@ -1094,8 +1081,8 @@
               "2 tbsp"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Cucumber",
@@ -1109,7 +1096,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Spread labneh on a plate. Piquillo spread on top. Bread, cucumber and almonds on the side."
+              "text": "Spread labneh on a plate. Piquillo spread on top. Crackers, cucumber and almonds on the side."
             }
           ],
           "minutes": 5
@@ -1197,6 +1184,10 @@
       "category": "Cupboard",
       "items": [
         [
+          "Rye crackers / crispbread",
+          "1 pack · €1.15"
+        ],
+        [
           "White beans (cooked, jar)",
           "1 jar · €0.75"
         ]
@@ -1212,76 +1203,107 @@
       ]
     },
     {
-      "category": "Syrian shop (you buy)",
+      "category": "At home: tick what you have",
       "items": [
         [
-          "Lebanese bread",
-          "2 packs · ~€3.00"
-        ]
-      ]
-    },
-    {
-      "category": "Check pantry",
-      "items": [
-        [
-          "Salt (for the labneh)",
-          ""
+          "Almonds",
+          "70 + 20 g"
         ],
         [
-          "Couscous",
-          "120 g"
+          "Baking powder",
+          "1 tsp"
+        ],
+        [
+          "Bulgari cheese",
+          "90 g"
+        ],
+        [
+          "Butter",
+          "40 g"
+        ],
+        [
+          "Chia seeds",
+          "1.5 tbsp"
         ],
         [
           "Chicken stock",
           "850 ml"
         ],
         [
-          "Cooking cream",
-          "100 ml"
-        ],
-        [
           "Chickpeas",
           "½ jar"
         ],
         [
-          "Roasted red peppers",
-          "2 jars"
+          "Cinnamon",
+          "0.5 tsp"
         ],
         [
-          "Bulgari cheese",
-          "~100 g"
+          "Cooking cream",
+          "100 ml"
         ],
         [
-          "Piquillo bruschetta",
-          "2 tbsp"
+          "Couscous",
+          "120 g"
+        ],
+        [
+          "Flour",
+          "80 g"
+        ],
+        [
+          "Honey",
+          "1 tbsp"
         ],
         [
           "Oats",
           "90 g"
         ],
         [
-          "Flour + baking powder",
-          "80 g + 1 tsp"
-        ],
-        [
-          "Chia seeds",
-          ""
-        ],
-        [
-          "Butter",
-          "~60 g"
-        ],
-        [
-          "Za'atar, paprika, oregano, thyme, honey",
-          ""
-        ],
-        [
-          "Almonds",
-          "~80 g"
+          "Olive oil",
+          "5 tbsp"
         ],
         [
           "Olives",
+          "43"
+        ],
+        [
+          "Oregano",
+          "1 tsp"
+        ],
+        [
+          "Paprika",
+          "1.5 tsp"
+        ],
+        [
+          "Parsley (dried is fine)",
+          "a little"
+        ],
+        [
+          "Piquillo bruschetta",
+          "2 tbsp"
+        ],
+        [
+          "Roasted red pepper",
+          "3"
+        ],
+        [
+          "Salt & pepper",
+          "pinch"
+        ],
+        [
+          "Salt (for the labneh)",
           ""
+        ],
+        [
+          "Sugar",
+          "1 tsp"
+        ],
+        [
+          "Thyme",
+          "pinch"
+        ],
+        [
+          "Za'atar",
+          "2.5 tbsp"
         ]
       ]
     }

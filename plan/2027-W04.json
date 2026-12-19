@@ -9,7 +9,7 @@
     "summary": "Period expected Mon 25 – Fri 29 Jan: iron-rich food (lentils, beef, spinach, chickpeas)."
   },
   "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days.",
-  "budget": "About €19 at Mercadona plus about €8 at the Syrian shop.",
+  "budget": "About €21 at Mercadona plus about €6 at the Syrian shop.",
   "days": [
     {
       "day": "Monday",
@@ -28,7 +28,7 @@
         {
           "slot": "Breakfast",
           "light": false,
-          "dish": "Air-fried halloumi with cucumber, olives & Lebanese bread",
+          "dish": "Air-fried halloumi with cucumber, olives & rye crackers",
           "note": "Ten minutes.",
           "equipment": [
             "Air fryer"
@@ -39,8 +39,8 @@
               "3 slices (~60 g)"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Cucumber",
@@ -66,11 +66,11 @@
             },
             {
               "at": "2–10 min",
-              "text": "Air fryer, 200°C, 8 min, flip halfway. Bread in for the last 2 min."
+              "text": "Air fryer, 200°C, 8 min, flip halfway."
             },
             {
               "at": "10–11 min",
-              "text": "Plate with cucumber and olives. Za'atar and olive oil on top."
+              "text": "Plate with cucumber, olives and crackers. Za'atar and olive oil on top."
             }
           ],
           "minutes": 11
@@ -78,12 +78,11 @@
         {
           "slot": "Lunch",
           "light": false,
-          "dish": "Red lentil & carrot soup with za'atar bread",
+          "dish": "Red lentil & carrot soup with za'atar crackers",
           "note": "This week's soup. Cook ×2: tomorrow's lunch is the second bowl.",
           "equipment": [
             "Pot",
-            "Hand blender",
-            "Air fryer"
+            "Hand blender"
           ],
           "ingredients": [
             [
@@ -107,8 +106,8 @@
               "800 ml"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Za'atar",
@@ -137,12 +136,8 @@
               "text": "Simmer, lid half on, 11 min, until the lentils fall apart."
             },
             {
-              "at": "12–15 min",
-              "text": "Brush the bread with oil and za'atar. Air fryer, 200°C, 3 min. Break into pieces."
-            },
-            {
               "at": "18–20 min",
-              "text": "Hand blender until completely smooth. Salt and pepper. One bowl now with pumpkin seeds and the za'atar bread; cool and fridge the other."
+              "text": "Hand blender until completely smooth. Salt and pepper. One bowl now with pumpkin seeds, and crackers with olive oil and za'atar on the side; cool and fridge the other."
             }
           ],
           "minutes": 20
@@ -169,8 +164,8 @@
               "½"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Olives",
@@ -180,7 +175,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and bread on the side."
+              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and crackers on the side."
             }
           ],
           "minutes": 5
@@ -259,7 +254,7 @@
         {
           "slot": "Lunch",
           "light": false,
-          "dish": "Red lentil & carrot soup with za'atar bread (leftover)",
+          "dish": "Red lentil & carrot soup with za'atar crackers (leftover)",
           "note": "Second portion of yesterday's lunch.",
           "equipment": [
             "Microwave"
@@ -276,12 +271,12 @@
             }
           ],
           "minutes": 4,
-          "leftoverOf": "Red lentil & carrot soup with za'atar bread"
+          "leftoverOf": "Red lentil & carrot soup with za'atar crackers"
         },
         {
           "slot": "Dinner",
           "light": true,
-          "dish": "Hummus, roasted pepper, cucumber & Lebanese bread",
+          "dish": "Hummus, roasted pepper, cucumber & rye crackers",
           "note": "No cooking.",
           "equipment": [
             "Plate"
@@ -300,8 +295,8 @@
               "½"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Olives",
@@ -315,7 +310,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and bread around it."
+              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and crackers around it."
             }
           ],
           "minutes": 5
@@ -484,8 +479,8 @@
               "½"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Olives",
@@ -495,7 +490,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and bread on the side."
+              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and crackers on the side."
             }
           ],
           "minutes": 5
@@ -605,7 +600,7 @@
         {
           "slot": "Dinner",
           "light": true,
-          "dish": "Hummus, roasted pepper, cucumber & Lebanese bread",
+          "dish": "Hummus, roasted pepper, cucumber & rye crackers",
           "note": "No cooking.",
           "equipment": [
             "Plate"
@@ -624,8 +619,8 @@
               "½"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Olives",
@@ -639,7 +634,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and bread around it."
+              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and crackers around it."
             }
           ],
           "minutes": 5
@@ -663,7 +658,7 @@
         {
           "slot": "Breakfast",
           "light": false,
-          "dish": "Air-fried halloumi with cucumber, olives & Lebanese bread",
+          "dish": "Air-fried halloumi with cucumber, olives & rye crackers",
           "note": "Ten minutes.",
           "equipment": [
             "Air fryer"
@@ -674,8 +669,8 @@
               "3 slices (~60 g)"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Cucumber",
@@ -701,11 +696,11 @@
             },
             {
               "at": "2–10 min",
-              "text": "Air fryer, 200°C, 8 min, flip halfway. Bread in for the last 2 min."
+              "text": "Air fryer, 200°C, 8 min, flip halfway."
             },
             {
               "at": "10–11 min",
-              "text": "Plate with cucumber and olives. Za'atar and olive oil on top."
+              "text": "Plate with cucumber, olives and crackers. Za'atar and olive oil on top."
             }
           ],
           "minutes": 11
@@ -713,13 +708,18 @@
         {
           "slot": "Lunch",
           "light": false,
-          "dish": "Spinach & chickpeas with a soft egg",
+          "dish": "Spinach & chickpeas with a soft egg over couscous",
           "note": "Cook ×2. Spanish espinacas con garbanzos, mild version. Iron for your period week.",
           "equipment": [
             "Pot",
-            "Frying pan"
+            "Frying pan",
+            "Kettle"
           ],
           "ingredients": [
+            [
+              "Couscous",
+              "120 g"
+            ],
             [
               "Chickpeas (jar)",
               "1 jar"
@@ -743,10 +743,6 @@
             [
               "Eggs",
               "2 (one each day)"
-            ],
-            [
-              "Lebanese bread",
-              "1"
             ]
           ],
           "steps": [
@@ -763,12 +759,16 @@
               "text": "Add the frozen spinach and stock. Cook 7 min, stirring, until thawed."
             },
             {
+              "at": "8–13 min",
+              "text": "Bowl: couscous, a pinch of salt, a knob of butter, 120 ml boiling water. Lid on 5 min, then fluff with a fork."
+            },
+            {
               "at": "12–15 min",
               "text": "Add the drained chickpeas and paprika. Warm 3 min. Salt."
             },
             {
               "at": "15–16 min",
-              "text": "Plate half with a peeled egg on top and bread on the side. Box the rest."
+              "text": "Half the couscous on a plate, half the spinach on top, a peeled egg on that. Box the rest."
             }
           ],
           "minutes": 16
@@ -795,8 +795,8 @@
               "½"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Olives",
@@ -806,7 +806,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and bread on the side."
+              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and crackers on the side."
             }
           ],
           "minutes": 5
@@ -881,7 +881,7 @@
         {
           "slot": "Lunch",
           "light": false,
-          "dish": "Spinach & chickpeas with a soft egg (leftover)",
+          "dish": "Spinach & chickpeas with a soft egg over couscous (leftover)",
           "note": "Second portion of yesterday's lunch.",
           "equipment": [
             "Microwave"
@@ -898,12 +898,12 @@
             }
           ],
           "minutes": 4,
-          "leftoverOf": "Spinach & chickpeas with a soft egg"
+          "leftoverOf": "Spinach & chickpeas with a soft egg over couscous"
         },
         {
           "slot": "Dinner",
           "light": true,
-          "dish": "Hummus, roasted pepper, cucumber & Lebanese bread",
+          "dish": "Hummus, roasted pepper, cucumber & rye crackers",
           "note": "No cooking.",
           "equipment": [
             "Plate"
@@ -922,8 +922,8 @@
               "½"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Olives",
@@ -937,7 +937,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and bread around it."
+              "text": "Hummus on a plate, olive oil on top. Pepper strips, cucumber, olives, almonds and crackers around it."
             }
           ],
           "minutes": 5
@@ -1055,10 +1055,6 @@
             [
               "Alioli",
               "1 tbsp"
-            ],
-            [
-              "Lebanese bread",
-              "1"
             ]
           ],
           "steps": [
@@ -1080,7 +1076,7 @@
             },
             {
               "at": "20–22 min",
-              "text": "Plate burgers, wedges and spinach. Alioli. Bread on the side."
+              "text": "Plate burgers, wedges and spinach. Alioli."
             }
           ],
           "minutes": 22
@@ -1107,8 +1103,8 @@
               "½"
             ],
             [
-              "Lebanese bread",
-              "1"
+              "Rye crackers",
+              "2"
             ],
             [
               "Olives",
@@ -1118,7 +1114,7 @@
           "steps": [
             {
               "at": "0–5 min",
-              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and bread on the side."
+              "text": "Hummus and feta on a plate. Olive oil and za'atar. Cucumber, olives and crackers on the side."
             }
           ],
           "minutes": 5
@@ -1193,6 +1189,10 @@
       "category": "Cupboard",
       "items": [
         [
+          "Rye crackers / crispbread",
+          "1 pack · €1.15"
+        ],
+        [
           "Chickpeas (cooked, jar)",
           "1 jar · €0.80"
         ]
@@ -1211,10 +1211,6 @@
       "category": "Syrian shop (you buy)",
       "items": [
         [
-          "Lebanese bread",
-          "2 packs · ~€3.00"
-        ],
-        [
           "Halloumi",
           "1 block · ~€3.50"
         ],
@@ -1225,63 +1221,99 @@
       ]
     },
     {
-      "category": "Check pantry",
+      "category": "At home: tick what you have",
       "items": [
-        [
-          "Beef (freezer, from week 2)",
-          "250 g"
-        ],
-        [
-          "Beef burgers (freezer)",
-          "2"
-        ],
-        [
-          "Salmon fillet (spare, freezer)",
-          "1, for later"
-        ],
-        [
-          "White rice",
-          "150 g"
-        ],
-        [
-          "Vegetable stock",
-          "900 ml"
-        ],
-        [
-          "Pumpkin seeds",
-          "2 tbsp"
-        ],
-        [
-          "Chia seeds",
-          "5 tbsp"
-        ],
-        [
-          "Oats",
-          "90 g"
-        ],
-        [
-          "Flour + baking powder",
-          "80 g + 1 tsp"
-        ],
-        [
-          "Butter",
-          "~40 g"
-        ],
-        [
-          "Za'atar, paprika, honey, cinnamon",
-          ""
-        ],
         [
           "Alioli",
           "1 tbsp"
         ],
         [
           "Almonds",
-          "~60 g"
+          "60"
+        ],
+        [
+          "Baking powder",
+          "1 tsp"
+        ],
+        [
+          "Beef burgers (freezer)",
+          "2"
+        ],
+        [
+          "Beef steaks (freezer)",
+          "250 g"
+        ],
+        [
+          "Butter",
+          "20 g"
+        ],
+        [
+          "Chia seeds",
+          "5.5 tbsp"
+        ],
+        [
+          "Cinnamon",
+          "0.5 tsp"
+        ],
+        [
+          "Couscous",
+          "120 g"
+        ],
+        [
+          "Flour",
+          "80 g"
+        ],
+        [
+          "Honey",
+          "1.5 tbsp"
+        ],
+        [
+          "Oats",
+          "90 g"
+        ],
+        [
+          "Olive oil",
+          "1 tbsp"
         ],
         [
           "Olives",
-          ""
+          "45"
+        ],
+        [
+          "Paprika",
+          "1.5 tsp"
+        ],
+        [
+          "Pumpkin seeds",
+          "1 tbsp"
+        ],
+        [
+          "Roasted red pepper",
+          "1.5"
+        ],
+        [
+          "Salt & pepper",
+          "pinch"
+        ],
+        [
+          "Soy sauce",
+          "1 tbsp"
+        ],
+        [
+          "Sugar",
+          "1 tsp"
+        ],
+        [
+          "Vegetable stock",
+          "900 ml"
+        ],
+        [
+          "White rice",
+          "150 g"
+        ],
+        [
+          "Za'atar",
+          "1 tbsp"
         ]
       ]
     }
