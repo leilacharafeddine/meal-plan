@@ -9607,7 +9607,8 @@
         "summary": "Late luteal; period expected Mon 28 Dec – Fri 1 Jan, so next week is the iron week."
       },
       "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days. No chunks in the soup; toppings go on top.",
-      "snack": "Chia: 1 tbsp a day in oats, pancakes or on labneh. Before a 07:00 class: half a banana or 3 dates.",
+      "budget": "About €33 at Mercadona (about €29 if you already have onions and eggs) plus about €9 at the Syrian shop.",
+      "snack": "Budget: about €33 at Mercadona + ~€9 at the Syrian shop. Chia: 1 tbsp a day in oats, pancakes or on labneh. Before a 07:00 class: half a banana or 3 dates.",
       "days": [
         {
           "day": "Monday",
@@ -10608,14 +10609,14 @@
               "slot": "Lunch",
               "light": false,
               "dish": "Air-fryer salmon with alioli, crispy potatoes & warm salad",
-              "note": "Fresh today, one portion.",
+              "note": "Fresh today, one portion. Move the frozen fillet to the fridge on Saturday night.",
               "equipment": [
                 "Air fryer"
               ],
               "ingredients": [
                 [
-                  "Salmon fillet",
-                  "1 (~150 g)"
+                  "Frozen salmon fillet (thaw in the fridge overnight)",
+                  "1 (~125 g)"
                 ],
                 [
                   "Potatoes",
@@ -10704,48 +10705,44 @@
           "category": "Fruta y verdura",
           "items": [
             [
-              "Champiñones laminados",
-              "2 trays (~500 g)"
+              "Champiñones laminados limpios",
+              "2 trays (320 g each) · €4.22"
             ],
             [
               "Zanahorias",
-              "4 → 1 bag"
+              "1 kg bag · €1.20"
             ],
             [
-              "Cebollas",
-              "2"
+              "Cebollas (if you have none)",
+              "1 kg bag · €1.40"
             ],
             [
-              "Calabacín",
-              "1 small"
+              "Calabacín verde",
+              "1 · ~€0.76"
             ],
             [
-              "Pepinos",
-              "2"
+              "Pepino",
+              "2 · €0.70"
             ],
             [
               "Patatas",
-              "250 g → small bag"
+              "2 small, loose · ~€0.60 est."
             ],
             [
-              "Brotes tiernos / canónigos",
-              "1 bag"
+              "Ensalada brotes tiernos",
+              "1 bag · €1.20"
             ],
             [
-              "Plátanos",
-              "3"
+              "Plátano de Canarias",
+              "3 · ~€1.32"
             ],
             [
-              "Kiwis",
-              "4"
+              "Kiwi verde",
+              "4 · ~€1.60"
             ],
             [
-              "Manzana",
-              "1"
-            ],
-            [
-              "Perejil fresco",
-              "1 bunch"
+              "Manzana Golden",
+              "1 · ~€0.42"
             ]
           ]
         },
@@ -10754,11 +10751,7 @@
           "items": [
             [
               "Solomillo de cerdo",
-              "1 (~450 g)"
-            ],
-            [
-              "Salmón",
-              "1 fillet (~150 g)"
+              "1 pack (~620 g) · ~€4.84"
             ]
           ]
         },
@@ -10766,16 +10759,16 @@
           "category": "Huevos, lácteos y refrigerados",
           "items": [
             [
-              "Nata para cocinar",
-              "200 ml"
+              "Nata ligera para cocinar Hacendado",
+              "pack of 3 × 200 ml · €1.85"
             ],
             [
-              "Leche",
-              "1 L"
+              "Leche semidesnatada",
+              "1 L · €0.83"
             ],
             [
-              "Huevos",
-              "3 (buy 6 if you're out)"
+              "Huevos grandes L (if you're out)",
+              "6 · €1.80"
             ]
           ]
         },
@@ -10783,12 +10776,12 @@
           "category": "Despensa",
           "items": [
             [
-              "Aceitunas",
-              "1 jar"
+              "Aceitunas negras sin hueso",
+              "1 jar · €1.05"
             ],
             [
-              "Pimiento asado (bote)",
-              "1 jar"
+              "Pimientos rojos asados en tiras",
+              "pack of 3 · €1.35"
             ]
           ]
         },
@@ -10796,8 +10789,12 @@
           "category": "Congelados",
           "items": [
             [
-              "Guisantes",
-              "1 bag"
+              "Lomos de salmón sin piel Hacendado",
+              "250 g (2 fillets: this Sunday + one spare) · €5.95"
+            ],
+            [
+              "Guisante muy tierno",
+              "300 g · €1.05"
             ]
           ]
         },
@@ -10806,11 +10803,15 @@
           "items": [
             [
               "Labneh",
-              "1 large tub"
+              "1 large tub · ~€4 est."
             ],
             [
               "Lebanese bread",
-              "2 packs (freeze one)"
+              "2 packs (freeze one) · ~€3 est."
+            ],
+            [
+              "Red lentils (not sold at Mercadona)",
+              "500 g · ~€2 est. (skip if you have some)"
             ]
           ]
         },
@@ -10819,10 +10820,6 @@
           "items": [
             [
               "Brown rice",
-              "150 g"
-            ],
-            [
-              "Red lentils",
               "150 g"
             ],
             [
@@ -10888,6 +10885,10 @@
             [
               "Garlic (optional)",
               "1 small clove"
+            ],
+            [
+              "Parsley (dried is fine)",
+              "a pinch"
             ],
             [
               "Olive oil",

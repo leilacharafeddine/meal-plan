@@ -141,9 +141,9 @@ L = {
          S("2–14 min", "Air fryer, 200°C, 12 min: veg and chickpeas with olive oil and 1 tbsp za'atar. Shake halfway."),
          S("4–9 min", "Heat the stock. Pour over the couscous, cover 5 min. Fluff with butter."),
          S("14–18 min", "Mix everything with the rest of the za'atar and a drizzle of oil. Plate half over leaves; feta and almonds on top. Box the rest.")]),
-    "salmon": meal("Lunch", "Air-fryer salmon with alioli, crispy potatoes & warm salad", "Fresh today, one portion.",
+    "salmon": meal("Lunch", "Air-fryer salmon with alioli, crispy potatoes & warm salad", "Fresh today, one portion. Move the frozen fillet to the fridge on Saturday night.",
         ["Air fryer"],
-        [["Salmon fillet", "1 (~150 g)"], ["Potatoes", "2 small (~250 g)"], ["Olive oil", "1 tbsp"], ["Salad leaves", "1 handful"], ["Cucumber", "½"], ["Alioli", "1 tbsp"]],
+        [["Frozen salmon fillet (thaw in the fridge overnight)", "1 (~125 g)"], ["Potatoes", "2 small (~250 g)"], ["Olive oil", "1 tbsp"], ["Salad leaves", "1 handful"], ["Cucumber", "½"], ["Alioli", "1 tbsp"]],
         [S("0–2 min", "Cut potatoes into small chunks. Oil and salt."),
          S("2–12 min", "Air fryer, 200°C, 10 min: potatoes."),
          S("12–20 min", "Push potatoes to one side. Salmon skin-down next to them. 200°C, 8 min."),
@@ -201,22 +201,31 @@ def build_w52():
                      "cycle": {"day": cd, "phase": ph, "focus": FOCUS[ph]},
                      "meals": [json.loads(json.dumps(m)) for m in meals]})
 
+    # Prices: Mercadona online shop (Barcelona), checked 19 Dec 2026. "est." = not online, estimated.
     shopping = [
         {"category": "Fruta y verdura", "items": [
-            ["Champiñones laminados", "2 trays (~500 g)"], ["Zanahorias", "4 → 1 bag"], ["Cebollas", "2"],
-            ["Calabacín", "1 small"], ["Pepinos", "2"], ["Patatas", "250 g → small bag"],
-            ["Brotes tiernos / canónigos", "1 bag"], ["Plátanos", "3"], ["Kiwis", "4"], ["Manzana", "1"], ["Perejil fresco", "1 bunch"]]},
-        {"category": "Carne y pescado", "items": [["Solomillo de cerdo", "1 (~450 g)"], ["Salmón", "1 fillet (~150 g)"]]},
-        {"category": "Huevos, lácteos y refrigerados", "items": [["Nata para cocinar", "200 ml"], ["Leche", "1 L"], ["Huevos", "3 (buy 6 if you're out)"]]},
-        {"category": "Despensa", "items": [["Aceitunas", "1 jar"], ["Pimiento asado (bote)", "1 jar"]]},
-        {"category": "Congelados", "items": [["Guisantes", "1 bag"]]},
-        {"category": "Tienda siria (you buy)", "items": [["Labneh", "1 large tub"], ["Lebanese bread", "2 packs (freeze one)"]]},
+            ["Champiñones laminados limpios", "2 trays (320 g each) · €4.22"], ["Zanahorias", "1 kg bag · €1.20"],
+            ["Cebollas (if you have none)", "1 kg bag · €1.40"], ["Calabacín verde", "1 · ~€0.76"], ["Pepino", "2 · €0.70"],
+            ["Patatas", "2 small, loose · ~€0.60 est."], ["Ensalada brotes tiernos", "1 bag · €1.20"],
+            ["Plátano de Canarias", "3 · ~€1.32"], ["Kiwi verde", "4 · ~€1.60"], ["Manzana Golden", "1 · ~€0.42"]]},
+        {"category": "Carne y pescado", "items": [["Solomillo de cerdo", "1 pack (~620 g) · ~€4.84"]]},
+        {"category": "Huevos, lácteos y refrigerados", "items": [
+            ["Nata ligera para cocinar Hacendado", "pack of 3 × 200 ml · €1.85"], ["Leche semidesnatada", "1 L · €0.83"],
+            ["Huevos grandes L (if you're out)", "6 · €1.80"]]},
+        {"category": "Despensa", "items": [["Aceitunas negras sin hueso", "1 jar · €1.05"], ["Pimientos rojos asados en tiras", "pack of 3 · €1.35"]]},
+        {"category": "Congelados", "items": [
+            ["Lomos de salmón sin piel Hacendado", "250 g (2 fillets: this Sunday + one spare) · €5.95"],
+            ["Guisante muy tierno", "300 g · €1.05"]]},
+        {"category": "Tienda siria (you buy)", "items": [
+            ["Labneh", "1 large tub · ~€4 est."], ["Lebanese bread", "2 packs (freeze one) · ~€3 est."],
+            ["Red lentils (not sold at Mercadona)", "500 g · ~€2 est. (skip if you have some)"]]},
         {"category": "Check pantry", "items": [
-            ["Brown rice", "150 g"], ["Red lentils", "150 g"], ["Couscous", "120 g"], ["Chickpeas", "1 jar"],
+            ["Brown rice", "150 g"], ["Couscous", "120 g"], ["Chickpeas", "1 jar"],
             ["Caldo de verduras", "~1 L"], ["Caldo de pollo", "100 ml"], ["Feta (in your fridge)", "~200 g"],
             ["Za'atar", "plenty"], ["Almonds", "~100 g"], ["Pumpkin seeds", "1 tbsp"], ["Chia seeds", "a few tbsp"],
             ["Oats", "90 g"], ["Flour + levadura química", "80 g + 1 tsp"], ["Butter", "~50 g"], ["Honey, cinnamon", ""],
-            ["Alioli", "1 tbsp"], ["Piquillo bruschetta", "2 tbsp"], ["Garlic (optional)", "1 small clove"], ["Olive oil", ""]]},
+            ["Alioli", "1 tbsp"], ["Piquillo bruschetta", "2 tbsp"], ["Garlic (optional)", "1 small clove"],
+            ["Parsley (dried is fine)", "a pinch"], ["Olive oil", ""]]},
     ]
 
     return {
@@ -227,7 +236,8 @@ def build_w52():
         "cycle": {"mode": "natural (practice — currently on the pill)", "anchor": "Day 1 = Mon 5 Oct 2026, 28-day cycle, bleed Mon–Fri",
                   "summary": "Late luteal; period expected Mon 28 Dec – Fri 1 Jan, so next week is the iron week."},
         "soupRule": "One smooth blended soup a week, eaten as lunch for 2 days. No chunks in the soup; toppings go on top.",
-        "snack": "Chia: 1 tbsp a day in oats, pancakes or on labneh. Before a 07:00 class: half a banana or 3 dates.",
+        "budget": "About €33 at Mercadona (about €29 if you already have onions and eggs) plus about €9 at the Syrian shop.",
+        "snack": "Budget: about €33 at Mercadona + ~€9 at the Syrian shop. Chia: 1 tbsp a day in oats, pancakes or on labneh. Before a 07:00 class: half a banana or 3 dates.",
         "days": days,
         "shopping": shopping,
     }
