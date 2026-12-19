@@ -42,7 +42,7 @@
 <script>
 (function () {
   var STORAGE_KEY = 'twb-unlocked';
-  var PW_HASH = '04d6b395e79f6d3783a6cd17c62292fcd630f5939e7b8197f11f4fc0041c9733';
+  var PW_HASH = '66c027fc27c0e5f65de00005cd94c3e5ceec1000e7cc4f2ef6927c838d47b62c';
   var gate = document.getElementById('twb-gate');
 
   try {
@@ -315,6 +315,16 @@
                   <sc-if value="{{ day.hasTrainNote }}" hint-placeholder-val="{{ false }}">
                     <div style="font-family: 'Roboto Mono', monospace; font-size: 10px; color: rgba(255,255,255,0.75); margin-top: 3px;">{{ day.trainNote }}</div>
                   </sc-if>
+                  <sc-if value="{{ day.hasOptions }}" hint-placeholder-val="{{ false }}">
+                    <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 7px;">
+                      <sc-for list="{{ day.options }}" as="op" hint-placeholder-count="2">
+                        <button onClick="{{ op.toggle }}" style="display: inline-flex; align-items: center; gap: 6px; background: {{ op.bg }}; border: none; border-radius: 8px; padding: 4px 9px; cursor: pointer; font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 12px; color: {{ op.color }};">
+                          <span style="width: 14px; height: 14px; border-radius: 4px; border: 1.5px solid {{ op.border }}; display: inline-flex; align-items: center; justify-content: center; font-size: 10px; line-height: 1;">{{ op.mark }}</span>
+                          <span>{{ op.label }}</span>
+                        </button>
+                      </sc-for>
+                    </div>
+                  </sc-if>
                 </div>
                 <div style="display: flex; align-items: center; gap: 9px; flex: 0 0 auto;">
                   <span style="font-family: 'Roboto Mono', monospace; font-size: 9.5px; letter-spacing: 0.1em; text-transform: uppercase; color: #ffffff; background: rgba(0,0,0,0.18); border-radius: 8px; padding: 4px 9px; white-space: nowrap;">{{ day.trainType }}</span>
@@ -339,6 +349,16 @@
                   <div style="font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 15px; color: #1c5c47; margin-top: 2px;">{{ day.trainClass }}</div>
                   <sc-if value="{{ day.hasTrainNote }}" hint-placeholder-val="{{ false }}">
                     <div style="font-family: 'Roboto Mono', monospace; font-size: 10px; color: #2f6b56; margin-top: 3px;">{{ day.trainNote }}</div>
+                  </sc-if>
+                  <sc-if value="{{ day.hasOptions }}" hint-placeholder-val="{{ false }}">
+                    <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 7px;">
+                      <sc-for list="{{ day.options }}" as="op" hint-placeholder-count="2">
+                        <button onClick="{{ op.toggle }}" style="display: inline-flex; align-items: center; gap: 6px; background: {{ op.bg }}; border: none; border-radius: 8px; padding: 4px 9px; cursor: pointer; font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 12px; color: {{ op.color }};">
+                          <span style="width: 14px; height: 14px; border-radius: 4px; border: 1.5px solid {{ op.border }}; display: inline-flex; align-items: center; justify-content: center; font-size: 10px; line-height: 1;">{{ op.mark }}</span>
+                          <span>{{ op.label }}</span>
+                        </button>
+                      </sc-for>
+                    </div>
                   </sc-if>
                 </div>
                 <div style="display: flex; align-items: center; gap: 9px; flex: 0 0 auto;">
@@ -389,27 +409,34 @@
                     <span style="flex: 0 0 auto; font-family: 'Roboto Mono', monospace; font-size: 11px; color: #5a8a97; white-space: nowrap;">{{ m.minutesLabel }}</span>
                   </sc-if>
                 </div>
-                <div style="font-size: 12px; color: #4a7079; line-height: 1.4; margin-bottom: 12px;">{{ m.note }}</div>
-                <div style="display: flex; flex-direction: column; gap: 4px;">
-                  <sc-for list="{{ m.shownIngredients }}" as="ing" hint-placeholder-count="4">
-                    <div style="display: flex; align-items: baseline; font-family: 'Roboto Mono', monospace; font-size: 12px;">
-                      <span style="color: #16414c;">{{ ing.name }}</span>
-                      <span style="flex: 1; border-bottom: 1px dotted rgba(18,54,66,0.25); margin: 0 6px; transform: translateY(-3px);"></span>
-                      <span style="color: #5a8a97; white-space: nowrap;">{{ ing.qty }}</span>
-                    </div>
-                  </sc-for>
-                </div>
-                <sc-if value="{{ m.hasMore }}" hint-placeholder-val="{{ false }}">
-                  <div style="font-family: 'Roboto Mono', monospace; font-size: 11.5px; color: #5a8a97; margin-top: 4px;">… {{ m.moreLabel }}</div>
+                <div style="font-size: 12px; color: #4a7079; line-height: 1.4; margin-bottom: 6px;">{{ m.note }}</div>
+                <div style="display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center;">
+                <sc-if value="{{ m.hasIngredients }}" hint-placeholder-val="{{ true }}">
+                <button onClick="{{ m.toggleIng }}" style="margin-top: 4px; display: inline-flex; align-items: center; gap: 6px; background: none; border: none; padding: 4px 0; cursor: pointer; font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 12.5px; color: #1f8fb8;">
+                  <span>{{ m.ingLabel }}</span>
+                  <span style="display: inline-flex; transform: rotate({{ m.ingChevron }}); transition: transform 0.25s ease;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+                </button>
                 </sc-if>
                 <sc-if value="{{ m.hasRecipe }}" hint-placeholder-val="{{ true }}">
-                <button onClick="{{ m.openSheet }}" style="margin-top: 11px; display: inline-flex; align-items: center; gap: 6px; background: none; border: none; padding: 4px 0; cursor: pointer; font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 12.5px; color: #1f8fb8;">
+                <button onClick="{{ m.openSheet }}" style="margin-top: 4px; display: inline-flex; align-items: center; gap: 6px; background: none; border: none; padding: 4px 0; cursor: pointer; font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 12.5px; color: #1f8fb8;">
                   <span>Show instructions</span>
                   <sc-if value="{{ m.hasMinutes }}" hint-placeholder-val="{{ false }}">
                     <span style="font-family: 'Roboto Mono', monospace; font-size: 10.5px; color: #5a8a97;">· {{ m.minutesLabel }}</span>
                   </sc-if>
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
                 </button>
+                </sc-if>
+                </div>
+                <sc-if value="{{ m.ingOpen }}" hint-placeholder-val="{{ false }}">
+                  <div style="display: flex; flex-direction: column; gap: 4px; margin-top: 8px;">
+                    <sc-for list="{{ m.ingredients }}" as="ing" hint-placeholder-count="4">
+                      <div style="display: flex; align-items: baseline; font-family: 'Roboto Mono', monospace; font-size: 12px;">
+                        <span style="color: #16414c;">{{ ing.name }}</span>
+                        <span style="flex: 1; border-bottom: 1px dotted rgba(18,54,66,0.25); margin: 0 6px; transform: translateY(-3px);"></span>
+                        <span style="color: #5a8a97; white-space: nowrap;">{{ ing.qty }}</span>
+                      </div>
+                    </sc-for>
+                  </div>
                 </sc-if>
               </div>
             </div>
@@ -667,7 +694,7 @@ function naturalPhase(cd) {
 function isBleedDay(date) { return naturalCycleDay(date) <= 5; }
 
 class Component extends DCLogic {
-  state = { data: null, recipes: {}, week: 0, standingOpen: false, timingOpen: false, checked: {}, sheet: null, sheetOpen: false, cycleOpen: true, calOffset: 0, pantryOpen: false, installHelpOpen: false };
+  state = { data: null, recipes: {}, week: 0, standingOpen: false, timingOpen: false, checked: {}, sheet: null, sheetOpen: false, cycleOpen: true, calOffset: 0, pantryOpen: false, installHelpOpen: false, openIng: {} };
 
   componentDidMount() {
     let localChecked = {};
@@ -795,6 +822,20 @@ class Component extends DCLogic {
     this.setState({ sheetOpen: false });
   }
 
+  pickOption(keys, key) {
+    this.setState((s) => {
+      const checked = { ...s.checked };
+      const turnOn = !checked[key];
+      keys.forEach((k) => { checked[k] = false; });
+      checked[key] = turnOn;
+      try { localStorage.setItem('twb-checked', JSON.stringify(checked)); } catch (e) {}
+      if (this.checkedDocRef) {
+        this.checkedDocRef.set({ checked }).catch((err) => console.error('Failed to sync checkmark', err));
+      }
+      return { checked };
+    });
+  }
+
   toggleItem(key) {
     this.setState((s) => {
       const checked = { ...s.checked, [key]: !s.checked[key] };
@@ -897,7 +938,21 @@ class Component extends DCLogic {
       const isRestDay = t.type === 'rest';
       const override = day.trainingOverrideTemporary;
       const workoutKey = w.id + '|' + day.day + '|workout';
-      const workoutChecked = !isRestDay && !!this.state.checked[workoutKey];
+      // Some days offer a choice (which gym, run or cycling): one checkbox per option, pick one.
+      const opts = Array.isArray(t.options) ? t.options : [];
+      const optKeys = opts.map((o) => workoutKey + '|' + o);
+      const options = opts.map((o, i) => {
+        const c = !!this.state.checked[optKeys[i]];
+        const strong = t.type === 'strength';
+        return {
+          label: o, checked: c, mark: c ? '✓' : '',
+          color: strong ? '#ffffff' : '#1c5c47',
+          bg: strong ? 'rgba(0,0,0,0.16)' : 'rgba(55,185,140,0.2)',
+          border: strong ? 'rgba(255,255,255,0.7)' : 'rgba(55,185,140,0.6)',
+          toggle: () => this.pickOption(optKeys, optKeys[i]),
+        };
+      });
+      const workoutChecked = !isRestDay && (opts.length ? options.some((o) => o.checked) : !!this.state.checked[workoutKey]);
 
       const meals = day.meals.map((m) => {
         const mealKey = w.id + '|' + day.day + '|meal|' + m.slot;
@@ -913,6 +968,11 @@ class Component extends DCLogic {
           hasMinutes: !!m.minutes,
           minutesLabel: m.minutes ? m.minutes + ' min' : '',
           hasLeftoverTag: !!m.leftoverOf,
+          hasIngredients: ingredients.length > 0,
+          ingOpen: !!this.state.openIng[mealKey],
+          ingLabel: this.state.openIng[mealKey] ? 'Hide ingredients' : 'Show ingredients (' + ingredients.length + ')',
+          ingChevron: this.state.openIng[mealKey] ? '180deg' : '0deg',
+          toggleIng: () => this.setState((s) => ({ openIng: { ...s.openIng, [mealKey]: !s.openIng[mealKey] } })),
           // Recipe button on lunches/dinners; breakfasts only when flagged (e.g. pancakes).
           hasRecipe: !!(m.steps && m.steps.length) && (m.slot !== 'Breakfast' || !!m.showRecipe),
           checked,
@@ -956,7 +1016,9 @@ class Component extends DCLogic {
         trainType: cap(t.type),
         workoutChecked,
         workoutNotChecked: !workoutChecked,
-        workoutToggle: () => this.toggleItem(workoutKey),
+        workoutToggle: opts.length ? (() => {}) : (() => this.toggleItem(workoutKey)),
+        hasOptions: opts.length > 0,
+        options,
         workoutDim: allChecked ? '1' : (workoutChecked ? '0.4' : '1'),
         cardDim: allChecked ? '0.45' : '1',
         meals,
