@@ -186,7 +186,7 @@ def build_w52():
         (T("GAP · Passeig de Sant Joan or Bruc", "strength", "Bruc 07:00", "Choose the night before. Half a banana before a 07:00 class."),
          [B["oats"], leftover("Lunch", PORK), D["labneh_plate"]]),
         (T("GAP · VivaGym Bruc", "strength", "08:00"), [B["banana_pancakes"], L["lentil"], D["pepper_feta"]]),
-        (T("Pilates · Passeig de Sant Joan", "pilates", "Usual time"), [B["zaatar_bread"], leftover("Lunch", LENTIL, "Pumpkin seeds on top. Eat."), D["out"]]),
+        (T("Pilates · Passeig de Sant Joan", "pilates", "08:00"), [B["zaatar_bread"], leftover("Lunch", LENTIL, "Pumpkin seeds on top. Eat."), D["out"]]),
         (T("V-Power · VivaGym Bruc", "strength", "07:00", "Christmas Day: check the gym app, classes may be cancelled."),
          [B["fluffy_pancakes"], L["couscous"], D["labneh_plate"]]),
         (T("Rest or an easy walk", "rest", ""), [B["mushroom_egg_toast"], leftover("Lunch", COUSCOUS, "Plate over a few leaves, feta on top."), D["pepper_feta"]]),
