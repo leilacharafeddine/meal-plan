@@ -9794,10 +9794,10 @@
           "training": {
             "class": "GAP",
             "type": "strength",
-            "time": "Morning",
+            "time": "07:00 / 08:00",
             "options": [
               "Bruc · 07:00",
-              "Sant Joan"
+              "Sant Joan · 08:00"
             ]
           },
           "cycle": {
@@ -10125,7 +10125,7 @@
           "day": "Thursday",
           "date": "2026-12-24",
           "training": {
-            "class": "Pilates · Passeig de Sant Joan",
+            "class": "Pilates · Sant Joan",
             "type": "pilates",
             "time": "08:00"
           },
