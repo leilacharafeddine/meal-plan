@@ -33,7 +33,13 @@
     <h1 style="font-family: 'Roboto Serif', serif; font-style: italic; font-weight: 700; font-size: 28px; line-height: 1.1; margin: 0 0 6px; color: #123842;">The Weekly Board</h1>
     <p style="margin: 0 0 22px; font-family: 'Roboto Mono', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #5a8a97;">Enter password to continue</p>
     <form id="twb-gate-form" autocomplete="off">
-      <input id="twb-gate-pw" type="password" placeholder="Password" autocapitalize="off" autocorrect="off" spellcheck="false" style="box-sizing: border-box; width: 100%; font-size: 16px; font-family: 'Roboto', sans-serif; padding: 13px 15px; border-radius: 14px; border: 1px solid rgba(18,54,66,0.18); background: rgba(255,255,255,0.92); color: #123842; outline: none;">
+      <div style="position: relative;">
+        <input id="twb-gate-pw" type="password" placeholder="Password" autocapitalize="off" autocorrect="off" spellcheck="false" style="box-sizing: border-box; width: 100%; font-size: 16px; font-family: 'Roboto', sans-serif; padding: 13px 48px 13px 15px; border-radius: 14px; border: 1px solid rgba(18,54,66,0.18); background: rgba(255,255,255,0.92); color: #123842; outline: none;">
+        <button type="button" id="twb-gate-eye" aria-label="Show password" style="position: absolute; right: 6px; top: 50%; transform: translateY(-50%); width: 38px; height: 38px; display: flex; align-items: center; justify-content: center; background: none; border: none; border-radius: 10px; cursor: pointer; color: #5a8a97; padding: 0;">
+          <svg id="twb-eye-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+          <svg id="twb-eye-off" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 19c-7 0-11-7-11-7a18.5 18.5 0 0 1 5.06-5.94"></path><path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 7 11 7a18.5 18.5 0 0 1-2.16 3.19"></path><line x1="1" y1="1" x2="23" y2="23"></line></svg>
+        </button>
+      </div>
       <div id="twb-gate-error" style="display: none; margin-top: 10px; font-family: 'Roboto Mono', monospace; font-size: 11px; letter-spacing: 0.04em; color: #9c3f47;">Incorrect password — try again.</div>
       <button type="submit" style="margin-top: 16px; width: 100%; font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 15px; padding: 13px 15px; border-radius: 14px; border: none; background: #123842; color: #ffffff; cursor: pointer;">Enter</button>
     </form>
@@ -63,6 +69,15 @@
   var form = document.getElementById('twb-gate-form');
   var input = document.getElementById('twb-gate-pw');
   var error = document.getElementById('twb-gate-error');
+  var eye = document.getElementById('twb-gate-eye');
+  eye.addEventListener('click', function () {
+    var show = input.type === 'password';
+    input.type = show ? 'text' : 'password';
+    eye.setAttribute('aria-label', show ? 'Hide password' : 'Show password');
+    document.getElementById('twb-eye-open').style.display = show ? 'none' : '';
+    document.getElementById('twb-eye-off').style.display = show ? '' : 'none';
+    input.focus();
+  });
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
@@ -310,8 +325,8 @@
             <div onClick="{{ day.workoutToggle }}" style="margin: 0 0 10px; padding: 11px 15px; background: #37b98c; border-radius: 14px; cursor: pointer; opacity: {{ day.workoutDim }};">
               <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px;">
                 <div style="min-width: 0;">
-                  <div style="font-family: 'Roboto Mono', monospace; font-size: 9.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.82);">Training · {{ day.trainTime }}</div>
-                  <div style="font-family: 'Roboto', sans-serif; font-weight: 700; font-size: 15px; color: #ffffff; margin-top: 2px;">{{ day.trainClass }}</div>
+                  <div style="font-family: 'Roboto', sans-serif; font-weight: 700; font-size: 24px; line-height: 1.05; letter-spacing: -0.01em; color: #ffffff;">{{ day.trainTime }}</div>
+                  <div style="font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 14px; color: rgba(255,255,255,0.92); margin-top: 3px;">{{ day.trainClass }}</div>
                   <sc-if value="{{ day.hasTrainNote }}" hint-placeholder-val="{{ false }}">
                     <div style="font-family: 'Roboto Mono', monospace; font-size: 10px; color: rgba(255,255,255,0.75); margin-top: 3px;">{{ day.trainNote }}</div>
                   </sc-if>
@@ -345,8 +360,8 @@
             <div onClick="{{ day.workoutToggle }}" style="margin: 0 0 10px; padding: 11px 15px; background: rgba(55,185,140,0.16); border: 1px solid rgba(55,185,140,0.4); border-radius: 14px; cursor: pointer; opacity: {{ day.workoutDim }};">
               <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px;">
                 <div style="min-width: 0;">
-                  <div style="font-family: 'Roboto Mono', monospace; font-size: 9.5px; letter-spacing: 0.14em; text-transform: uppercase; color: #2f9f78;">Training · {{ day.trainTime }}</div>
-                  <div style="font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 15px; color: #1c5c47; margin-top: 2px;">{{ day.trainClass }}</div>
+                  <div style="font-family: 'Roboto', sans-serif; font-weight: 700; font-size: 24px; line-height: 1.05; letter-spacing: -0.01em; color: #1c5c47;">{{ day.trainTime }}</div>
+                  <div style="font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 14px; color: #1c5c47; margin-top: 3px;">{{ day.trainClass }}</div>
                   <sc-if value="{{ day.hasTrainNote }}" hint-placeholder-val="{{ false }}">
                     <div style="font-family: 'Roboto Mono', monospace; font-size: 10px; color: #2f6b56; margin-top: 3px;">{{ day.trainNote }}</div>
                   </sc-if>

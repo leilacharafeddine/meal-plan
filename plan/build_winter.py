@@ -184,10 +184,10 @@ def build_w52():
     names = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
     plan = [
         (T("GAP · VivaGym Bruc", "strength", "08:00"), [B["labneh_plate"], L["pork"], D["feta_plate"]]),
-        (T("GAP", "strength", "Morning", options=["Bruc · 07:00", "Sant Joan"]),
+        (T("GAP", "strength", "07:00 / 08:00", options=["Bruc · 07:00", "Sant Joan · 08:00"]),
          [B["oats"], leftover("Lunch", PORK), D["labneh_plate"]]),
         (T("GAP · VivaGym Bruc", "strength", "08:00"), [B["banana_pancakes"], L["lentil"], D["pepper_feta"]]),
-        (T("Pilates · Passeig de Sant Joan", "pilates", "08:00"), [B["zaatar_bread"], leftover("Lunch", LENTIL, "Pumpkin seeds on top. Eat."), D["out"]]),
+        (T("Pilates · Sant Joan", "pilates", "08:00"), [B["zaatar_bread"], leftover("Lunch", LENTIL, "Pumpkin seeds on top. Eat."), D["out"]]),
         (T("V-Power · VivaGym Bruc", "strength", "07:00", "Christmas Day: check the app"),
          [B["fluffy_pancakes"], L["couscous"], D["labneh_plate"]]),
         (T("Rest", "rest", ""), [B["mushroom_egg_toast"], leftover("Lunch", COUSCOUS, "Plate over a few leaves, feta on top."), D["pepper_feta"]]),
